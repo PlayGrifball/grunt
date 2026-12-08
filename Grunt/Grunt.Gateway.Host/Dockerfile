@@ -1,7 +1,7 @@
 # Halo gateway host. Build from the repository root:
 #   docker build -f Grunt/Grunt.Gateway.Host/Dockerfile -t halo-gateway .
-# The 10.0 SDK builds the source generator (netstandard2.0) and the app, which targets net10.0 and runs on the
-# chiseled (distroless, non-root) ASP.NET 10 runtime. Runs with a read-only root filesystem: tokens live on /data
+# The 11.0 SDK builds the source generator (netstandard2.0) and the app, which targets net11.0 and runs on the
+# chiseled (distroless, non-root) ASP.NET 11 runtime. Runs with a read-only root filesystem: tokens live on /data
 # (mount a volume), nothing else is written.
 FROM --platform=$BUILDPLATFORM mcr.microsoft.com/dotnet/sdk:11.0 AS build
 ARG TARGETARCH

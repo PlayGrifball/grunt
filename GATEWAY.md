@@ -285,5 +285,5 @@ docker build -f Grunt/Grunt.Gateway.Host/Dockerfile -t halo-gateway .
 docker run -p 8080:8080 -v halo-gateway-data:/data -e Gateway__AdminKey=... halo-gateway
 ```
 
-The image is the chiseled (distroless, non-root) ASP.NET 10 runtime. It works with a read-only root filesystem and writes only
+The image is the chiseled (distroless, non-root) ASP.NET 11 runtime. It works with a read-only root filesystem and writes only
 to `/data`.
