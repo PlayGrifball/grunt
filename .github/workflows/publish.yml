@@ -73,7 +73,7 @@ jobs:
               fi
               if git diff --quiet "$previous" HEAD -- \
                 Grunt/Grunt Grunt/Grunt.SourceGenerator Grunt/Grunt.Gateway Grunt/Grunt.Gateway.Host \
-                Grunt/Grunt.Gateway.TypeScript .config/dotnet-tools.json .github/scripts/generate-gateway-openapi.ps1; then
+                Grunt/Grunt.Gateway.TypeScript .github/scripts/generate-gateway-openapi.ps1; then
                 typescript=false
               fi
             fi

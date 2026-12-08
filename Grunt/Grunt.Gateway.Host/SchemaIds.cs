@@ -9,12 +9,18 @@ namespace Surprenant.Grunt.Gateway.Host;
 /// </summary>
 public static partial class SchemaIds
 {
-    /// <summary>The full name; for a generic type, e.g. <c>Namespace.ContainerOfByteArrayAndError</c>.</summary>
-    public static string For(Type type) =>
-        type.IsGenericType ? WithArguments(Definition(type).FullName!, type) : type.FullName!.Replace('+', '.');
+    /// <summary>
+    /// The full name; for a generic type, e.g. <c>Namespace.ContainerOfByteArrayAndError</c>. A nullable value type is
+    /// named as the type it wraps: they share a schema.
+    /// </summary>
+    public static string For(Type type)
+    {
+        type = Nullable.GetUnderlyingType(type) ?? type;
+        return type.IsGenericType ? WithArguments(Definition(type).FullName!, type) : type.FullName!.Replace('+', '.');
+    }
 
-    // A type argument goes by its short name, unless another type in its assembly shares it: two schemas with one ID
-    // fail the whole document.
+    // A type argument goes by its short name, unless another type in its assembly shares it: the generator silently merges
+    // two schemas with one ID.
     private static string Argument(Type type)
     {
         if (type.IsArray) return Argument(type.GetElementType()!) + "Array";

@@ -13,10 +13,10 @@ name: Helm chart
 
 on:
   pull_request:
-    paths: ["charts/**", "Grunt/**", ".config/dotnet-tools.json", ".dockerignore", ".github/workflows/gateway-image.yml", ".github/workflows/helm-chart.yml", ".github/workflows/publish.yml", ".github/scripts/chart-release-notes*", ".github/scripts/gateway-deploy*", ".github/scripts/package-publish*", ".github/scripts/generate-gateway-openapi.ps1"]
+    paths: ["charts/**", "Grunt/**", ".dockerignore", ".github/workflows/gateway-image.yml", ".github/workflows/helm-chart.yml", ".github/workflows/publish.yml", ".github/scripts/chart-release-notes*", ".github/scripts/gateway-deploy*", ".github/scripts/package-publish*", ".github/scripts/generate-gateway-openapi.ps1"]
   push:
     branches: [main]
-    paths: ["charts/**", "Grunt/**", ".config/dotnet-tools.json", ".dockerignore", ".github/workflows/gateway-image.yml", ".github/workflows/helm-chart.yml", ".github/workflows/publish.yml", ".github/scripts/chart-release-notes*", ".github/scripts/gateway-deploy*", ".github/scripts/package-publish*", ".github/scripts/generate-gateway-openapi.ps1"]
+    paths: ["charts/**", "Grunt/**", ".dockerignore", ".github/workflows/gateway-image.yml", ".github/workflows/helm-chart.yml", ".github/workflows/publish.yml", ".github/scripts/chart-release-notes*", ".github/scripts/gateway-deploy*", ".github/scripts/package-publish*", ".github/scripts/generate-gateway-openapi.ps1"]
   workflow_dispatch:
 
 permissions:
@@ -66,6 +66,18 @@ jobs:
           # After the package is built, so TypeScriptClientEndToEndTests runs the TypeScript client against the host.
           $env:GRUNT_TYPESCRIPT_E2E = '1'
           dotnet test Grunt/Grunt.slnx --configuration Release
+
+      # Temporary (OpenAPI generator experiment): the regenerated contract and client, to compare with the checked-in
+      # ones. Remove before this is more than a draft.
+      - name: Upload the regenerated contract
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: regenerated-contract
+          path: |
+            Grunt/Grunt.Gateway.TypeScript/openapi.json
+            Grunt/Grunt.Gateway.TypeScript/src/generated
+          retention-days: 3
 
       - name: Lint
         run: |

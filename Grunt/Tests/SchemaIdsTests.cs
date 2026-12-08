@@ -10,6 +10,11 @@ public class SchemaIdsTests
         Assert.That(SchemaIds.For(typeof(HaloApiErrorContainer)), Is.EqualTo("Surprenant.Grunt.Models.HaloApiErrorContainer"));
 
     [Test]
+    public void ANullableValueTypeIsNamedAsTheTypeItWraps() =>
+        Assert.That(SchemaIds.For(typeof(Surprenant.Grunt.Models.HaloInfinite.GameVariantCategory?)),
+            Is.EqualTo("Surprenant.Grunt.Models.HaloInfinite.GameVariantCategory"));
+
+    [Test]
     public void AGenericTypeNamesItsArgumentsWithoutAssembliesOrVersions() =>
         Assert.That(SchemaIds.For(typeof(HaloApiResultContainer<byte[], HaloApiErrorContainer>)),
             Is.EqualTo("Surprenant.Grunt.Models.HaloApiResultContainerOfByteArrayAndHaloApiErrorContainer"));
