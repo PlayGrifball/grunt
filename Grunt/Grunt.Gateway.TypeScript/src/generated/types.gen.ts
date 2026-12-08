@@ -51,7 +51,7 @@ export type SurprenantGruntModelsHaloApiErrorContainer = {
 /**
  * Container class that encapsulates the result from a Halo API call.
  */
-export type SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteAppearanceCustomization_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null = {
+export type SurprenantGruntModelsHaloApiResultContainerOfAppearanceCustomizationAndHaloApiErrorContainer = {
     result?: SurprenantGruntModelsHaloInfiniteAppearanceCustomization | null;
     /**
      * Container class used to encapsulate any API errors.
@@ -62,7 +62,7 @@ export type SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHal
 /**
  * Container class that encapsulates the result from a Halo API call.
  */
-export type SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteArmorCore_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null = {
+export type SurprenantGruntModelsHaloApiResultContainerOfArmorCoreAndHaloApiErrorContainer = {
     result?: SurprenantGruntModelsHaloInfiniteArmorCore | null;
     /**
      * Container class used to encapsulate any API errors.
@@ -73,7 +73,7 @@ export type SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHal
 /**
  * Container class that encapsulates the result from a Halo API call.
  */
-export type SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteArmorCoreCollection_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null = {
+export type SurprenantGruntModelsHaloApiResultContainerOfArmorCoreCollectionAndHaloApiErrorContainer = {
     result?: SurprenantGruntModelsHaloInfiniteArmorCoreCollection | null;
     /**
      * Container class used to encapsulate any API errors.
@@ -84,227 +84,7 @@ export type SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHal
 /**
  * Container class that encapsulates the result from a Halo API call.
  */
-export type SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteCareerTrackContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null = {
-    result?: SurprenantGruntModelsHaloInfiniteCareerTrackContainer | null;
-    /**
-     * Container class used to encapsulate any API errors.
-     */
-    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
-};
-
-/**
- * Container class that encapsulates the result from a Halo API call.
- */
-export type SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteCustomizationData_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null = {
-    result?: SurprenantGruntModelsHaloInfiniteCustomizationData | null;
-    /**
-     * Container class used to encapsulate any API errors.
-     */
-    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
-};
-
-/**
- * Container class that encapsulates the result from a Halo API call.
- */
-export type SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteFallbackPlaylist_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null = {
-    result?: SurprenantGruntModelsHaloInfiniteFallbackPlaylist | null;
-    /**
-     * Container class used to encapsulate any API errors.
-     */
-    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
-};
-
-/**
- * Container class that encapsulates the result from a Halo API call.
- */
-export type SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteInGameItem_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null = {
-    result?: SurprenantGruntModelsHaloInfiniteInGameItem | null;
-    /**
-     * Container class used to encapsulate any API errors.
-     */
-    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
-};
-
-/**
- * Container class that encapsulates the result from a Halo API call.
- */
-export type SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteInventoryDefinition_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null = {
-    result?: SurprenantGruntModelsHaloInfiniteInventoryDefinition | null;
-    /**
-     * Container class used to encapsulate any API errors.
-     */
-    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
-};
-
-/**
- * Container class that encapsulates the result from a Halo API call.
- */
-export type SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteMatchHistoryResponse_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null = {
-    result?: SurprenantGruntModelsHaloInfiniteMatchHistoryResponse | null;
-    /**
-     * Container class used to encapsulate any API errors.
-     */
-    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
-};
-
-/**
- * Container class that encapsulates the result from a Halo API call.
- */
-export type SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteMatchProgression_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null = {
-    result?: SurprenantGruntModelsHaloInfiniteMatchProgression | null;
-    /**
-     * Container class used to encapsulate any API errors.
-     */
-    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
-};
-
-/**
- * Container class that encapsulates the result from a Halo API call.
- */
-export type SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteMatchStats_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null = {
-    result?: SurprenantGruntModelsHaloInfiniteMatchStats | null;
-    /**
-     * Container class used to encapsulate any API errors.
-     */
-    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
-};
-
-/**
- * Container class that encapsulates the result from a Halo API call.
- */
-export type SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteMedalsMedalMetadataResponse_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null = {
-    result?: SurprenantGruntModelsHaloInfiniteMedalsMedalMetadataResponse | null;
-    /**
-     * Container class used to encapsulate any API errors.
-     */
-    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
-};
-
-/**
- * Container class that encapsulates the result from a Halo API call.
- */
-export type SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerCustomizationCollection_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null = {
-    result?: SurprenantGruntModelsHaloInfinitePlayerCustomizationCollection | null;
-    /**
-     * Container class used to encapsulate any API errors.
-     */
-    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
-};
-
-/**
- * Container class that encapsulates the result from a Halo API call.
- */
-export type SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerDailyCustomExperience_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null = {
-    result?: SurprenantGruntModelsHaloInfinitePlayerDailyCustomExperience | null;
-    /**
-     * Container class used to encapsulate any API errors.
-     */
-    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
-};
-
-/**
- * Container class that encapsulates the result from a Halo API call.
- */
-export type SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerMatchCount_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null = {
-    result?: SurprenantGruntModelsHaloInfinitePlayerMatchCount | null;
-    /**
-     * Container class used to encapsulate any API errors.
-     */
-    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
-};
-
-/**
- * Container class that encapsulates the result from a Halo API call.
- */
-export type SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerServiceRecord_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null = {
-    result?: SurprenantGruntModelsHaloInfinitePlayerServiceRecord | null;
-    /**
-     * Container class used to encapsulate any API errors.
-     */
-    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
-};
-
-/**
- * Container class that encapsulates the result from a Halo API call.
- */
-export type SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerSkillResultContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null = {
-    result?: SurprenantGruntModelsHaloInfinitePlayerSkillResultContainer | null;
-    /**
-     * Container class used to encapsulate any API errors.
-     */
-    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
-};
-
-/**
- * Container class that encapsulates the result from a Halo API call.
- */
-export type SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlaylistConfiguration_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null = {
-    result?: SurprenantGruntModelsHaloInfinitePlaylistConfiguration | null;
-    /**
-     * Container class used to encapsulate any API errors.
-     */
-    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
-};
-
-/**
- * Container class that encapsulates the result from a Halo API call.
- */
-export type SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlaylistCsrResultContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null = {
-    result?: SurprenantGruntModelsHaloInfinitePlaylistCsrResultContainer | null;
-    /**
-     * Container class used to encapsulate any API errors.
-     */
-    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
-};
-
-/**
- * Container class that encapsulates the result from a Halo API call.
- */
-export type SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteRewardTrackResultContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null = {
-    result?: SurprenantGruntModelsHaloInfiniteRewardTrackResultContainer | null;
-    /**
-     * Container class used to encapsulate any API errors.
-     */
-    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
-};
-
-/**
- * Container class that encapsulates the result from a Halo API call.
- */
-export type SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteSeasonCalendar_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null = {
-    result?: SurprenantGruntModelsHaloInfiniteSeasonCalendar | null;
-    /**
-     * Container class used to encapsulate any API errors.
-     */
-    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
-};
-
-/**
- * Container class that encapsulates the result from a Halo API call.
- */
-export type SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteStoreItem_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null = {
-    result?: SurprenantGruntModelsHaloInfiniteStoreItem | null;
-    /**
-     * Container class used to encapsulate any API errors.
-     */
-    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
-};
-
-/**
- * Container class that encapsulates the result from a Halo API call.
- */
-export type SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsUser_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null = {
-    result?: SurprenantGruntModelsUser | null;
-    /**
-     * Container class used to encapsulate any API errors.
-     */
-    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
-};
-
-/**
- * Container class that encapsulates the result from a Halo API call.
- */
-export type SurprenantGruntModelsHaloApiResultContainer2SystemByte___SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null = {
+export type SurprenantGruntModelsHaloApiResultContainerOfByteArrayAndHaloApiErrorContainer = {
     result?: string | null;
     /**
      * Container class used to encapsulate any API errors.
@@ -315,7 +95,29 @@ export type SurprenantGruntModelsHaloApiResultContainer2SystemByte___SystemPriva
 /**
  * Container class that encapsulates the result from a Halo API call.
  */
-export type SurprenantGruntModelsHaloApiResultContainer2SystemCollectionsGenericDictionary2SystemString_SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SystemCollectionsGenericDictionary2SystemString_SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SurprenantGruntModelsHaloInfiniteEmblemImageAssets_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null___SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E___SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null = {
+export type SurprenantGruntModelsHaloApiResultContainerOfCareerTrackContainerAndHaloApiErrorContainer = {
+    result?: SurprenantGruntModelsHaloInfiniteCareerTrackContainer | null;
+    /**
+     * Container class used to encapsulate any API errors.
+     */
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
+};
+
+/**
+ * Container class that encapsulates the result from a Halo API call.
+ */
+export type SurprenantGruntModelsHaloApiResultContainerOfCustomizationDataAndHaloApiErrorContainer = {
+    result?: SurprenantGruntModelsHaloInfiniteCustomizationData | null;
+    /**
+     * Container class used to encapsulate any API errors.
+     */
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
+};
+
+/**
+ * Container class that encapsulates the result from a Halo API call.
+ */
+export type SurprenantGruntModelsHaloApiResultContainerOfDictionaryOfStringAndDictionaryOfStringAndEmblemImageAssetsAndHaloApiErrorContainer = {
     result?: {
         [key: string]: {
             [key: string]: SurprenantGruntModelsHaloInfiniteEmblemImageAssets;
@@ -330,8 +132,206 @@ export type SurprenantGruntModelsHaloApiResultContainer2SystemCollectionsGeneric
 /**
  * Container class that encapsulates the result from a Halo API call.
  */
-export type SurprenantGruntModelsHaloApiResultContainer2SystemCollectionsGenericList1SurprenantGruntModelsUser_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null___SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null = {
+export type SurprenantGruntModelsHaloApiResultContainerOfFallbackPlaylistAndHaloApiErrorContainer = {
+    result?: SurprenantGruntModelsHaloInfiniteFallbackPlaylist | null;
+    /**
+     * Container class used to encapsulate any API errors.
+     */
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
+};
+
+/**
+ * Container class that encapsulates the result from a Halo API call.
+ */
+export type SurprenantGruntModelsHaloApiResultContainerOfInGameItemAndHaloApiErrorContainer = {
+    result?: SurprenantGruntModelsHaloInfiniteInGameItem | null;
+    /**
+     * Container class used to encapsulate any API errors.
+     */
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
+};
+
+/**
+ * Container class that encapsulates the result from a Halo API call.
+ */
+export type SurprenantGruntModelsHaloApiResultContainerOfInventoryDefinitionAndHaloApiErrorContainer = {
+    result?: SurprenantGruntModelsHaloInfiniteInventoryDefinition | null;
+    /**
+     * Container class used to encapsulate any API errors.
+     */
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
+};
+
+/**
+ * Container class that encapsulates the result from a Halo API call.
+ */
+export type SurprenantGruntModelsHaloApiResultContainerOfListOfUserAndHaloApiErrorContainer = {
     result?: Array<SurprenantGruntModelsUser> | null;
+    /**
+     * Container class used to encapsulate any API errors.
+     */
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
+};
+
+/**
+ * Container class that encapsulates the result from a Halo API call.
+ */
+export type SurprenantGruntModelsHaloApiResultContainerOfMatchHistoryResponseAndHaloApiErrorContainer = {
+    result?: SurprenantGruntModelsHaloInfiniteMatchHistoryResponse | null;
+    /**
+     * Container class used to encapsulate any API errors.
+     */
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
+};
+
+/**
+ * Container class that encapsulates the result from a Halo API call.
+ */
+export type SurprenantGruntModelsHaloApiResultContainerOfMatchProgressionAndHaloApiErrorContainer = {
+    result?: SurprenantGruntModelsHaloInfiniteMatchProgression | null;
+    /**
+     * Container class used to encapsulate any API errors.
+     */
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
+};
+
+/**
+ * Container class that encapsulates the result from a Halo API call.
+ */
+export type SurprenantGruntModelsHaloApiResultContainerOfMatchStatsAndHaloApiErrorContainer = {
+    result?: SurprenantGruntModelsHaloInfiniteMatchStats | null;
+    /**
+     * Container class used to encapsulate any API errors.
+     */
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
+};
+
+/**
+ * Container class that encapsulates the result from a Halo API call.
+ */
+export type SurprenantGruntModelsHaloApiResultContainerOfMedalMetadataResponseAndHaloApiErrorContainer = {
+    result?: SurprenantGruntModelsHaloInfiniteMedalsMedalMetadataResponse | null;
+    /**
+     * Container class used to encapsulate any API errors.
+     */
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
+};
+
+/**
+ * Container class that encapsulates the result from a Halo API call.
+ */
+export type SurprenantGruntModelsHaloApiResultContainerOfPlayerCustomizationCollectionAndHaloApiErrorContainer = {
+    result?: SurprenantGruntModelsHaloInfinitePlayerCustomizationCollection | null;
+    /**
+     * Container class used to encapsulate any API errors.
+     */
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
+};
+
+/**
+ * Container class that encapsulates the result from a Halo API call.
+ */
+export type SurprenantGruntModelsHaloApiResultContainerOfPlayerDailyCustomExperienceAndHaloApiErrorContainer = {
+    result?: SurprenantGruntModelsHaloInfinitePlayerDailyCustomExperience | null;
+    /**
+     * Container class used to encapsulate any API errors.
+     */
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
+};
+
+/**
+ * Container class that encapsulates the result from a Halo API call.
+ */
+export type SurprenantGruntModelsHaloApiResultContainerOfPlayerMatchCountAndHaloApiErrorContainer = {
+    result?: SurprenantGruntModelsHaloInfinitePlayerMatchCount | null;
+    /**
+     * Container class used to encapsulate any API errors.
+     */
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
+};
+
+/**
+ * Container class that encapsulates the result from a Halo API call.
+ */
+export type SurprenantGruntModelsHaloApiResultContainerOfPlayerServiceRecordAndHaloApiErrorContainer = {
+    result?: SurprenantGruntModelsHaloInfinitePlayerServiceRecord | null;
+    /**
+     * Container class used to encapsulate any API errors.
+     */
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
+};
+
+/**
+ * Container class that encapsulates the result from a Halo API call.
+ */
+export type SurprenantGruntModelsHaloApiResultContainerOfPlayerSkillResultContainerAndHaloApiErrorContainer = {
+    result?: SurprenantGruntModelsHaloInfinitePlayerSkillResultContainer | null;
+    /**
+     * Container class used to encapsulate any API errors.
+     */
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
+};
+
+/**
+ * Container class that encapsulates the result from a Halo API call.
+ */
+export type SurprenantGruntModelsHaloApiResultContainerOfPlaylistConfigurationAndHaloApiErrorContainer = {
+    result?: SurprenantGruntModelsHaloInfinitePlaylistConfiguration | null;
+    /**
+     * Container class used to encapsulate any API errors.
+     */
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
+};
+
+/**
+ * Container class that encapsulates the result from a Halo API call.
+ */
+export type SurprenantGruntModelsHaloApiResultContainerOfPlaylistCsrResultContainerAndHaloApiErrorContainer = {
+    result?: SurprenantGruntModelsHaloInfinitePlaylistCsrResultContainer | null;
+    /**
+     * Container class used to encapsulate any API errors.
+     */
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
+};
+
+/**
+ * Container class that encapsulates the result from a Halo API call.
+ */
+export type SurprenantGruntModelsHaloApiResultContainerOfRewardTrackResultContainerAndHaloApiErrorContainer = {
+    result?: SurprenantGruntModelsHaloInfiniteRewardTrackResultContainer | null;
+    /**
+     * Container class used to encapsulate any API errors.
+     */
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
+};
+
+/**
+ * Container class that encapsulates the result from a Halo API call.
+ */
+export type SurprenantGruntModelsHaloApiResultContainerOfSeasonCalendarAndHaloApiErrorContainer = {
+    result?: SurprenantGruntModelsHaloInfiniteSeasonCalendar | null;
+    /**
+     * Container class used to encapsulate any API errors.
+     */
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
+};
+
+/**
+ * Container class that encapsulates the result from a Halo API call.
+ */
+export type SurprenantGruntModelsHaloApiResultContainerOfStoreItemAndHaloApiErrorContainer = {
+    result?: SurprenantGruntModelsHaloInfiniteStoreItem | null;
+    /**
+     * Container class used to encapsulate any API errors.
+     */
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
+};
+
+/**
+ * Container class that encapsulates the result from a Halo API call.
+ */
+export type SurprenantGruntModelsHaloApiResultContainerOfUserAndHaloApiErrorContainer = {
+    result?: SurprenantGruntModelsUser | null;
     /**
      * Container class used to encapsulate any API errors.
      */
@@ -1524,7 +1524,7 @@ export type EconomyArmorCoreCustomizationErrors = {
     /**
      * The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
      */
-    400: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteArmorCore_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    400: SurprenantGruntModelsHaloApiResultContainerOfArmorCoreAndHaloApiErrorContainer;
     /**
      * The X-Api-Key header is missing or invalid.
      */
@@ -1532,19 +1532,19 @@ export type EconomyArmorCoreCustomizationErrors = {
     /**
      * Halo could not find the requested player, match, playlist, asset, or other resource.
      */
-    404: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteArmorCore_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    404: SurprenantGruntModelsHaloApiResultContainerOfArmorCoreAndHaloApiErrorContainer;
     /**
      * The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
      */
-    429: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteArmorCore_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    429: SurprenantGruntModelsHaloApiResultContainerOfArmorCoreAndHaloApiErrorContainer;
     /**
      * The gateway could not authenticate to Halo or get a usable upstream response after retries.
      */
-    502: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteArmorCore_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    502: SurprenantGruntModelsHaloApiResultContainerOfArmorCoreAndHaloApiErrorContainer;
     /**
      * Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
      */
-    503: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteArmorCore_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    503: SurprenantGruntModelsHaloApiResultContainerOfArmorCoreAndHaloApiErrorContainer;
 };
 
 export type EconomyArmorCoreCustomizationError = EconomyArmorCoreCustomizationErrors[keyof EconomyArmorCoreCustomizationErrors];
@@ -1553,7 +1553,7 @@ export type EconomyArmorCoreCustomizationResponses = {
     /**
      * OK
      */
-    200: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteArmorCore_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    200: SurprenantGruntModelsHaloApiResultContainerOfArmorCoreAndHaloApiErrorContainer;
 };
 
 export type EconomyArmorCoreCustomizationResponse = EconomyArmorCoreCustomizationResponses[keyof EconomyArmorCoreCustomizationResponses];
@@ -1574,7 +1574,7 @@ export type EconomyArmorCoresCustomizationErrors = {
     /**
      * The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
      */
-    400: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteArmorCoreCollection_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    400: SurprenantGruntModelsHaloApiResultContainerOfArmorCoreCollectionAndHaloApiErrorContainer;
     /**
      * The X-Api-Key header is missing or invalid.
      */
@@ -1582,19 +1582,19 @@ export type EconomyArmorCoresCustomizationErrors = {
     /**
      * Halo could not find the requested player, match, playlist, asset, or other resource.
      */
-    404: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteArmorCoreCollection_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    404: SurprenantGruntModelsHaloApiResultContainerOfArmorCoreCollectionAndHaloApiErrorContainer;
     /**
      * The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
      */
-    429: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteArmorCoreCollection_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    429: SurprenantGruntModelsHaloApiResultContainerOfArmorCoreCollectionAndHaloApiErrorContainer;
     /**
      * The gateway could not authenticate to Halo or get a usable upstream response after retries.
      */
-    502: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteArmorCoreCollection_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    502: SurprenantGruntModelsHaloApiResultContainerOfArmorCoreCollectionAndHaloApiErrorContainer;
     /**
      * Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
      */
-    503: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteArmorCoreCollection_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    503: SurprenantGruntModelsHaloApiResultContainerOfArmorCoreCollectionAndHaloApiErrorContainer;
 };
 
 export type EconomyArmorCoresCustomizationError = EconomyArmorCoresCustomizationErrors[keyof EconomyArmorCoresCustomizationErrors];
@@ -1603,7 +1603,7 @@ export type EconomyArmorCoresCustomizationResponses = {
     /**
      * OK
      */
-    200: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteArmorCoreCollection_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    200: SurprenantGruntModelsHaloApiResultContainerOfArmorCoreCollectionAndHaloApiErrorContainer;
 };
 
 export type EconomyArmorCoresCustomizationResponse = EconomyArmorCoresCustomizationResponses[keyof EconomyArmorCoresCustomizationResponses];
@@ -1624,7 +1624,7 @@ export type EconomyGetMultiplePlayersCustomizationErrors = {
     /**
      * The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
      */
-    400: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerCustomizationCollection_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    400: SurprenantGruntModelsHaloApiResultContainerOfPlayerCustomizationCollectionAndHaloApiErrorContainer;
     /**
      * The X-Api-Key header is missing or invalid.
      */
@@ -1632,19 +1632,19 @@ export type EconomyGetMultiplePlayersCustomizationErrors = {
     /**
      * Halo could not find the requested player, match, playlist, asset, or other resource.
      */
-    404: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerCustomizationCollection_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    404: SurprenantGruntModelsHaloApiResultContainerOfPlayerCustomizationCollectionAndHaloApiErrorContainer;
     /**
      * The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
      */
-    429: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerCustomizationCollection_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    429: SurprenantGruntModelsHaloApiResultContainerOfPlayerCustomizationCollectionAndHaloApiErrorContainer;
     /**
      * The gateway could not authenticate to Halo or get a usable upstream response after retries.
      */
-    502: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerCustomizationCollection_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    502: SurprenantGruntModelsHaloApiResultContainerOfPlayerCustomizationCollectionAndHaloApiErrorContainer;
     /**
      * Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
      */
-    503: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerCustomizationCollection_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    503: SurprenantGruntModelsHaloApiResultContainerOfPlayerCustomizationCollectionAndHaloApiErrorContainer;
 };
 
 export type EconomyGetMultiplePlayersCustomizationError = EconomyGetMultiplePlayersCustomizationErrors[keyof EconomyGetMultiplePlayersCustomizationErrors];
@@ -1653,7 +1653,7 @@ export type EconomyGetMultiplePlayersCustomizationResponses = {
     /**
      * OK
      */
-    200: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerCustomizationCollection_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    200: SurprenantGruntModelsHaloApiResultContainerOfPlayerCustomizationCollectionAndHaloApiErrorContainer;
 };
 
 export type EconomyGetMultiplePlayersCustomizationResponse = EconomyGetMultiplePlayersCustomizationResponses[keyof EconomyGetMultiplePlayersCustomizationResponses];
@@ -1674,7 +1674,7 @@ export type EconomyPlayerAppearanceCustomizationErrors = {
     /**
      * The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
      */
-    400: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteAppearanceCustomization_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    400: SurprenantGruntModelsHaloApiResultContainerOfAppearanceCustomizationAndHaloApiErrorContainer;
     /**
      * The X-Api-Key header is missing or invalid.
      */
@@ -1682,19 +1682,19 @@ export type EconomyPlayerAppearanceCustomizationErrors = {
     /**
      * Halo could not find the requested player, match, playlist, asset, or other resource.
      */
-    404: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteAppearanceCustomization_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    404: SurprenantGruntModelsHaloApiResultContainerOfAppearanceCustomizationAndHaloApiErrorContainer;
     /**
      * The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
      */
-    429: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteAppearanceCustomization_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    429: SurprenantGruntModelsHaloApiResultContainerOfAppearanceCustomizationAndHaloApiErrorContainer;
     /**
      * The gateway could not authenticate to Halo or get a usable upstream response after retries.
      */
-    502: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteAppearanceCustomization_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    502: SurprenantGruntModelsHaloApiResultContainerOfAppearanceCustomizationAndHaloApiErrorContainer;
     /**
      * Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
      */
-    503: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteAppearanceCustomization_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    503: SurprenantGruntModelsHaloApiResultContainerOfAppearanceCustomizationAndHaloApiErrorContainer;
 };
 
 export type EconomyPlayerAppearanceCustomizationError = EconomyPlayerAppearanceCustomizationErrors[keyof EconomyPlayerAppearanceCustomizationErrors];
@@ -1703,7 +1703,7 @@ export type EconomyPlayerAppearanceCustomizationResponses = {
     /**
      * OK
      */
-    200: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteAppearanceCustomization_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    200: SurprenantGruntModelsHaloApiResultContainerOfAppearanceCustomizationAndHaloApiErrorContainer;
 };
 
 export type EconomyPlayerAppearanceCustomizationResponse = EconomyPlayerAppearanceCustomizationResponses[keyof EconomyPlayerAppearanceCustomizationResponses];
@@ -1724,7 +1724,7 @@ export type EconomyPlayerPublicCustomizationErrors = {
     /**
      * The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
      */
-    400: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteCustomizationData_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    400: SurprenantGruntModelsHaloApiResultContainerOfCustomizationDataAndHaloApiErrorContainer;
     /**
      * The X-Api-Key header is missing or invalid.
      */
@@ -1732,19 +1732,19 @@ export type EconomyPlayerPublicCustomizationErrors = {
     /**
      * Halo could not find the requested player, match, playlist, asset, or other resource.
      */
-    404: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteCustomizationData_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    404: SurprenantGruntModelsHaloApiResultContainerOfCustomizationDataAndHaloApiErrorContainer;
     /**
      * The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
      */
-    429: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteCustomizationData_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    429: SurprenantGruntModelsHaloApiResultContainerOfCustomizationDataAndHaloApiErrorContainer;
     /**
      * The gateway could not authenticate to Halo or get a usable upstream response after retries.
      */
-    502: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteCustomizationData_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    502: SurprenantGruntModelsHaloApiResultContainerOfCustomizationDataAndHaloApiErrorContainer;
     /**
      * Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
      */
-    503: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteCustomizationData_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    503: SurprenantGruntModelsHaloApiResultContainerOfCustomizationDataAndHaloApiErrorContainer;
 };
 
 export type EconomyPlayerPublicCustomizationError = EconomyPlayerPublicCustomizationErrors[keyof EconomyPlayerPublicCustomizationErrors];
@@ -1753,7 +1753,7 @@ export type EconomyPlayerPublicCustomizationResponses = {
     /**
      * OK
      */
-    200: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteCustomizationData_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    200: SurprenantGruntModelsHaloApiResultContainerOfCustomizationDataAndHaloApiErrorContainer;
 };
 
 export type EconomyPlayerPublicCustomizationResponse = EconomyPlayerPublicCustomizationResponses[keyof EconomyPlayerPublicCustomizationResponses];
@@ -1774,7 +1774,7 @@ export type GameCmsGetCustomizationCatalogErrors = {
     /**
      * The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
      */
-    400: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteInventoryDefinition_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    400: SurprenantGruntModelsHaloApiResultContainerOfInventoryDefinitionAndHaloApiErrorContainer;
     /**
      * The X-Api-Key header is missing or invalid.
      */
@@ -1782,19 +1782,19 @@ export type GameCmsGetCustomizationCatalogErrors = {
     /**
      * Halo could not find the requested player, match, playlist, asset, or other resource.
      */
-    404: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteInventoryDefinition_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    404: SurprenantGruntModelsHaloApiResultContainerOfInventoryDefinitionAndHaloApiErrorContainer;
     /**
      * The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
      */
-    429: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteInventoryDefinition_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    429: SurprenantGruntModelsHaloApiResultContainerOfInventoryDefinitionAndHaloApiErrorContainer;
     /**
      * The gateway could not authenticate to Halo or get a usable upstream response after retries.
      */
-    502: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteInventoryDefinition_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    502: SurprenantGruntModelsHaloApiResultContainerOfInventoryDefinitionAndHaloApiErrorContainer;
     /**
      * Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
      */
-    503: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteInventoryDefinition_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    503: SurprenantGruntModelsHaloApiResultContainerOfInventoryDefinitionAndHaloApiErrorContainer;
 };
 
 export type GameCmsGetCustomizationCatalogError = GameCmsGetCustomizationCatalogErrors[keyof GameCmsGetCustomizationCatalogErrors];
@@ -1803,7 +1803,7 @@ export type GameCmsGetCustomizationCatalogResponses = {
     /**
      * OK
      */
-    200: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteInventoryDefinition_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    200: SurprenantGruntModelsHaloApiResultContainerOfInventoryDefinitionAndHaloApiErrorContainer;
 };
 
 export type GameCmsGetCustomizationCatalogResponse = GameCmsGetCustomizationCatalogResponses[keyof GameCmsGetCustomizationCatalogResponses];
@@ -1824,7 +1824,7 @@ export type GameCmsGetImageErrors = {
     /**
      * The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
      */
-    400: SurprenantGruntModelsHaloApiResultContainer2SystemByte___SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    400: SurprenantGruntModelsHaloApiResultContainerOfByteArrayAndHaloApiErrorContainer;
     /**
      * The X-Api-Key header is missing or invalid.
      */
@@ -1832,19 +1832,19 @@ export type GameCmsGetImageErrors = {
     /**
      * Halo could not find the requested player, match, playlist, asset, or other resource.
      */
-    404: SurprenantGruntModelsHaloApiResultContainer2SystemByte___SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    404: SurprenantGruntModelsHaloApiResultContainerOfByteArrayAndHaloApiErrorContainer;
     /**
      * The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
      */
-    429: SurprenantGruntModelsHaloApiResultContainer2SystemByte___SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    429: SurprenantGruntModelsHaloApiResultContainerOfByteArrayAndHaloApiErrorContainer;
     /**
      * The gateway could not authenticate to Halo or get a usable upstream response after retries.
      */
-    502: SurprenantGruntModelsHaloApiResultContainer2SystemByte___SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    502: SurprenantGruntModelsHaloApiResultContainerOfByteArrayAndHaloApiErrorContainer;
     /**
      * Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
      */
-    503: SurprenantGruntModelsHaloApiResultContainer2SystemByte___SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    503: SurprenantGruntModelsHaloApiResultContainerOfByteArrayAndHaloApiErrorContainer;
 };
 
 export type GameCmsGetImageError = GameCmsGetImageErrors[keyof GameCmsGetImageErrors];
@@ -1869,7 +1869,7 @@ export type GameCmsGetEmblemMappingErrors = {
     /**
      * The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
      */
-    400: SurprenantGruntModelsHaloApiResultContainer2SystemCollectionsGenericDictionary2SystemString_SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SystemCollectionsGenericDictionary2SystemString_SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SurprenantGruntModelsHaloInfiniteEmblemImageAssets_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null___SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E___SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    400: SurprenantGruntModelsHaloApiResultContainerOfDictionaryOfStringAndDictionaryOfStringAndEmblemImageAssetsAndHaloApiErrorContainer;
     /**
      * The X-Api-Key header is missing or invalid.
      */
@@ -1877,19 +1877,19 @@ export type GameCmsGetEmblemMappingErrors = {
     /**
      * Halo could not find the requested player, match, playlist, asset, or other resource.
      */
-    404: SurprenantGruntModelsHaloApiResultContainer2SystemCollectionsGenericDictionary2SystemString_SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SystemCollectionsGenericDictionary2SystemString_SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SurprenantGruntModelsHaloInfiniteEmblemImageAssets_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null___SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E___SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    404: SurprenantGruntModelsHaloApiResultContainerOfDictionaryOfStringAndDictionaryOfStringAndEmblemImageAssetsAndHaloApiErrorContainer;
     /**
      * The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
      */
-    429: SurprenantGruntModelsHaloApiResultContainer2SystemCollectionsGenericDictionary2SystemString_SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SystemCollectionsGenericDictionary2SystemString_SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SurprenantGruntModelsHaloInfiniteEmblemImageAssets_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null___SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E___SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    429: SurprenantGruntModelsHaloApiResultContainerOfDictionaryOfStringAndDictionaryOfStringAndEmblemImageAssetsAndHaloApiErrorContainer;
     /**
      * The gateway could not authenticate to Halo or get a usable upstream response after retries.
      */
-    502: SurprenantGruntModelsHaloApiResultContainer2SystemCollectionsGenericDictionary2SystemString_SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SystemCollectionsGenericDictionary2SystemString_SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SurprenantGruntModelsHaloInfiniteEmblemImageAssets_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null___SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E___SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    502: SurprenantGruntModelsHaloApiResultContainerOfDictionaryOfStringAndDictionaryOfStringAndEmblemImageAssetsAndHaloApiErrorContainer;
     /**
      * Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
      */
-    503: SurprenantGruntModelsHaloApiResultContainer2SystemCollectionsGenericDictionary2SystemString_SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SystemCollectionsGenericDictionary2SystemString_SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SurprenantGruntModelsHaloInfiniteEmblemImageAssets_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null___SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E___SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    503: SurprenantGruntModelsHaloApiResultContainerOfDictionaryOfStringAndDictionaryOfStringAndEmblemImageAssetsAndHaloApiErrorContainer;
 };
 
 export type GameCmsGetEmblemMappingError = GameCmsGetEmblemMappingErrors[keyof GameCmsGetEmblemMappingErrors];
@@ -1898,7 +1898,7 @@ export type GameCmsGetEmblemMappingResponses = {
     /**
      * OK
      */
-    200: SurprenantGruntModelsHaloApiResultContainer2SystemCollectionsGenericDictionary2SystemString_SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SystemCollectionsGenericDictionary2SystemString_SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SurprenantGruntModelsHaloInfiniteEmblemImageAssets_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null___SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E___SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    200: SurprenantGruntModelsHaloApiResultContainerOfDictionaryOfStringAndDictionaryOfStringAndEmblemImageAssetsAndHaloApiErrorContainer;
 };
 
 export type GameCmsGetEmblemMappingResponse = GameCmsGetEmblemMappingResponses[keyof GameCmsGetEmblemMappingResponses];
@@ -1919,7 +1919,7 @@ export type GameCmsWaypointGetImageErrors = {
     /**
      * The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
      */
-    400: SurprenantGruntModelsHaloApiResultContainer2SystemByte___SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    400: SurprenantGruntModelsHaloApiResultContainerOfByteArrayAndHaloApiErrorContainer;
     /**
      * The X-Api-Key header is missing or invalid.
      */
@@ -1927,19 +1927,19 @@ export type GameCmsWaypointGetImageErrors = {
     /**
      * Halo could not find the requested player, match, playlist, asset, or other resource.
      */
-    404: SurprenantGruntModelsHaloApiResultContainer2SystemByte___SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    404: SurprenantGruntModelsHaloApiResultContainerOfByteArrayAndHaloApiErrorContainer;
     /**
      * The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
      */
-    429: SurprenantGruntModelsHaloApiResultContainer2SystemByte___SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    429: SurprenantGruntModelsHaloApiResultContainerOfByteArrayAndHaloApiErrorContainer;
     /**
      * The gateway could not authenticate to Halo or get a usable upstream response after retries.
      */
-    502: SurprenantGruntModelsHaloApiResultContainer2SystemByte___SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    502: SurprenantGruntModelsHaloApiResultContainerOfByteArrayAndHaloApiErrorContainer;
     /**
      * Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
      */
-    503: SurprenantGruntModelsHaloApiResultContainer2SystemByte___SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    503: SurprenantGruntModelsHaloApiResultContainerOfByteArrayAndHaloApiErrorContainer;
 };
 
 export type GameCmsWaypointGetImageError = GameCmsWaypointGetImageErrors[keyof GameCmsWaypointGetImageErrors];
@@ -1973,7 +1973,7 @@ export type GameCmsGetItemErrors = {
     /**
      * The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
      */
-    400: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteInGameItem_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    400: SurprenantGruntModelsHaloApiResultContainerOfInGameItemAndHaloApiErrorContainer;
     /**
      * The X-Api-Key header is missing or invalid.
      */
@@ -1981,19 +1981,19 @@ export type GameCmsGetItemErrors = {
     /**
      * Halo could not find the requested player, match, playlist, asset, or other resource.
      */
-    404: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteInGameItem_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    404: SurprenantGruntModelsHaloApiResultContainerOfInGameItemAndHaloApiErrorContainer;
     /**
      * The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
      */
-    429: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteInGameItem_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    429: SurprenantGruntModelsHaloApiResultContainerOfInGameItemAndHaloApiErrorContainer;
     /**
      * The gateway could not authenticate to Halo or get a usable upstream response after retries.
      */
-    502: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteInGameItem_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    502: SurprenantGruntModelsHaloApiResultContainerOfInGameItemAndHaloApiErrorContainer;
     /**
      * Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
      */
-    503: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteInGameItem_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    503: SurprenantGruntModelsHaloApiResultContainerOfInGameItemAndHaloApiErrorContainer;
 };
 
 export type GameCmsGetItemError = GameCmsGetItemErrors[keyof GameCmsGetItemErrors];
@@ -2002,7 +2002,7 @@ export type GameCmsGetItemResponses = {
     /**
      * OK
      */
-    200: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteInGameItem_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    200: SurprenantGruntModelsHaloApiResultContainerOfInGameItemAndHaloApiErrorContainer;
 };
 
 export type GameCmsGetItemResponse = GameCmsGetItemResponses[keyof GameCmsGetItemResponses];
@@ -2018,7 +2018,7 @@ export type GameCmsGetSeasonCalendarErrors = {
     /**
      * The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
      */
-    400: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteSeasonCalendar_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    400: SurprenantGruntModelsHaloApiResultContainerOfSeasonCalendarAndHaloApiErrorContainer;
     /**
      * The X-Api-Key header is missing or invalid.
      */
@@ -2026,19 +2026,19 @@ export type GameCmsGetSeasonCalendarErrors = {
     /**
      * Halo could not find the requested player, match, playlist, asset, or other resource.
      */
-    404: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteSeasonCalendar_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    404: SurprenantGruntModelsHaloApiResultContainerOfSeasonCalendarAndHaloApiErrorContainer;
     /**
      * The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
      */
-    429: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteSeasonCalendar_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    429: SurprenantGruntModelsHaloApiResultContainerOfSeasonCalendarAndHaloApiErrorContainer;
     /**
      * The gateway could not authenticate to Halo or get a usable upstream response after retries.
      */
-    502: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteSeasonCalendar_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    502: SurprenantGruntModelsHaloApiResultContainerOfSeasonCalendarAndHaloApiErrorContainer;
     /**
      * Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
      */
-    503: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteSeasonCalendar_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    503: SurprenantGruntModelsHaloApiResultContainerOfSeasonCalendarAndHaloApiErrorContainer;
 };
 
 export type GameCmsGetSeasonCalendarError = GameCmsGetSeasonCalendarErrors[keyof GameCmsGetSeasonCalendarErrors];
@@ -2047,7 +2047,7 @@ export type GameCmsGetSeasonCalendarResponses = {
     /**
      * OK
      */
-    200: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteSeasonCalendar_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    200: SurprenantGruntModelsHaloApiResultContainerOfSeasonCalendarAndHaloApiErrorContainer;
 };
 
 export type GameCmsGetSeasonCalendarResponse = GameCmsGetSeasonCalendarResponses[keyof GameCmsGetSeasonCalendarResponses];
@@ -2063,7 +2063,7 @@ export type GameCmsGetCsrCalendarErrors = {
     /**
      * The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
      */
-    400: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteSeasonCalendar_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    400: SurprenantGruntModelsHaloApiResultContainerOfSeasonCalendarAndHaloApiErrorContainer;
     /**
      * The X-Api-Key header is missing or invalid.
      */
@@ -2071,19 +2071,19 @@ export type GameCmsGetCsrCalendarErrors = {
     /**
      * Halo could not find the requested player, match, playlist, asset, or other resource.
      */
-    404: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteSeasonCalendar_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    404: SurprenantGruntModelsHaloApiResultContainerOfSeasonCalendarAndHaloApiErrorContainer;
     /**
      * The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
      */
-    429: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteSeasonCalendar_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    429: SurprenantGruntModelsHaloApiResultContainerOfSeasonCalendarAndHaloApiErrorContainer;
     /**
      * The gateway could not authenticate to Halo or get a usable upstream response after retries.
      */
-    502: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteSeasonCalendar_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    502: SurprenantGruntModelsHaloApiResultContainerOfSeasonCalendarAndHaloApiErrorContainer;
     /**
      * Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
      */
-    503: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteSeasonCalendar_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    503: SurprenantGruntModelsHaloApiResultContainerOfSeasonCalendarAndHaloApiErrorContainer;
 };
 
 export type GameCmsGetCsrCalendarError = GameCmsGetCsrCalendarErrors[keyof GameCmsGetCsrCalendarErrors];
@@ -2092,7 +2092,7 @@ export type GameCmsGetCsrCalendarResponses = {
     /**
      * OK
      */
-    200: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteSeasonCalendar_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    200: SurprenantGruntModelsHaloApiResultContainerOfSeasonCalendarAndHaloApiErrorContainer;
 };
 
 export type GameCmsGetCsrCalendarResponse = GameCmsGetCsrCalendarResponses[keyof GameCmsGetCsrCalendarResponses];
@@ -2113,7 +2113,7 @@ export type GameCmsGetCareerRanksErrors = {
     /**
      * The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
      */
-    400: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteCareerTrackContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    400: SurprenantGruntModelsHaloApiResultContainerOfCareerTrackContainerAndHaloApiErrorContainer;
     /**
      * The X-Api-Key header is missing or invalid.
      */
@@ -2121,19 +2121,19 @@ export type GameCmsGetCareerRanksErrors = {
     /**
      * Halo could not find the requested player, match, playlist, asset, or other resource.
      */
-    404: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteCareerTrackContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    404: SurprenantGruntModelsHaloApiResultContainerOfCareerTrackContainerAndHaloApiErrorContainer;
     /**
      * The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
      */
-    429: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteCareerTrackContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    429: SurprenantGruntModelsHaloApiResultContainerOfCareerTrackContainerAndHaloApiErrorContainer;
     /**
      * The gateway could not authenticate to Halo or get a usable upstream response after retries.
      */
-    502: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteCareerTrackContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    502: SurprenantGruntModelsHaloApiResultContainerOfCareerTrackContainerAndHaloApiErrorContainer;
     /**
      * Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
      */
-    503: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteCareerTrackContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    503: SurprenantGruntModelsHaloApiResultContainerOfCareerTrackContainerAndHaloApiErrorContainer;
 };
 
 export type GameCmsGetCareerRanksError = GameCmsGetCareerRanksErrors[keyof GameCmsGetCareerRanksErrors];
@@ -2142,7 +2142,7 @@ export type GameCmsGetCareerRanksResponses = {
     /**
      * OK
      */
-    200: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteCareerTrackContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    200: SurprenantGruntModelsHaloApiResultContainerOfCareerTrackContainerAndHaloApiErrorContainer;
 };
 
 export type GameCmsGetCareerRanksResponse = GameCmsGetCareerRanksResponses[keyof GameCmsGetCareerRanksResponses];
@@ -2158,7 +2158,7 @@ export type GameCmsGetPlayNowButtonSettingsErrors = {
     /**
      * The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
      */
-    400: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteFallbackPlaylist_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    400: SurprenantGruntModelsHaloApiResultContainerOfFallbackPlaylistAndHaloApiErrorContainer;
     /**
      * The X-Api-Key header is missing or invalid.
      */
@@ -2166,19 +2166,19 @@ export type GameCmsGetPlayNowButtonSettingsErrors = {
     /**
      * Halo could not find the requested player, match, playlist, asset, or other resource.
      */
-    404: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteFallbackPlaylist_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    404: SurprenantGruntModelsHaloApiResultContainerOfFallbackPlaylistAndHaloApiErrorContainer;
     /**
      * The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
      */
-    429: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteFallbackPlaylist_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    429: SurprenantGruntModelsHaloApiResultContainerOfFallbackPlaylistAndHaloApiErrorContainer;
     /**
      * The gateway could not authenticate to Halo or get a usable upstream response after retries.
      */
-    502: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteFallbackPlaylist_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    502: SurprenantGruntModelsHaloApiResultContainerOfFallbackPlaylistAndHaloApiErrorContainer;
     /**
      * Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
      */
-    503: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteFallbackPlaylist_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    503: SurprenantGruntModelsHaloApiResultContainerOfFallbackPlaylistAndHaloApiErrorContainer;
 };
 
 export type GameCmsGetPlayNowButtonSettingsError = GameCmsGetPlayNowButtonSettingsErrors[keyof GameCmsGetPlayNowButtonSettingsErrors];
@@ -2187,7 +2187,7 @@ export type GameCmsGetPlayNowButtonSettingsResponses = {
     /**
      * OK
      */
-    200: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteFallbackPlaylist_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    200: SurprenantGruntModelsHaloApiResultContainerOfFallbackPlaylistAndHaloApiErrorContainer;
 };
 
 export type GameCmsGetPlayNowButtonSettingsResponse = GameCmsGetPlayNowButtonSettingsResponses[keyof GameCmsGetPlayNowButtonSettingsResponses];
@@ -2208,7 +2208,7 @@ export type GameCmsGetPlaylistAssetErrors = {
     /**
      * The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
      */
-    400: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlaylistConfiguration_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    400: SurprenantGruntModelsHaloApiResultContainerOfPlaylistConfigurationAndHaloApiErrorContainer;
     /**
      * The X-Api-Key header is missing or invalid.
      */
@@ -2216,19 +2216,19 @@ export type GameCmsGetPlaylistAssetErrors = {
     /**
      * Halo could not find the requested player, match, playlist, asset, or other resource.
      */
-    404: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlaylistConfiguration_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    404: SurprenantGruntModelsHaloApiResultContainerOfPlaylistConfigurationAndHaloApiErrorContainer;
     /**
      * The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
      */
-    429: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlaylistConfiguration_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    429: SurprenantGruntModelsHaloApiResultContainerOfPlaylistConfigurationAndHaloApiErrorContainer;
     /**
      * The gateway could not authenticate to Halo or get a usable upstream response after retries.
      */
-    502: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlaylistConfiguration_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    502: SurprenantGruntModelsHaloApiResultContainerOfPlaylistConfigurationAndHaloApiErrorContainer;
     /**
      * Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
      */
-    503: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlaylistConfiguration_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    503: SurprenantGruntModelsHaloApiResultContainerOfPlaylistConfigurationAndHaloApiErrorContainer;
 };
 
 export type GameCmsGetPlaylistAssetError = GameCmsGetPlaylistAssetErrors[keyof GameCmsGetPlaylistAssetErrors];
@@ -2237,7 +2237,7 @@ export type GameCmsGetPlaylistAssetResponses = {
     /**
      * OK
      */
-    200: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlaylistConfiguration_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    200: SurprenantGruntModelsHaloApiResultContainerOfPlaylistConfigurationAndHaloApiErrorContainer;
 };
 
 export type GameCmsGetPlaylistAssetResponse = GameCmsGetPlaylistAssetResponses[keyof GameCmsGetPlaylistAssetResponses];
@@ -2258,7 +2258,7 @@ export type EconomyGetSoftCurrencyOffersErrors = {
     /**
      * The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
      */
-    400: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteStoreItem_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    400: SurprenantGruntModelsHaloApiResultContainerOfStoreItemAndHaloApiErrorContainer;
     /**
      * The X-Api-Key header is missing or invalid.
      */
@@ -2266,19 +2266,19 @@ export type EconomyGetSoftCurrencyOffersErrors = {
     /**
      * Halo could not find the requested player, match, playlist, asset, or other resource.
      */
-    404: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteStoreItem_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    404: SurprenantGruntModelsHaloApiResultContainerOfStoreItemAndHaloApiErrorContainer;
     /**
      * The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
      */
-    429: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteStoreItem_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    429: SurprenantGruntModelsHaloApiResultContainerOfStoreItemAndHaloApiErrorContainer;
     /**
      * The gateway could not authenticate to Halo or get a usable upstream response after retries.
      */
-    502: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteStoreItem_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    502: SurprenantGruntModelsHaloApiResultContainerOfStoreItemAndHaloApiErrorContainer;
     /**
      * Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
      */
-    503: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteStoreItem_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    503: SurprenantGruntModelsHaloApiResultContainerOfStoreItemAndHaloApiErrorContainer;
 };
 
 export type EconomyGetSoftCurrencyOffersError = EconomyGetSoftCurrencyOffersErrors[keyof EconomyGetSoftCurrencyOffersErrors];
@@ -2287,7 +2287,7 @@ export type EconomyGetSoftCurrencyOffersResponses = {
     /**
      * OK
      */
-    200: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteStoreItem_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    200: SurprenantGruntModelsHaloApiResultContainerOfStoreItemAndHaloApiErrorContainer;
 };
 
 export type EconomyGetSoftCurrencyOffersResponse = EconomyGetSoftCurrencyOffersResponses[keyof EconomyGetSoftCurrencyOffersResponses];
@@ -2308,7 +2308,7 @@ export type EconomyGetCustomizationOffersErrors = {
     /**
      * The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
      */
-    400: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteStoreItem_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    400: SurprenantGruntModelsHaloApiResultContainerOfStoreItemAndHaloApiErrorContainer;
     /**
      * The X-Api-Key header is missing or invalid.
      */
@@ -2316,19 +2316,19 @@ export type EconomyGetCustomizationOffersErrors = {
     /**
      * Halo could not find the requested player, match, playlist, asset, or other resource.
      */
-    404: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteStoreItem_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    404: SurprenantGruntModelsHaloApiResultContainerOfStoreItemAndHaloApiErrorContainer;
     /**
      * The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
      */
-    429: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteStoreItem_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    429: SurprenantGruntModelsHaloApiResultContainerOfStoreItemAndHaloApiErrorContainer;
     /**
      * The gateway could not authenticate to Halo or get a usable upstream response after retries.
      */
-    502: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteStoreItem_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    502: SurprenantGruntModelsHaloApiResultContainerOfStoreItemAndHaloApiErrorContainer;
     /**
      * Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
      */
-    503: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteStoreItem_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    503: SurprenantGruntModelsHaloApiResultContainerOfStoreItemAndHaloApiErrorContainer;
 };
 
 export type EconomyGetCustomizationOffersError = EconomyGetCustomizationOffersErrors[keyof EconomyGetCustomizationOffersErrors];
@@ -2337,7 +2337,7 @@ export type EconomyGetCustomizationOffersResponses = {
     /**
      * OK
      */
-    200: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteStoreItem_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    200: SurprenantGruntModelsHaloApiResultContainerOfStoreItemAndHaloApiErrorContainer;
 };
 
 export type EconomyGetCustomizationOffersResponse = EconomyGetCustomizationOffersResponses[keyof EconomyGetCustomizationOffersResponses];
@@ -2362,7 +2362,7 @@ export type EconomyGetCareerRanksErrors = {
     /**
      * The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
      */
-    400: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteRewardTrackResultContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    400: SurprenantGruntModelsHaloApiResultContainerOfRewardTrackResultContainerAndHaloApiErrorContainer;
     /**
      * The X-Api-Key header is missing or invalid.
      */
@@ -2370,19 +2370,19 @@ export type EconomyGetCareerRanksErrors = {
     /**
      * Halo could not find the requested player, match, playlist, asset, or other resource.
      */
-    404: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteRewardTrackResultContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    404: SurprenantGruntModelsHaloApiResultContainerOfRewardTrackResultContainerAndHaloApiErrorContainer;
     /**
      * The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
      */
-    429: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteRewardTrackResultContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    429: SurprenantGruntModelsHaloApiResultContainerOfRewardTrackResultContainerAndHaloApiErrorContainer;
     /**
      * The gateway could not authenticate to Halo or get a usable upstream response after retries.
      */
-    502: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteRewardTrackResultContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    502: SurprenantGruntModelsHaloApiResultContainerOfRewardTrackResultContainerAndHaloApiErrorContainer;
     /**
      * Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
      */
-    503: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteRewardTrackResultContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    503: SurprenantGruntModelsHaloApiResultContainerOfRewardTrackResultContainerAndHaloApiErrorContainer;
 };
 
 export type EconomyGetCareerRanksError = EconomyGetCareerRanksErrors[keyof EconomyGetCareerRanksErrors];
@@ -2391,7 +2391,7 @@ export type EconomyGetCareerRanksResponses = {
     /**
      * OK
      */
-    200: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteRewardTrackResultContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    200: SurprenantGruntModelsHaloApiResultContainerOfRewardTrackResultContainerAndHaloApiErrorContainer;
 };
 
 export type EconomyGetCareerRanksResponse = EconomyGetCareerRanksResponses[keyof EconomyGetCareerRanksResponses];
@@ -2421,7 +2421,7 @@ export type StatsGetServiceRecordErrors = {
     /**
      * The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
      */
-    400: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerServiceRecord_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    400: SurprenantGruntModelsHaloApiResultContainerOfPlayerServiceRecordAndHaloApiErrorContainer;
     /**
      * The X-Api-Key header is missing or invalid.
      */
@@ -2429,19 +2429,19 @@ export type StatsGetServiceRecordErrors = {
     /**
      * Halo could not find the requested player, match, playlist, asset, or other resource.
      */
-    404: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerServiceRecord_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    404: SurprenantGruntModelsHaloApiResultContainerOfPlayerServiceRecordAndHaloApiErrorContainer;
     /**
      * The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
      */
-    429: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerServiceRecord_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    429: SurprenantGruntModelsHaloApiResultContainerOfPlayerServiceRecordAndHaloApiErrorContainer;
     /**
      * The gateway could not authenticate to Halo or get a usable upstream response after retries.
      */
-    502: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerServiceRecord_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    502: SurprenantGruntModelsHaloApiResultContainerOfPlayerServiceRecordAndHaloApiErrorContainer;
     /**
      * Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
      */
-    503: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerServiceRecord_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    503: SurprenantGruntModelsHaloApiResultContainerOfPlayerServiceRecordAndHaloApiErrorContainer;
 };
 
 export type StatsGetServiceRecordError = StatsGetServiceRecordErrors[keyof StatsGetServiceRecordErrors];
@@ -2450,7 +2450,7 @@ export type StatsGetServiceRecordResponses = {
     /**
      * OK
      */
-    200: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerServiceRecord_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    200: SurprenantGruntModelsHaloApiResultContainerOfPlayerServiceRecordAndHaloApiErrorContainer;
 };
 
 export type StatsGetServiceRecordResponse = StatsGetServiceRecordResponses[keyof StatsGetServiceRecordResponses];
@@ -2471,7 +2471,7 @@ export type StatsGetCustomExperienceErrors = {
     /**
      * The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
      */
-    400: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerDailyCustomExperience_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    400: SurprenantGruntModelsHaloApiResultContainerOfPlayerDailyCustomExperienceAndHaloApiErrorContainer;
     /**
      * The X-Api-Key header is missing or invalid.
      */
@@ -2479,19 +2479,19 @@ export type StatsGetCustomExperienceErrors = {
     /**
      * Halo could not find the requested player, match, playlist, asset, or other resource.
      */
-    404: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerDailyCustomExperience_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    404: SurprenantGruntModelsHaloApiResultContainerOfPlayerDailyCustomExperienceAndHaloApiErrorContainer;
     /**
      * The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
      */
-    429: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerDailyCustomExperience_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    429: SurprenantGruntModelsHaloApiResultContainerOfPlayerDailyCustomExperienceAndHaloApiErrorContainer;
     /**
      * The gateway could not authenticate to Halo or get a usable upstream response after retries.
      */
-    502: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerDailyCustomExperience_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    502: SurprenantGruntModelsHaloApiResultContainerOfPlayerDailyCustomExperienceAndHaloApiErrorContainer;
     /**
      * Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
      */
-    503: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerDailyCustomExperience_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    503: SurprenantGruntModelsHaloApiResultContainerOfPlayerDailyCustomExperienceAndHaloApiErrorContainer;
 };
 
 export type StatsGetCustomExperienceError = StatsGetCustomExperienceErrors[keyof StatsGetCustomExperienceErrors];
@@ -2500,7 +2500,7 @@ export type StatsGetCustomExperienceResponses = {
     /**
      * OK
      */
-    200: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerDailyCustomExperience_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    200: SurprenantGruntModelsHaloApiResultContainerOfPlayerDailyCustomExperienceAndHaloApiErrorContainer;
 };
 
 export type StatsGetCustomExperienceResponse = StatsGetCustomExperienceResponses[keyof StatsGetCustomExperienceResponses];
@@ -2526,7 +2526,7 @@ export type SkillGetMatchPlayerResultErrors = {
     /**
      * The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
      */
-    400: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerSkillResultContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    400: SurprenantGruntModelsHaloApiResultContainerOfPlayerSkillResultContainerAndHaloApiErrorContainer;
     /**
      * The X-Api-Key header is missing or invalid.
      */
@@ -2534,19 +2534,19 @@ export type SkillGetMatchPlayerResultErrors = {
     /**
      * Halo could not find the requested player, match, playlist, asset, or other resource.
      */
-    404: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerSkillResultContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    404: SurprenantGruntModelsHaloApiResultContainerOfPlayerSkillResultContainerAndHaloApiErrorContainer;
     /**
      * The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
      */
-    429: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerSkillResultContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    429: SurprenantGruntModelsHaloApiResultContainerOfPlayerSkillResultContainerAndHaloApiErrorContainer;
     /**
      * The gateway could not authenticate to Halo or get a usable upstream response after retries.
      */
-    502: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerSkillResultContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    502: SurprenantGruntModelsHaloApiResultContainerOfPlayerSkillResultContainerAndHaloApiErrorContainer;
     /**
      * Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
      */
-    503: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerSkillResultContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    503: SurprenantGruntModelsHaloApiResultContainerOfPlayerSkillResultContainerAndHaloApiErrorContainer;
 };
 
 export type SkillGetMatchPlayerResultError = SkillGetMatchPlayerResultErrors[keyof SkillGetMatchPlayerResultErrors];
@@ -2555,7 +2555,7 @@ export type SkillGetMatchPlayerResultResponses = {
     /**
      * OK
      */
-    200: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerSkillResultContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    200: SurprenantGruntModelsHaloApiResultContainerOfPlayerSkillResultContainerAndHaloApiErrorContainer;
 };
 
 export type SkillGetMatchPlayerResultResponse = SkillGetMatchPlayerResultResponses[keyof SkillGetMatchPlayerResultResponses];
@@ -2581,7 +2581,7 @@ export type SkillGetPlaylistCsrErrors = {
     /**
      * The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
      */
-    400: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlaylistCsrResultContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    400: SurprenantGruntModelsHaloApiResultContainerOfPlaylistCsrResultContainerAndHaloApiErrorContainer;
     /**
      * The X-Api-Key header is missing or invalid.
      */
@@ -2589,19 +2589,19 @@ export type SkillGetPlaylistCsrErrors = {
     /**
      * Halo could not find the requested player, match, playlist, asset, or other resource.
      */
-    404: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlaylistCsrResultContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    404: SurprenantGruntModelsHaloApiResultContainerOfPlaylistCsrResultContainerAndHaloApiErrorContainer;
     /**
      * The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
      */
-    429: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlaylistCsrResultContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    429: SurprenantGruntModelsHaloApiResultContainerOfPlaylistCsrResultContainerAndHaloApiErrorContainer;
     /**
      * The gateway could not authenticate to Halo or get a usable upstream response after retries.
      */
-    502: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlaylistCsrResultContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    502: SurprenantGruntModelsHaloApiResultContainerOfPlaylistCsrResultContainerAndHaloApiErrorContainer;
     /**
      * Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
      */
-    503: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlaylistCsrResultContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    503: SurprenantGruntModelsHaloApiResultContainerOfPlaylistCsrResultContainerAndHaloApiErrorContainer;
 };
 
 export type SkillGetPlaylistCsrError = SkillGetPlaylistCsrErrors[keyof SkillGetPlaylistCsrErrors];
@@ -2610,7 +2610,7 @@ export type SkillGetPlaylistCsrResponses = {
     /**
      * OK
      */
-    200: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlaylistCsrResultContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    200: SurprenantGruntModelsHaloApiResultContainerOfPlaylistCsrResultContainerAndHaloApiErrorContainer;
 };
 
 export type SkillGetPlaylistCsrResponse = SkillGetPlaylistCsrResponses[keyof SkillGetPlaylistCsrResponses];
@@ -2631,7 +2631,7 @@ export type StatsGetMatchCountErrors = {
     /**
      * The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
      */
-    400: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerMatchCount_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    400: SurprenantGruntModelsHaloApiResultContainerOfPlayerMatchCountAndHaloApiErrorContainer;
     /**
      * The X-Api-Key header is missing or invalid.
      */
@@ -2639,19 +2639,19 @@ export type StatsGetMatchCountErrors = {
     /**
      * Halo could not find the requested player, match, playlist, asset, or other resource.
      */
-    404: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerMatchCount_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    404: SurprenantGruntModelsHaloApiResultContainerOfPlayerMatchCountAndHaloApiErrorContainer;
     /**
      * The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
      */
-    429: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerMatchCount_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    429: SurprenantGruntModelsHaloApiResultContainerOfPlayerMatchCountAndHaloApiErrorContainer;
     /**
      * The gateway could not authenticate to Halo or get a usable upstream response after retries.
      */
-    502: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerMatchCount_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    502: SurprenantGruntModelsHaloApiResultContainerOfPlayerMatchCountAndHaloApiErrorContainer;
     /**
      * Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
      */
-    503: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerMatchCount_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    503: SurprenantGruntModelsHaloApiResultContainerOfPlayerMatchCountAndHaloApiErrorContainer;
 };
 
 export type StatsGetMatchCountError = StatsGetMatchCountErrors[keyof StatsGetMatchCountErrors];
@@ -2660,7 +2660,7 @@ export type StatsGetMatchCountResponses = {
     /**
      * OK
      */
-    200: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfinitePlayerMatchCount_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    200: SurprenantGruntModelsHaloApiResultContainerOfPlayerMatchCountAndHaloApiErrorContainer;
 };
 
 export type StatsGetMatchCountResponse = StatsGetMatchCountResponses[keyof StatsGetMatchCountResponses];
@@ -2694,7 +2694,7 @@ export type StatsGetMatchHistoryErrors = {
     /**
      * The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
      */
-    400: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteMatchHistoryResponse_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    400: SurprenantGruntModelsHaloApiResultContainerOfMatchHistoryResponseAndHaloApiErrorContainer;
     /**
      * The X-Api-Key header is missing or invalid.
      */
@@ -2702,19 +2702,19 @@ export type StatsGetMatchHistoryErrors = {
     /**
      * Halo could not find the requested player, match, playlist, asset, or other resource.
      */
-    404: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteMatchHistoryResponse_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    404: SurprenantGruntModelsHaloApiResultContainerOfMatchHistoryResponseAndHaloApiErrorContainer;
     /**
      * The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
      */
-    429: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteMatchHistoryResponse_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    429: SurprenantGruntModelsHaloApiResultContainerOfMatchHistoryResponseAndHaloApiErrorContainer;
     /**
      * The gateway could not authenticate to Halo or get a usable upstream response after retries.
      */
-    502: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteMatchHistoryResponse_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    502: SurprenantGruntModelsHaloApiResultContainerOfMatchHistoryResponseAndHaloApiErrorContainer;
     /**
      * Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
      */
-    503: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteMatchHistoryResponse_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    503: SurprenantGruntModelsHaloApiResultContainerOfMatchHistoryResponseAndHaloApiErrorContainer;
 };
 
 export type StatsGetMatchHistoryError = StatsGetMatchHistoryErrors[keyof StatsGetMatchHistoryErrors];
@@ -2723,7 +2723,7 @@ export type StatsGetMatchHistoryResponses = {
     /**
      * OK
      */
-    200: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteMatchHistoryResponse_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    200: SurprenantGruntModelsHaloApiResultContainerOfMatchHistoryResponseAndHaloApiErrorContainer;
 };
 
 export type StatsGetMatchHistoryResponse = StatsGetMatchHistoryResponses[keyof StatsGetMatchHistoryResponses];
@@ -2744,7 +2744,7 @@ export type StatsGetMatchStatsErrors = {
     /**
      * The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
      */
-    400: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteMatchStats_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    400: SurprenantGruntModelsHaloApiResultContainerOfMatchStatsAndHaloApiErrorContainer;
     /**
      * The X-Api-Key header is missing or invalid.
      */
@@ -2752,19 +2752,19 @@ export type StatsGetMatchStatsErrors = {
     /**
      * Halo could not find the requested player, match, playlist, asset, or other resource.
      */
-    404: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteMatchStats_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    404: SurprenantGruntModelsHaloApiResultContainerOfMatchStatsAndHaloApiErrorContainer;
     /**
      * The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
      */
-    429: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteMatchStats_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    429: SurprenantGruntModelsHaloApiResultContainerOfMatchStatsAndHaloApiErrorContainer;
     /**
      * The gateway could not authenticate to Halo or get a usable upstream response after retries.
      */
-    502: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteMatchStats_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    502: SurprenantGruntModelsHaloApiResultContainerOfMatchStatsAndHaloApiErrorContainer;
     /**
      * Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
      */
-    503: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteMatchStats_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    503: SurprenantGruntModelsHaloApiResultContainerOfMatchStatsAndHaloApiErrorContainer;
 };
 
 export type StatsGetMatchStatsError = StatsGetMatchStatsErrors[keyof StatsGetMatchStatsErrors];
@@ -2773,7 +2773,7 @@ export type StatsGetMatchStatsResponses = {
     /**
      * OK
      */
-    200: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteMatchStats_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    200: SurprenantGruntModelsHaloApiResultContainerOfMatchStatsAndHaloApiErrorContainer;
 };
 
 export type StatsGetMatchStatsResponse = StatsGetMatchStatsResponses[keyof StatsGetMatchStatsResponses];
@@ -2798,7 +2798,7 @@ export type StatsGetPlayerMatchProgressionErrors = {
     /**
      * The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
      */
-    400: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteMatchProgression_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    400: SurprenantGruntModelsHaloApiResultContainerOfMatchProgressionAndHaloApiErrorContainer;
     /**
      * The X-Api-Key header is missing or invalid.
      */
@@ -2806,19 +2806,19 @@ export type StatsGetPlayerMatchProgressionErrors = {
     /**
      * Halo could not find the requested player, match, playlist, asset, or other resource.
      */
-    404: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteMatchProgression_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    404: SurprenantGruntModelsHaloApiResultContainerOfMatchProgressionAndHaloApiErrorContainer;
     /**
      * The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
      */
-    429: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteMatchProgression_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    429: SurprenantGruntModelsHaloApiResultContainerOfMatchProgressionAndHaloApiErrorContainer;
     /**
      * The gateway could not authenticate to Halo or get a usable upstream response after retries.
      */
-    502: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteMatchProgression_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    502: SurprenantGruntModelsHaloApiResultContainerOfMatchProgressionAndHaloApiErrorContainer;
     /**
      * Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
      */
-    503: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteMatchProgression_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    503: SurprenantGruntModelsHaloApiResultContainerOfMatchProgressionAndHaloApiErrorContainer;
 };
 
 export type StatsGetPlayerMatchProgressionError = StatsGetPlayerMatchProgressionErrors[keyof StatsGetPlayerMatchProgressionErrors];
@@ -2827,7 +2827,7 @@ export type StatsGetPlayerMatchProgressionResponses = {
     /**
      * OK
      */
-    200: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteMatchProgression_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    200: SurprenantGruntModelsHaloApiResultContainerOfMatchProgressionAndHaloApiErrorContainer;
 };
 
 export type StatsGetPlayerMatchProgressionResponse = StatsGetPlayerMatchProgressionResponses[keyof StatsGetPlayerMatchProgressionResponses];
@@ -2848,7 +2848,7 @@ export type UsersErrors = {
     /**
      * The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
      */
-    400: SurprenantGruntModelsHaloApiResultContainer2SystemCollectionsGenericList1SurprenantGruntModelsUser_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null___SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    400: SurprenantGruntModelsHaloApiResultContainerOfListOfUserAndHaloApiErrorContainer;
     /**
      * The X-Api-Key header is missing or invalid.
      */
@@ -2856,19 +2856,19 @@ export type UsersErrors = {
     /**
      * Halo could not find the requested player, match, playlist, asset, or other resource.
      */
-    404: SurprenantGruntModelsHaloApiResultContainer2SystemCollectionsGenericList1SurprenantGruntModelsUser_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null___SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    404: SurprenantGruntModelsHaloApiResultContainerOfListOfUserAndHaloApiErrorContainer;
     /**
      * The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
      */
-    429: SurprenantGruntModelsHaloApiResultContainer2SystemCollectionsGenericList1SurprenantGruntModelsUser_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null___SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    429: SurprenantGruntModelsHaloApiResultContainerOfListOfUserAndHaloApiErrorContainer;
     /**
      * The gateway could not authenticate to Halo or get a usable upstream response after retries.
      */
-    502: SurprenantGruntModelsHaloApiResultContainer2SystemCollectionsGenericList1SurprenantGruntModelsUser_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null___SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    502: SurprenantGruntModelsHaloApiResultContainerOfListOfUserAndHaloApiErrorContainer;
     /**
      * Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
      */
-    503: SurprenantGruntModelsHaloApiResultContainer2SystemCollectionsGenericList1SurprenantGruntModelsUser_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null___SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    503: SurprenantGruntModelsHaloApiResultContainerOfListOfUserAndHaloApiErrorContainer;
 };
 
 export type UsersError = UsersErrors[keyof UsersErrors];
@@ -2877,7 +2877,7 @@ export type UsersResponses = {
     /**
      * OK
      */
-    200: SurprenantGruntModelsHaloApiResultContainer2SystemCollectionsGenericList1SurprenantGruntModelsUser_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null___SystemPrivateCoreLib_Version_10000_Culture_neutral_PublicKeyToken_7Cec85D7Bea7798E__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    200: SurprenantGruntModelsHaloApiResultContainerOfListOfUserAndHaloApiErrorContainer;
 };
 
 export type UsersResponse = UsersResponses[keyof UsersResponses];
@@ -2898,7 +2898,7 @@ export type UserByGamertagErrors = {
     /**
      * The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
      */
-    400: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsUser_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    400: SurprenantGruntModelsHaloApiResultContainerOfUserAndHaloApiErrorContainer;
     /**
      * The X-Api-Key header is missing or invalid.
      */
@@ -2906,19 +2906,19 @@ export type UserByGamertagErrors = {
     /**
      * Halo could not find the requested player, match, playlist, asset, or other resource.
      */
-    404: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsUser_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    404: SurprenantGruntModelsHaloApiResultContainerOfUserAndHaloApiErrorContainer;
     /**
      * The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
      */
-    429: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsUser_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    429: SurprenantGruntModelsHaloApiResultContainerOfUserAndHaloApiErrorContainer;
     /**
      * The gateway could not authenticate to Halo or get a usable upstream response after retries.
      */
-    502: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsUser_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    502: SurprenantGruntModelsHaloApiResultContainerOfUserAndHaloApiErrorContainer;
     /**
      * Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
      */
-    503: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsUser_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    503: SurprenantGruntModelsHaloApiResultContainerOfUserAndHaloApiErrorContainer;
 };
 
 export type UserByGamertagError = UserByGamertagErrors[keyof UserByGamertagErrors];
@@ -2927,7 +2927,7 @@ export type UserByGamertagResponses = {
     /**
      * OK
      */
-    200: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsUser_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    200: SurprenantGruntModelsHaloApiResultContainerOfUserAndHaloApiErrorContainer;
 };
 
 export type UserByGamertagResponse = UserByGamertagResponses[keyof UserByGamertagResponses];
@@ -2943,7 +2943,7 @@ export type MedalsErrors = {
     /**
      * The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
      */
-    400: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteMedalsMedalMetadataResponse_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    400: SurprenantGruntModelsHaloApiResultContainerOfMedalMetadataResponseAndHaloApiErrorContainer;
     /**
      * The X-Api-Key header is missing or invalid.
      */
@@ -2951,19 +2951,19 @@ export type MedalsErrors = {
     /**
      * Halo could not find the requested player, match, playlist, asset, or other resource.
      */
-    404: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteMedalsMedalMetadataResponse_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    404: SurprenantGruntModelsHaloApiResultContainerOfMedalMetadataResponseAndHaloApiErrorContainer;
     /**
      * The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
      */
-    429: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteMedalsMedalMetadataResponse_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    429: SurprenantGruntModelsHaloApiResultContainerOfMedalMetadataResponseAndHaloApiErrorContainer;
     /**
      * The gateway could not authenticate to Halo or get a usable upstream response after retries.
      */
-    502: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteMedalsMedalMetadataResponse_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    502: SurprenantGruntModelsHaloApiResultContainerOfMedalMetadataResponseAndHaloApiErrorContainer;
     /**
      * Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
      */
-    503: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteMedalsMedalMetadataResponse_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    503: SurprenantGruntModelsHaloApiResultContainerOfMedalMetadataResponseAndHaloApiErrorContainer;
 };
 
 export type MedalsError = MedalsErrors[keyof MedalsErrors];
@@ -2972,7 +2972,7 @@ export type MedalsResponses = {
     /**
      * OK
      */
-    200: SurprenantGruntModelsHaloApiResultContainer2SurprenantGruntModelsHaloInfiniteMedalsMedalMetadataResponse_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null__SurprenantGruntModelsHaloApiErrorContainer_SurprenantGrunt_Version_0000_Culture_neutral_PublicKeyToken_null;
+    200: SurprenantGruntModelsHaloApiResultContainerOfMedalMetadataResponseAndHaloApiErrorContainer;
 };
 
 export type MedalsResponse = MedalsResponses[keyof MedalsResponses];
