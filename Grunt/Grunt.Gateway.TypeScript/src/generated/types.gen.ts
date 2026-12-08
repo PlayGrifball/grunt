@@ -52,24 +52,24 @@ export type SurprenantGruntModelsHaloApiErrorContainer = {
  * Container class that encapsulates the result from a Halo API call.
  */
 export type SurprenantGruntModelsHaloApiResultContainerOfAppearanceCustomizationAndHaloApiErrorContainer = {
-    result?: null | SurprenantGruntModelsHaloInfiniteAppearanceCustomization;
-    error?: null | SurprenantGruntModelsHaloApiErrorContainer;
+    result?: SurprenantGruntModelsHaloInfiniteAppearanceCustomization | null;
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
 };
 
 /**
  * Container class that encapsulates the result from a Halo API call.
  */
 export type SurprenantGruntModelsHaloApiResultContainerOfArmorCoreAndHaloApiErrorContainer = {
-    result?: null | SurprenantGruntModelsHaloInfiniteArmorCore;
-    error?: null | SurprenantGruntModelsHaloApiErrorContainer;
+    result?: SurprenantGruntModelsHaloInfiniteArmorCore | null;
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
 };
 
 /**
  * Container class that encapsulates the result from a Halo API call.
  */
 export type SurprenantGruntModelsHaloApiResultContainerOfArmorCoreCollectionAndHaloApiErrorContainer = {
-    result?: null | SurprenantGruntModelsHaloInfiniteArmorCoreCollection;
-    error?: null | SurprenantGruntModelsHaloApiErrorContainer;
+    result?: SurprenantGruntModelsHaloInfiniteArmorCoreCollection | null;
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
 };
 
 /**
@@ -77,23 +77,23 @@ export type SurprenantGruntModelsHaloApiResultContainerOfArmorCoreCollectionAndH
  */
 export type SurprenantGruntModelsHaloApiResultContainerOfByteArrayAndHaloApiErrorContainer = {
     result?: null | string;
-    error?: null | SurprenantGruntModelsHaloApiErrorContainer;
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
 };
 
 /**
  * Container class that encapsulates the result from a Halo API call.
  */
 export type SurprenantGruntModelsHaloApiResultContainerOfCareerTrackContainerAndHaloApiErrorContainer = {
-    result?: null | SurprenantGruntModelsHaloInfiniteCareerTrackContainer;
-    error?: null | SurprenantGruntModelsHaloApiErrorContainer;
+    result?: SurprenantGruntModelsHaloInfiniteCareerTrackContainer | null;
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
 };
 
 /**
  * Container class that encapsulates the result from a Halo API call.
  */
 export type SurprenantGruntModelsHaloApiResultContainerOfCustomizationDataAndHaloApiErrorContainer = {
-    result?: null | SurprenantGruntModelsHaloInfiniteCustomizationData;
-    error?: null | SurprenantGruntModelsHaloApiErrorContainer;
+    result?: SurprenantGruntModelsHaloInfiniteCustomizationData | null;
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
 };
 
 /**
@@ -105,31 +105,31 @@ export type SurprenantGruntModelsHaloApiResultContainerOfDictionaryOfStringAndDi
             [key: string]: SurprenantGruntModelsHaloInfiniteEmblemImageAssets;
         };
     };
-    error?: null | SurprenantGruntModelsHaloApiErrorContainer;
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
 };
 
 /**
  * Container class that encapsulates the result from a Halo API call.
  */
 export type SurprenantGruntModelsHaloApiResultContainerOfFallbackPlaylistAndHaloApiErrorContainer = {
-    result?: null | SurprenantGruntModelsHaloInfiniteFallbackPlaylist;
-    error?: null | SurprenantGruntModelsHaloApiErrorContainer;
+    result?: SurprenantGruntModelsHaloInfiniteFallbackPlaylist | null;
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
 };
 
 /**
  * Container class that encapsulates the result from a Halo API call.
  */
 export type SurprenantGruntModelsHaloApiResultContainerOfInGameItemAndHaloApiErrorContainer = {
-    result?: null | SurprenantGruntModelsHaloInfiniteInGameItem;
-    error?: null | SurprenantGruntModelsHaloApiErrorContainer;
+    result?: SurprenantGruntModelsHaloInfiniteInGameItem | null;
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
 };
 
 /**
  * Container class that encapsulates the result from a Halo API call.
  */
 export type SurprenantGruntModelsHaloApiResultContainerOfInventoryDefinitionAndHaloApiErrorContainer = {
-    result?: null | SurprenantGruntModelsHaloInfiniteInventoryDefinition;
-    error?: null | SurprenantGruntModelsHaloApiErrorContainer;
+    result?: SurprenantGruntModelsHaloInfiniteInventoryDefinition | null;
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
 };
 
 /**
@@ -137,127 +137,127 @@ export type SurprenantGruntModelsHaloApiResultContainerOfInventoryDefinitionAndH
  */
 export type SurprenantGruntModelsHaloApiResultContainerOfListOfUserAndHaloApiErrorContainer = {
     result?: null | Array<SurprenantGruntModelsUser>;
-    error?: null | SurprenantGruntModelsHaloApiErrorContainer;
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
 };
 
 /**
  * Container class that encapsulates the result from a Halo API call.
  */
 export type SurprenantGruntModelsHaloApiResultContainerOfMatchHistoryResponseAndHaloApiErrorContainer = {
-    result?: null | SurprenantGruntModelsHaloInfiniteMatchHistoryResponse;
-    error?: null | SurprenantGruntModelsHaloApiErrorContainer;
+    result?: SurprenantGruntModelsHaloInfiniteMatchHistoryResponse | null;
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
 };
 
 /**
  * Container class that encapsulates the result from a Halo API call.
  */
 export type SurprenantGruntModelsHaloApiResultContainerOfMatchProgressionAndHaloApiErrorContainer = {
-    result?: null | SurprenantGruntModelsHaloInfiniteMatchProgression;
-    error?: null | SurprenantGruntModelsHaloApiErrorContainer;
+    result?: SurprenantGruntModelsHaloInfiniteMatchProgression | null;
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
 };
 
 /**
  * Container class that encapsulates the result from a Halo API call.
  */
 export type SurprenantGruntModelsHaloApiResultContainerOfMatchStatsAndHaloApiErrorContainer = {
-    result?: null | SurprenantGruntModelsHaloInfiniteMatchStats;
-    error?: null | SurprenantGruntModelsHaloApiErrorContainer;
+    result?: SurprenantGruntModelsHaloInfiniteMatchStats | null;
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
 };
 
 /**
  * Container class that encapsulates the result from a Halo API call.
  */
 export type SurprenantGruntModelsHaloApiResultContainerOfMedalMetadataResponseAndHaloApiErrorContainer = {
-    result?: null | SurprenantGruntModelsHaloInfiniteMedalsMedalMetadataResponse;
-    error?: null | SurprenantGruntModelsHaloApiErrorContainer;
+    result?: SurprenantGruntModelsHaloInfiniteMedalsMedalMetadataResponse | null;
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
 };
 
 /**
  * Container class that encapsulates the result from a Halo API call.
  */
 export type SurprenantGruntModelsHaloApiResultContainerOfPlayerCustomizationCollectionAndHaloApiErrorContainer = {
-    result?: null | SurprenantGruntModelsHaloInfinitePlayerCustomizationCollection;
-    error?: null | SurprenantGruntModelsHaloApiErrorContainer;
+    result?: SurprenantGruntModelsHaloInfinitePlayerCustomizationCollection | null;
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
 };
 
 /**
  * Container class that encapsulates the result from a Halo API call.
  */
 export type SurprenantGruntModelsHaloApiResultContainerOfPlayerDailyCustomExperienceAndHaloApiErrorContainer = {
-    result?: null | SurprenantGruntModelsHaloInfinitePlayerDailyCustomExperience;
-    error?: null | SurprenantGruntModelsHaloApiErrorContainer;
+    result?: SurprenantGruntModelsHaloInfinitePlayerDailyCustomExperience | null;
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
 };
 
 /**
  * Container class that encapsulates the result from a Halo API call.
  */
 export type SurprenantGruntModelsHaloApiResultContainerOfPlayerMatchCountAndHaloApiErrorContainer = {
-    result?: null | SurprenantGruntModelsHaloInfinitePlayerMatchCount;
-    error?: null | SurprenantGruntModelsHaloApiErrorContainer;
+    result?: SurprenantGruntModelsHaloInfinitePlayerMatchCount | null;
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
 };
 
 /**
  * Container class that encapsulates the result from a Halo API call.
  */
 export type SurprenantGruntModelsHaloApiResultContainerOfPlayerServiceRecordAndHaloApiErrorContainer = {
-    result?: null | SurprenantGruntModelsHaloInfinitePlayerServiceRecord;
-    error?: null | SurprenantGruntModelsHaloApiErrorContainer;
+    result?: SurprenantGruntModelsHaloInfinitePlayerServiceRecord | null;
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
 };
 
 /**
  * Container class that encapsulates the result from a Halo API call.
  */
 export type SurprenantGruntModelsHaloApiResultContainerOfPlayerSkillResultContainerAndHaloApiErrorContainer = {
-    result?: null | SurprenantGruntModelsHaloInfinitePlayerSkillResultContainer;
-    error?: null | SurprenantGruntModelsHaloApiErrorContainer;
+    result?: SurprenantGruntModelsHaloInfinitePlayerSkillResultContainer | null;
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
 };
 
 /**
  * Container class that encapsulates the result from a Halo API call.
  */
 export type SurprenantGruntModelsHaloApiResultContainerOfPlaylistConfigurationAndHaloApiErrorContainer = {
-    result?: null | SurprenantGruntModelsHaloInfinitePlaylistConfiguration;
-    error?: null | SurprenantGruntModelsHaloApiErrorContainer;
+    result?: SurprenantGruntModelsHaloInfinitePlaylistConfiguration | null;
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
 };
 
 /**
  * Container class that encapsulates the result from a Halo API call.
  */
 export type SurprenantGruntModelsHaloApiResultContainerOfPlaylistCsrResultContainerAndHaloApiErrorContainer = {
-    result?: null | SurprenantGruntModelsHaloInfinitePlaylistCsrResultContainer;
-    error?: null | SurprenantGruntModelsHaloApiErrorContainer;
+    result?: SurprenantGruntModelsHaloInfinitePlaylistCsrResultContainer | null;
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
 };
 
 /**
  * Container class that encapsulates the result from a Halo API call.
  */
 export type SurprenantGruntModelsHaloApiResultContainerOfRewardTrackResultContainerAndHaloApiErrorContainer = {
-    result?: null | SurprenantGruntModelsHaloInfiniteRewardTrackResultContainer;
-    error?: null | SurprenantGruntModelsHaloApiErrorContainer;
+    result?: SurprenantGruntModelsHaloInfiniteRewardTrackResultContainer | null;
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
 };
 
 /**
  * Container class that encapsulates the result from a Halo API call.
  */
 export type SurprenantGruntModelsHaloApiResultContainerOfSeasonCalendarAndHaloApiErrorContainer = {
-    result?: null | SurprenantGruntModelsHaloInfiniteSeasonCalendar;
-    error?: null | SurprenantGruntModelsHaloApiErrorContainer;
+    result?: SurprenantGruntModelsHaloInfiniteSeasonCalendar | null;
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
 };
 
 /**
  * Container class that encapsulates the result from a Halo API call.
  */
 export type SurprenantGruntModelsHaloApiResultContainerOfStoreItemAndHaloApiErrorContainer = {
-    result?: null | SurprenantGruntModelsHaloInfiniteStoreItem;
-    error?: null | SurprenantGruntModelsHaloApiErrorContainer;
+    result?: SurprenantGruntModelsHaloInfiniteStoreItem | null;
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
 };
 
 /**
  * Container class that encapsulates the result from a Halo API call.
  */
 export type SurprenantGruntModelsHaloApiResultContainerOfUserAndHaloApiErrorContainer = {
-    result?: null | SurprenantGruntModelsUser;
-    error?: null | SurprenantGruntModelsHaloApiErrorContainer;
+    result?: SurprenantGruntModelsUser | null;
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
 };
 
 /**
@@ -272,7 +272,7 @@ export type SurprenantGruntModelsHaloInfiniteAiCore = {
     isEquipped?: boolean;
     coreId?: string;
     coreType?: string;
-    firstAcquiredDate?: null | SurprenantGruntModelsApiFormattedDate;
+    firstAcquiredDate?: SurprenantGruntModelsApiFormattedDate | null;
 };
 
 export type SurprenantGruntModelsHaloInfiniteAiCoreCollection = {
@@ -282,8 +282,8 @@ export type SurprenantGruntModelsHaloInfiniteAiCoreCollection = {
 export type SurprenantGruntModelsHaloInfiniteAiCoreTheme = {
     modelPath?: string;
     colorPath?: string;
-    firstModifiedDateUtc?: null | SurprenantGruntModelsApiFormattedDate;
-    lastModifiedDateUtc?: null | SurprenantGruntModelsApiFormattedDate;
+    firstModifiedDateUtc?: SurprenantGruntModelsApiFormattedDate | null;
+    lastModifiedDateUtc?: SurprenantGruntModelsApiFormattedDate | null;
     isEquipped?: boolean;
     isDefault?: boolean;
     themePath?: string;
@@ -302,7 +302,7 @@ export type SurprenantGruntModelsHaloInfiniteApiIngressApiEndpoint = {
 };
 
 export type SurprenantGruntModelsHaloInfiniteAppearance = {
-    lastModifiedDateUtc?: null | SurprenantGruntModelsApiFormattedDate;
+    lastModifiedDateUtc?: SurprenantGruntModelsApiFormattedDate | null;
     serviceTag?: string;
     actionPosePath?: string;
     stancePath?: string;
@@ -323,7 +323,7 @@ export type SurprenantGruntModelsHaloInfiniteArmorCore = {
     isEquipped?: boolean;
     coreId?: string;
     coreType?: string;
-    firstAcquiredDate?: null | SurprenantGruntModelsApiFormattedDate;
+    firstAcquiredDate?: SurprenantGruntModelsApiFormattedDate | null;
 };
 
 export type SurprenantGruntModelsHaloInfiniteArmorCoreCollection = {
@@ -347,8 +347,8 @@ export type SurprenantGruntModelsHaloInfiniteArmorCoreTheme = {
     wristAttachmentPath?: string;
     bigEmblem?: SurprenantGruntModelsHaloInfiniteEmblem;
     armorFxPaths?: Array<string>;
-    firstModifiedDateUtc?: null | SurprenantGruntModelsApiFormattedDate;
-    lastModifiedDateUtc?: null | SurprenantGruntModelsApiFormattedDate;
+    firstModifiedDateUtc?: SurprenantGruntModelsApiFormattedDate | null;
+    lastModifiedDateUtc?: SurprenantGruntModelsApiFormattedDate | null;
     isEquipped?: boolean;
     isDefault?: boolean;
     themePath?: string;
@@ -388,12 +388,12 @@ export type SurprenantGruntModelsHaloInfiniteCaptureTheFlagStats = {
 
 export type SurprenantGruntModelsHaloInfiniteCareerRank = {
     rank?: null | number;
-    freeRewards?: null | SurprenantGruntModelsHaloInfiniteRewardContainer;
-    paidRewards?: null | SurprenantGruntModelsHaloInfiniteRewardContainer;
+    freeRewards?: SurprenantGruntModelsHaloInfiniteRewardContainer | null;
+    paidRewards?: SurprenantGruntModelsHaloInfiniteRewardContainer | null;
     xpRequiredForRank?: null | number;
-    rankTitle?: null | SurprenantGruntModelsHaloInfiniteDisplayString;
-    rankSubTitle?: null | SurprenantGruntModelsHaloInfiniteDisplayString;
-    rankTier?: null | SurprenantGruntModelsHaloInfiniteDisplayString;
+    rankTitle?: SurprenantGruntModelsHaloInfiniteDisplayString | null;
+    rankSubTitle?: SurprenantGruntModelsHaloInfiniteDisplayString | null;
+    rankTier?: SurprenantGruntModelsHaloInfiniteDisplayString | null;
     rankIcon?: null | string;
     rankLargeIcon?: null | string;
     rankAdornmentIcon?: null | string;
@@ -404,10 +404,10 @@ export type SurprenantGruntModelsHaloInfiniteCareerRank = {
 export type SurprenantGruntModelsHaloInfiniteCareerTrackContainer = {
     trackId?: null | string;
     ranks?: null | Array<SurprenantGruntModelsHaloInfiniteCareerRank>;
-    name?: null | SurprenantGruntModelsHaloInfiniteDisplayString;
-    description?: null | SurprenantGruntModelsHaloInfiniteDisplayString;
+    name?: SurprenantGruntModelsHaloInfiniteDisplayString | null;
+    description?: SurprenantGruntModelsHaloInfiniteDisplayString | null;
     operationNumber?: null | number;
-    dateRange?: null | SurprenantGruntModelsHaloInfiniteDisplayString;
+    dateRange?: SurprenantGruntModelsHaloInfiniteDisplayString | null;
     isRitual?: null | boolean;
     summaryImagePath?: null | string;
     weekNumber?: null | number;
@@ -607,7 +607,7 @@ export type SurprenantGruntModelsHaloInfiniteEngineGameVariant = {
     assetHome?: number;
     tags?: null | Array<string>;
     contributors?: null | Array<string>;
-    files?: null | SurprenantGruntModelsHaloInfiniteAssetVersionFile;
+    files?: SurprenantGruntModelsHaloInfiniteAssetVersionFile | null;
     assetKind?: number;
     order?: number;
 };
@@ -646,7 +646,7 @@ export type SurprenantGruntModelsHaloInfiniteGenericAsset = {
     assetHome?: number;
     tags?: null | Array<string>;
     contributors?: null | Array<string>;
-    files?: null | SurprenantGruntModelsHaloInfiniteAssetVersionFile;
+    files?: SurprenantGruntModelsHaloInfiniteAssetVersionFile | null;
     assetKind?: number;
     order?: number;
 };
@@ -828,14 +828,14 @@ export type SurprenantGruntModelsHaloInfiniteMatchInfo = {
     endTime?: string;
     duration?: string;
     lifecycleMode?: number;
-    gameVariantCategory?: null | SurprenantGruntModelsHaloInfiniteGameVariantCategory;
+    gameVariantCategory?: SurprenantGruntModelsHaloInfiniteGameVariantCategory | null;
     levelId?: string;
     mapVariant?: SurprenantGruntModelsHaloInfiniteGenericAsset;
     ugcGameVariant?: SurprenantGruntModelsHaloInfiniteUgcGameVariant;
     clearanceId?: string;
-    playlist?: null | SurprenantGruntModelsHaloInfiniteGenericAsset;
-    playlistExperience?: null | SurprenantGruntModelsHaloInfinitePlaylistExperience;
-    playlistMapModePair?: null | SurprenantGruntModelsHaloInfiniteGenericAsset;
+    playlist?: SurprenantGruntModelsHaloInfiniteGenericAsset | null;
+    playlistExperience?: SurprenantGruntModelsHaloInfinitePlaylistExperience | null;
+    playlistMapModePair?: SurprenantGruntModelsHaloInfiniteGenericAsset | null;
     seasonId?: null | string;
     playableDuration?: string;
     teamsEnabled?: boolean;
@@ -1042,21 +1042,21 @@ export type SurprenantGruntModelsHaloInfinitePlayerMatchHistoryRecord = {
 };
 
 export type SurprenantGruntModelsHaloInfinitePlayerServiceRecord = {
-    subqueries?: null | SurprenantGruntModelsHaloInfiniteSubqueryContainer;
+    subqueries?: SurprenantGruntModelsHaloInfiniteSubqueryContainer | null;
     timePlayed?: string;
     matchesCompleted?: number;
     wins?: number;
     losses?: number;
     ties?: number;
-    coreStats?: null | SurprenantGruntModelsHaloInfiniteCoreStats;
-    bombStats?: null | SurprenantGruntModelsHaloInfiniteBombStats;
-    captureTheFlagStats?: null | SurprenantGruntModelsHaloInfiniteCaptureTheFlagStats;
-    eliminationStats?: null | SurprenantGruntModelsHaloInfiniteEliminationStats;
-    extractionStats?: null | SurprenantGruntModelsHaloInfiniteExtractionStats;
-    infectionStats?: null | SurprenantGruntModelsHaloInfiniteInfectionStats;
-    oddballStats?: null | SurprenantGruntModelsHaloInfiniteOddballStats;
-    zonesStats?: null | SurprenantGruntModelsHaloInfiniteZonesStats;
-    stockpileStats?: null | SurprenantGruntModelsHaloInfiniteStockpileStats;
+    coreStats?: SurprenantGruntModelsHaloInfiniteCoreStats | null;
+    bombStats?: SurprenantGruntModelsHaloInfiniteBombStats | null;
+    captureTheFlagStats?: SurprenantGruntModelsHaloInfiniteCaptureTheFlagStats | null;
+    eliminationStats?: SurprenantGruntModelsHaloInfiniteEliminationStats | null;
+    extractionStats?: SurprenantGruntModelsHaloInfiniteExtractionStats | null;
+    infectionStats?: SurprenantGruntModelsHaloInfiniteInfectionStats | null;
+    oddballStats?: SurprenantGruntModelsHaloInfiniteOddballStats | null;
+    zonesStats?: SurprenantGruntModelsHaloInfiniteZonesStats | null;
+    stockpileStats?: SurprenantGruntModelsHaloInfiniteStockpileStats | null;
 };
 
 export type SurprenantGruntModelsHaloInfinitePlayerSkillResult = {
@@ -1196,7 +1196,7 @@ export type SurprenantGruntModelsHaloInfiniteRewardTrackProgress = {
 export type SurprenantGruntModelsHaloInfiniteRewardTrackResult = {
     id?: null | string;
     resultCode?: null | string;
-    result?: null | SurprenantGruntModelsHaloInfiniteRewardTrack;
+    result?: SurprenantGruntModelsHaloInfiniteRewardTrack | null;
 };
 
 export type SurprenantGruntModelsHaloInfiniteRewardTrackResultContainer = {
@@ -1206,7 +1206,7 @@ export type SurprenantGruntModelsHaloInfiniteRewardTrackResultContainer = {
 export type SurprenantGruntModelsHaloInfiniteSeasonCalendar = {
     seasons?: null | Array<SurprenantGruntModelsHaloInfiniteSeasonCalendarEntry>;
     events?: null | Array<SurprenantGruntModelsHaloInfiniteSeasonCalendarEntry>;
-    careerRank?: null | SurprenantGruntModelsHaloInfiniteSeasonCalendarEntry;
+    careerRank?: SurprenantGruntModelsHaloInfiniteSeasonCalendarEntry | null;
 };
 
 export type SurprenantGruntModelsHaloInfiniteSeasonCalendarEntry = {
@@ -1214,8 +1214,8 @@ export type SurprenantGruntModelsHaloInfiniteSeasonCalendarEntry = {
     operationTrackPath?: null | string;
     seasonMetadata?: null | string;
     rewardTrackPath?: null | string;
-    startDate?: null | SurprenantGruntModelsApiFormattedDate;
-    endDate?: null | SurprenantGruntModelsApiFormattedDate;
+    startDate?: SurprenantGruntModelsApiFormattedDate | null;
+    endDate?: SurprenantGruntModelsApiFormattedDate | null;
 };
 
 export type SurprenantGruntModelsHaloInfiniteSkillResult = {
@@ -1236,7 +1236,7 @@ export type SurprenantGruntModelsHaloInfiniteSortingMetadata = {
 };
 
 export type SurprenantGruntModelsHaloInfiniteSpartanBody = {
-    lastModifiedDateUtc?: null | SurprenantGruntModelsApiFormattedDate;
+    lastModifiedDateUtc?: SurprenantGruntModelsApiFormattedDate | null;
     leftArm?: string;
     rightArm?: string;
     leftLeg?: string;
@@ -1260,17 +1260,17 @@ export type SurprenantGruntModelsHaloInfiniteStatPerformances = {
 
 export type SurprenantGruntModelsHaloInfiniteStats = {
     coreStats?: SurprenantGruntModelsHaloInfiniteCoreStats;
-    bombStats?: null | SurprenantGruntModelsHaloInfiniteBombStats;
-    captureTheFlagStats?: null | SurprenantGruntModelsHaloInfiniteCaptureTheFlagStats;
-    eliminationStats?: null | SurprenantGruntModelsHaloInfiniteEliminationStats;
-    extractionStats?: null | SurprenantGruntModelsHaloInfiniteExtractionStats;
-    infectionStats?: null | SurprenantGruntModelsHaloInfiniteInfectionStats;
-    oddballStats?: null | SurprenantGruntModelsHaloInfiniteOddballStats;
-    zonesStats?: null | SurprenantGruntModelsHaloInfiniteZonesStats;
-    stockpileStats?: null | SurprenantGruntModelsHaloInfiniteStockpileStats;
-    vipStats?: null | SurprenantGruntModelsHaloInfiniteVipStats;
-    pveStats?: null | SurprenantGruntModelsHaloInfinitePveStats;
-    pvpStats?: null | SurprenantGruntModelsHaloInfinitePvpStats;
+    bombStats?: SurprenantGruntModelsHaloInfiniteBombStats | null;
+    captureTheFlagStats?: SurprenantGruntModelsHaloInfiniteCaptureTheFlagStats | null;
+    eliminationStats?: SurprenantGruntModelsHaloInfiniteEliminationStats | null;
+    extractionStats?: SurprenantGruntModelsHaloInfiniteExtractionStats | null;
+    infectionStats?: SurprenantGruntModelsHaloInfiniteInfectionStats | null;
+    oddballStats?: SurprenantGruntModelsHaloInfiniteOddballStats | null;
+    zonesStats?: SurprenantGruntModelsHaloInfiniteZonesStats | null;
+    stockpileStats?: SurprenantGruntModelsHaloInfiniteStockpileStats | null;
+    vipStats?: SurprenantGruntModelsHaloInfiniteVipStats | null;
+    pveStats?: SurprenantGruntModelsHaloInfinitePveStats | null;
+    pvpStats?: SurprenantGruntModelsHaloInfinitePvpStats | null;
 };
 
 export type SurprenantGruntModelsHaloInfiniteStockpileStats = {
@@ -1333,7 +1333,7 @@ export type SurprenantGruntModelsHaloInfiniteUgcGameVariant = {
     assetHome?: number;
     tags?: null | Array<string>;
     contributors?: null | Array<string>;
-    files?: null | SurprenantGruntModelsHaloInfiniteAssetVersionFile;
+    files?: SurprenantGruntModelsHaloInfiniteAssetVersionFile | null;
     assetKind?: number;
     order?: number;
 };
@@ -1354,7 +1354,7 @@ export type SurprenantGruntModelsHaloInfiniteVehicleCore = {
     isEquipped?: boolean;
     coreId?: string;
     coreType?: string;
-    firstAcquiredDate?: null | SurprenantGruntModelsApiFormattedDate;
+    firstAcquiredDate?: SurprenantGruntModelsApiFormattedDate | null;
 };
 
 export type SurprenantGruntModelsHaloInfiniteVehicleCoreCollection = {
@@ -1368,8 +1368,8 @@ export type SurprenantGruntModelsHaloInfiniteVehicleCoreTheme = {
     vehicleCharmPath?: string;
     emblems?: Array<SurprenantGruntModelsHaloInfiniteEmblem>;
     alternateGeometryRegionPath?: string;
-    firstModifiedDateUtc?: null | SurprenantGruntModelsApiFormattedDate;
-    lastModifiedDateUtc?: null | SurprenantGruntModelsApiFormattedDate;
+    firstModifiedDateUtc?: SurprenantGruntModelsApiFormattedDate | null;
+    lastModifiedDateUtc?: SurprenantGruntModelsApiFormattedDate | null;
     isEquipped?: boolean;
     isDefault?: boolean;
     themePath?: string;
@@ -1381,7 +1381,7 @@ export type SurprenantGruntModelsHaloInfiniteWeaponCore = {
     isEquipped?: boolean;
     coreId?: string;
     coreType?: string;
-    firstAcquiredDate?: null | SurprenantGruntModelsApiFormattedDate;
+    firstAcquiredDate?: SurprenantGruntModelsApiFormattedDate | null;
 };
 
 export type SurprenantGruntModelsHaloInfiniteWeaponCoreCollection = {
@@ -1398,8 +1398,8 @@ export type SurprenantGruntModelsHaloInfiniteWeaponCoreTheme = {
     weaponCharmPath?: string;
     alternateGeometryRegionPath?: string;
     ammoCounterPath?: string;
-    firstModifiedDateUtc?: null | SurprenantGruntModelsApiFormattedDate;
-    lastModifiedDateUtc?: null | SurprenantGruntModelsApiFormattedDate;
+    firstModifiedDateUtc?: SurprenantGruntModelsApiFormattedDate | null;
+    lastModifiedDateUtc?: SurprenantGruntModelsApiFormattedDate | null;
     isEquipped?: boolean;
     isDefault?: boolean;
     themePath?: string;

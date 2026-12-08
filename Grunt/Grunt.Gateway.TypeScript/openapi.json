@@ -4870,20 +4870,20 @@
           "result": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.AppearanceCustomization"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.AppearanceCustomization"
+                "type": "null"
               }
             ]
           },
           "error": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+                "type": "null"
               }
             ]
           }
@@ -4897,20 +4897,20 @@
           "result": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.ArmorCore"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.ArmorCore"
+                "type": "null"
               }
             ]
           },
           "error": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+                "type": "null"
               }
             ]
           }
@@ -4924,20 +4924,20 @@
           "result": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.ArmorCoreCollection"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.ArmorCoreCollection"
+                "type": "null"
               }
             ]
           },
           "error": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+                "type": "null"
               }
             ]
           }
@@ -4958,10 +4958,10 @@
           "error": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+                "type": "null"
               }
             ]
           }
@@ -4975,20 +4975,20 @@
           "result": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.CareerTrackContainer"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.CareerTrackContainer"
+                "type": "null"
               }
             ]
           },
           "error": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+                "type": "null"
               }
             ]
           }
@@ -5002,20 +5002,20 @@
           "result": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.CustomizationData"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.CustomizationData"
+                "type": "null"
               }
             ]
           },
           "error": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+                "type": "null"
               }
             ]
           }
@@ -5041,10 +5041,10 @@
           "error": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+                "type": "null"
               }
             ]
           }
@@ -5058,20 +5058,20 @@
           "result": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.FallbackPlaylist"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.FallbackPlaylist"
+                "type": "null"
               }
             ]
           },
           "error": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+                "type": "null"
               }
             ]
           }
@@ -5085,20 +5085,20 @@
           "result": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.InGameItem"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.InGameItem"
+                "type": "null"
               }
             ]
           },
           "error": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+                "type": "null"
               }
             ]
           }
@@ -5112,20 +5112,20 @@
           "result": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.InventoryDefinition"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.InventoryDefinition"
+                "type": "null"
               }
             ]
           },
           "error": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+                "type": "null"
               }
             ]
           }
@@ -5148,10 +5148,10 @@
           "error": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+                "type": "null"
               }
             ]
           }
@@ -5165,20 +5165,20 @@
           "result": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.MatchHistoryResponse"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.MatchHistoryResponse"
+                "type": "null"
               }
             ]
           },
           "error": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+                "type": "null"
               }
             ]
           }
@@ -5192,20 +5192,20 @@
           "result": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.MatchProgression"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.MatchProgression"
+                "type": "null"
               }
             ]
           },
           "error": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+                "type": "null"
               }
             ]
           }
@@ -5219,20 +5219,20 @@
           "result": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.MatchStats"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.MatchStats"
+                "type": "null"
               }
             ]
           },
           "error": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+                "type": "null"
               }
             ]
           }
@@ -5246,20 +5246,20 @@
           "result": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Medals.MedalMetadataResponse"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Medals.MedalMetadataResponse"
+                "type": "null"
               }
             ]
           },
           "error": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+                "type": "null"
               }
             ]
           }
@@ -5273,20 +5273,20 @@
           "result": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlayerCustomizationCollection"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlayerCustomizationCollection"
+                "type": "null"
               }
             ]
           },
           "error": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+                "type": "null"
               }
             ]
           }
@@ -5300,20 +5300,20 @@
           "result": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlayerDailyCustomExperience"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlayerDailyCustomExperience"
+                "type": "null"
               }
             ]
           },
           "error": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+                "type": "null"
               }
             ]
           }
@@ -5327,20 +5327,20 @@
           "result": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlayerMatchCount"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlayerMatchCount"
+                "type": "null"
               }
             ]
           },
           "error": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+                "type": "null"
               }
             ]
           }
@@ -5354,20 +5354,20 @@
           "result": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlayerServiceRecord"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlayerServiceRecord"
+                "type": "null"
               }
             ]
           },
           "error": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+                "type": "null"
               }
             ]
           }
@@ -5381,20 +5381,20 @@
           "result": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlayerSkillResultContainer"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlayerSkillResultContainer"
+                "type": "null"
               }
             ]
           },
           "error": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+                "type": "null"
               }
             ]
           }
@@ -5408,20 +5408,20 @@
           "result": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlaylistConfiguration"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlaylistConfiguration"
+                "type": "null"
               }
             ]
           },
           "error": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+                "type": "null"
               }
             ]
           }
@@ -5435,20 +5435,20 @@
           "result": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlaylistCsrResultContainer"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlaylistCsrResultContainer"
+                "type": "null"
               }
             ]
           },
           "error": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+                "type": "null"
               }
             ]
           }
@@ -5462,20 +5462,20 @@
           "result": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.RewardTrackResultContainer"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.RewardTrackResultContainer"
+                "type": "null"
               }
             ]
           },
           "error": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+                "type": "null"
               }
             ]
           }
@@ -5489,20 +5489,20 @@
           "result": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.SeasonCalendar"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.SeasonCalendar"
+                "type": "null"
               }
             ]
           },
           "error": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+                "type": "null"
               }
             ]
           }
@@ -5516,20 +5516,20 @@
           "result": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StoreItem"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StoreItem"
+                "type": "null"
               }
             ]
           },
           "error": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+                "type": "null"
               }
             ]
           }
@@ -5543,20 +5543,20 @@
           "result": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.User"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.User"
+                "type": "null"
               }
             ]
           },
           "error": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+                "type": "null"
               }
             ]
           }
@@ -5592,10 +5592,10 @@
           "firstAcquiredDate": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
+                "type": "null"
               }
             ]
           }
@@ -5627,20 +5627,20 @@
           "firstModifiedDateUtc": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
+                "type": "null"
               }
             ]
           },
           "lastModifiedDateUtc": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
+                "type": "null"
               }
             ]
           },
@@ -5696,10 +5696,10 @@
           "lastModifiedDateUtc": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
+                "type": "null"
               }
             ]
           },
@@ -5763,10 +5763,10 @@
           "firstAcquiredDate": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
+                "type": "null"
               }
             ]
           }
@@ -5845,20 +5845,20 @@
           "firstModifiedDateUtc": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
+                "type": "null"
               }
             ]
           },
           "lastModifiedDateUtc": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
+                "type": "null"
               }
             ]
           },
@@ -6057,20 +6057,20 @@
           "freeRewards": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.RewardContainer"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.RewardContainer"
+                "type": "null"
               }
             ]
           },
           "paidRewards": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.RewardContainer"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.RewardContainer"
+                "type": "null"
               }
             ]
           },
@@ -6084,30 +6084,30 @@
           "rankTitle": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayString"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayString"
+                "type": "null"
               }
             ]
           },
           "rankSubTitle": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayString"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayString"
+                "type": "null"
               }
             ]
           },
           "rankTier": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayString"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayString"
+                "type": "null"
               }
             ]
           },
@@ -6166,20 +6166,20 @@
           "name": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayString"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayString"
+                "type": "null"
               }
             ]
           },
           "description": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayString"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayString"
+                "type": "null"
               }
             ]
           },
@@ -6193,10 +6193,10 @@
           "dateRange": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayString"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayString"
+                "type": "null"
               }
             ]
           },
@@ -6928,10 +6928,10 @@
           "files": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.AssetVersionFile"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.AssetVersionFile"
+                "type": "null"
               }
             ]
           },
@@ -7128,10 +7128,10 @@
           "files": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.AssetVersionFile"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.AssetVersionFile"
+                "type": "null"
               }
             ]
           },
@@ -7801,10 +7801,10 @@
           "gameVariantCategory": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.GameVariantCategory"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.GameVariantCategory"
+                "type": "null"
               }
             ]
           },
@@ -7825,30 +7825,30 @@
           "playlist": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.GenericAsset"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.GenericAsset"
+                "type": "null"
               }
             ]
           },
           "playlistExperience": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlaylistExperience"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlaylistExperience"
+                "type": "null"
               }
             ]
           },
           "playlistMapModePair": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.GenericAsset"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.GenericAsset"
+                "type": "null"
               }
             ]
           },
@@ -8524,10 +8524,10 @@
           "subqueries": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.SubqueryContainer"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.SubqueryContainer"
+                "type": "null"
               }
             ]
           },
@@ -8554,90 +8554,90 @@
           "coreStats": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.CoreStats"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.CoreStats"
+                "type": "null"
               }
             ]
           },
           "bombStats": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.BombStats"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.BombStats"
+                "type": "null"
               }
             ]
           },
           "captureTheFlagStats": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.CaptureTheFlagStats"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.CaptureTheFlagStats"
+                "type": "null"
               }
             ]
           },
           "eliminationStats": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.EliminationStats"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.EliminationStats"
+                "type": "null"
               }
             ]
           },
           "extractionStats": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.ExtractionStats"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.ExtractionStats"
+                "type": "null"
               }
             ]
           },
           "infectionStats": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.InfectionStats"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.InfectionStats"
+                "type": "null"
               }
             ]
           },
           "oddballStats": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.OddballStats"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.OddballStats"
+                "type": "null"
               }
             ]
           },
           "zonesStats": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.ZonesStats"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.ZonesStats"
+                "type": "null"
               }
             ]
           },
           "stockpileStats": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StockpileStats"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StockpileStats"
+                "type": "null"
               }
             ]
           }
@@ -9135,10 +9135,10 @@
           "result": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.RewardTrack"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.RewardTrack"
+                "type": "null"
               }
             ]
           }
@@ -9184,10 +9184,10 @@
           "careerRank": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.SeasonCalendarEntry"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.SeasonCalendarEntry"
+                "type": "null"
               }
             ]
           }
@@ -9224,20 +9224,20 @@
           "startDate": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
+                "type": "null"
               }
             ]
           },
           "endDate": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
+                "type": "null"
               }
             ]
           }
@@ -9297,10 +9297,10 @@
           "lastModifiedDateUtc": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
+                "type": "null"
               }
             ]
           },
@@ -9377,110 +9377,110 @@
           "bombStats": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.BombStats"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.BombStats"
+                "type": "null"
               }
             ]
           },
           "captureTheFlagStats": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.CaptureTheFlagStats"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.CaptureTheFlagStats"
+                "type": "null"
               }
             ]
           },
           "eliminationStats": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.EliminationStats"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.EliminationStats"
+                "type": "null"
               }
             ]
           },
           "extractionStats": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.ExtractionStats"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.ExtractionStats"
+                "type": "null"
               }
             ]
           },
           "infectionStats": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.InfectionStats"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.InfectionStats"
+                "type": "null"
               }
             ]
           },
           "oddballStats": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.OddballStats"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.OddballStats"
+                "type": "null"
               }
             ]
           },
           "zonesStats": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.ZonesStats"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.ZonesStats"
+                "type": "null"
               }
             ]
           },
           "stockpileStats": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StockpileStats"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StockpileStats"
+                "type": "null"
               }
             ]
           },
           "vipStats": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.VIPStats"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.VIPStats"
+                "type": "null"
               }
             ]
           },
           "pveStats": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PveStats"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PveStats"
+                "type": "null"
               }
             ]
           },
           "pvpStats": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PvpStats"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PvpStats"
+                "type": "null"
               }
             ]
           }
@@ -9735,10 +9735,10 @@
           "files": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.AssetVersionFile"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.AssetVersionFile"
+                "type": "null"
               }
             ]
           },
@@ -9808,10 +9808,10 @@
           "firstAcquiredDate": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
+                "type": "null"
               }
             ]
           }
@@ -9857,20 +9857,20 @@
           "firstModifiedDateUtc": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
+                "type": "null"
               }
             ]
           },
           "lastModifiedDateUtc": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
+                "type": "null"
               }
             ]
           },
@@ -9910,10 +9910,10 @@
           "firstAcquiredDate": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
+                "type": "null"
               }
             ]
           }
@@ -9968,20 +9968,20 @@
           "firstModifiedDateUtc": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
+                "type": "null"
               }
             ]
           },
           "lastModifiedDateUtc": {
             "oneOf": [
               {
-                "type": "null"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
               },
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
+                "type": "null"
               }
             ]
           },
