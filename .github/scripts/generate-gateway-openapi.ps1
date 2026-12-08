@@ -27,5 +27,7 @@ try {
         [System.Text.UTF8Encoding]::new($false))
 }
 finally {
+    # The caller's session runs the tests next, which expect the served document to name its own host
+    Remove-Item Env:OpenApi__ServerUrl -ErrorAction SilentlyContinue
     Pop-Location
 }
