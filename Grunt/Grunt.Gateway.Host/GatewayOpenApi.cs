@@ -1,3 +1,4 @@
+using System.Text.Json.Serialization.Metadata;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.OpenApi;
 using Microsoft.OpenApi;
@@ -32,6 +33,10 @@ public static class GatewayOpenApi
         var underlying = Nullable.GetUnderlyingType(type);
         var value = underlying ?? type;
         JsonSchemaType OrNull(JsonSchemaType schemaType) => underlying is null ? schemaType : schemaType | JsonSchemaType.Null;
+
+        // Closed objects, as the published document has always had them (an empty one is `never` in the TypeScript client)
+        if (context.JsonTypeInfo.Kind == JsonTypeInfoKind.Object && value != typeof(FileContentResult) && value != typeof(ProblemDetails))
+            schema.AdditionalPropertiesAllowed = false;
 
         if (value == typeof(TimeSpan))
         {
