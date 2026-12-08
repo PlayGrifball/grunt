@@ -8,6 +8,7 @@
   "schedule": [
     "* 0-5 1 * *"
   ],
+  "npmrc": "allow-remote=all",
   "customManagers": [
     {
       "description": "The .NET images (FROM ...:<major>.0), looked up in .NET's release list: the image tags exist from the first preview",
