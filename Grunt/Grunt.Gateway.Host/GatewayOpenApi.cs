@@ -1,6 +1,8 @@
+using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.OpenApi;
 using Microsoft.OpenApi;
 using Surprenant.Grunt.Gateway.Host.Auth;
+using Surprenant.Grunt.Models;
 
 namespace Surprenant.Grunt.Gateway.Host;
 
@@ -20,6 +22,53 @@ public static class GatewayOpenApi
     /// Unset, the served document names whichever host serves it, so Swagger UI calls that one.
     /// </summary>
     public const string ServerUrlKey = "OpenApi:ServerUrl";
+
+    // Where the generator's description of a type differs from what the wire carries, or from what the published
+    // TypeScript client has had.
+    private static async Task DescribeTheWireAsync(OpenApiSchema schema, OpenApiSchemaTransformerContext context,
+        CancellationToken cancellationToken)
+    {
+        var type = context.JsonTypeInfo.Type;
+        var underlying = Nullable.GetUnderlyingType(type);
+        var value = underlying ?? type;
+        JsonSchemaType OrNull(JsonSchemaType schemaType) => underlying is null ? schemaType : schemaType | JsonSchemaType.Null;
+
+        if (value == typeof(TimeSpan))
+        {
+            // Written by a converter (XML durations), which the generator describes as anything
+            schema.Type = OrNull(JsonSchemaType.String);
+            schema.Format = "date-span";
+        }
+        else if (value == typeof(int) && schema.Type is null)
+        {
+            // An int read by a lenient converter, and written as a number
+            schema.Type = OrNull(JsonSchemaType.Integer);
+        }
+        else if (value.IsEnum && schema.Enum is { } names)
+        {
+            // Enums are names on the wire. The generator gives them no type, and a nullable use of one that is seen first
+            // puts null among the names of the shared schema and leaves out its description.
+            schema.Type = JsonSchemaType.String;
+            schema.Enum = names.Where(name => name is not null && !name.IsJsonNullSentinel()).ToList();
+            if (underlying is not null)
+                schema.Description ??= (await context.GetOrCreateSchemaAsync(underlying, cancellationToken: cancellationToken)).Description;
+        }
+        else if (value == typeof(FileContentResult))
+        {
+            // Raw bytes: described where they are used, not as a named type of the client
+            schema.Metadata?.Remove("x-schema-id");
+        }
+        else if (value == typeof(ProblemDetails))
+        {
+            // Its extension members
+            schema.AdditionalProperties = new OpenApiSchema();
+        }
+        else if (value.IsGenericType && value.GetGenericTypeDefinition() == typeof(HaloApiResultContainer<,>))
+        {
+            // Marked required because it is a constructor parameter; the client's types have never required it
+            schema.Required = null;
+        }
+    }
 
     public static void AddGatewayOpenApi(this IServiceCollection services)
     {
@@ -46,6 +95,7 @@ public static class GatewayOpenApi
             // Inline what the default inlines (primitives, arrays, dictionaries); name the rest as SchemaIds does.
             options.CreateSchemaReferenceId = type =>
                 OpenApiOptions.CreateDefaultSchemaReferenceId(type) is null ? null : SchemaIds.For(type.Type);
+            options.AddSchemaTransformer(DescribeTheWireAsync);
             // Stable source action names make generated clients expose StatsGetMatchHistory instead of names
             // synthesized from every route segment (for example getHaloV1StatsPlayersByPlayerMatches).
             options.AddOperationTransformer((operation, context, _) =>

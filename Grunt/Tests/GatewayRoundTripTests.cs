@@ -281,6 +281,27 @@ public class GatewayRoundTripTests
         });
     }
 
+    [Test]
+    public async Task WhatConvertersWriteIsDocumentedAsItIsOnTheWire()
+    {
+        var schemas = (await _factory.CreateClient().GetFromJsonAsync<JsonDocument>("swagger/v1/swagger.json"))!
+            .RootElement.GetProperty("components").GetProperty("schemas");
+        JsonElement Property(Type type, string name) => schemas.GetProperty(type.FullName!).GetProperty("properties").GetProperty(name);
+
+        var retryAfter = Property(typeof(HaloApiErrorContainer), "retryAfter");
+        var playlistExperience = schemas.GetProperty(typeof(PlaylistExperience).FullName!);
+        Assert.Multiple(() =>
+        {
+            Assert.That(retryAfter.GetProperty("type").EnumerateArray().Select(t => t.GetString()), Is.EquivalentTo(new[] { "string", "null" }));
+            Assert.That(Property(typeof(MatchInfo), "duration").GetProperty("type").GetString(), Is.EqualTo("string"));
+            Assert.That(Property(typeof(Surprenant.Grunt.Models.HaloInfinite.ApiIngress.ApiEndpoint), "acknowledgementTypeId")
+                .GetProperty("type").GetString(), Is.EqualTo("integer"));
+            Assert.That(playlistExperience.GetProperty("type").GetString(), Is.EqualTo("string"));
+            Assert.That(playlistExperience.GetProperty("enum").EnumerateArray().Select(v => v.ValueKind), Is.All.EqualTo(JsonValueKind.String));
+            Assert.That(playlistExperience.GetProperty("description").GetString(), Is.Not.Empty);
+        });
+    }
+
     private static string RequiredText(JsonElement element, string property)
         => element.TryGetProperty(property, out var value) ? value.GetString() ?? string.Empty : string.Empty;
 
