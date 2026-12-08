@@ -103,6 +103,8 @@ namespace Surprenant.Grunt.Gateway.Host
                     sp.GetRequiredService<IOptions<Swashbuckle.AspNetCore.SwaggerGen.SchemaGeneratorOptions>>().Value));
             services.AddSwaggerGen(options =>
             {
+                // Without this the title is the assembly's full name, its version included.
+                options.SwaggerDoc("v1", new OpenApiInfo { Title = "Grunt Gateway", Version = "1.0" });
                 options.CustomSchemaIds(SchemaIds.For);
                 // Stable source action names make generated clients expose StatsGetMatchHistory instead of names
                 // synthesized from every route segment (for example getHaloV1StatsPlayersByPlayerMatches).

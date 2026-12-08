@@ -1,3 +1,5 @@
+using System.Text.RegularExpressions;
+
 namespace Surprenant.Grunt.Gateway.Host;
 
 /// <summary>
@@ -5,19 +7,30 @@ namespace Surprenant.Grunt.Gateway.Host;
 /// <see cref="Type.FullName"/> carries each type argument's assembly, version included, so it would change with every
 /// .NET release.
 /// </summary>
-public static class SchemaIds
+public static partial class SchemaIds
 {
     /// <summary>The full name; for a generic type, e.g. <c>Namespace.ContainerOfByteArrayAndError</c>.</summary>
-    public static string For(Type type) => type.IsGenericType
-        ? WithArguments(type.GetGenericTypeDefinition().FullName!, type)
-        : type.FullName!;
+    public static string For(Type type) =>
+        type.IsGenericType ? WithArguments(Definition(type).FullName!, type) : type.FullName!.Replace('+', '.');
 
-    private static string Short(Type type)
+    // A type argument goes by its short name, unless another type in its assembly shares it: two schemas with one ID
+    // fail the whole document.
+    private static string Argument(Type type)
     {
-        if (type.IsArray) return Short(type.GetElementType()!) + "Array";
-        return type.IsGenericType ? WithArguments(type.Name, type) : type.Name;
+        if (type.IsArray) return Argument(type.GetElementType()!) + "Array";
+        var definition = Definition(type);
+        var shared = definition.Assembly.GetTypes().Count(other => other.Name == definition.Name) > 1;
+        var name = shared ? definition.FullName! : definition.Name;
+        return type.IsGenericType ? WithArguments(name, type) : name.Replace('+', '.');
     }
 
+    private static Type Definition(Type type) => type.IsGenericType ? type.GetGenericTypeDefinition() : type;
+
+    // A class nested in a generic class has the arguments but no arity marker of its own, so markers are removed
+    // wherever they are rather than cut at the first one.
     private static string WithArguments(string name, Type type) =>
-        name[..name.IndexOf('`')] + "Of" + string.Join("And", type.GetGenericArguments().Select(Short));
+        ArityMarker().Replace(name, "").Replace('+', '.') + "Of" + string.Join("And", type.GetGenericArguments().Select(Argument));
+
+    [GeneratedRegex(@"`\d+")]
+    private static partial Regex ArityMarker();
 }
