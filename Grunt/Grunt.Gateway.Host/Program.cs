@@ -103,7 +103,7 @@ namespace Surprenant.Grunt.Gateway.Host
                     sp.GetRequiredService<IOptions<Swashbuckle.AspNetCore.SwaggerGen.SchemaGeneratorOptions>>().Value));
             services.AddSwaggerGen(options =>
             {
-                options.CustomSchemaIds(type => type.FullName);
+                options.CustomSchemaIds(SchemaIds.For);
                 // Stable source action names make generated clients expose StatsGetMatchHistory instead of names
                 // synthesized from every route segment (for example getHaloV1StatsPlayersByPlayerMatches).
                 options.CustomOperationIds(api => api.ActionDescriptor.RouteValues["action"]);
