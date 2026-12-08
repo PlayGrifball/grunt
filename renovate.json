@@ -104,10 +104,6 @@
         "Microsoft.Extensions.**",
         "Npgsql",
         "Npgsql.**",
-        "Serilog.AspNetCore",
-        "Serilog.Extensions.Hosting",
-        "Serilog.Extensions.Logging",
-        "Serilog.Settings.Configuration",
         "dotnet-ef",
         "dotnet-sdk",
         "dotnet-runtime",
@@ -129,10 +125,6 @@
         "Microsoft.Extensions.**",
         "Npgsql",
         "Npgsql.**",
-        "Serilog.AspNetCore",
-        "Serilog.Extensions.Hosting",
-        "Serilog.Extensions.Logging",
-        "Serilog.Settings.Configuration",
         "dotnet-ef",
         "dotnet-sdk",
         "dotnet-runtime",
@@ -179,6 +171,19 @@
       ],
       "groupName": "Swashbuckle major",
       "groupSlug": "swashbuckle"
+    },
+    {
+      "description": "Serilog and the packages whose majors only follow .NET's numbering go in the big PR, majors included, so a real Serilog major arrives with the packages that need it",
+      "matchPackageNames": [
+        "Serilog",
+        "Serilog.AspNetCore",
+        "Serilog.Extensions.Hosting",
+        "Serilog.Extensions.Logging",
+        "Serilog.Settings.Configuration"
+      ],
+      "groupName": "all dependencies",
+      "groupSlug": "all-dependencies",
+      "separateMajorMinor": false
     }
   ]
 }
