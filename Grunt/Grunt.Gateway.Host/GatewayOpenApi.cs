@@ -75,6 +75,23 @@ public static class GatewayOpenApi
         }
     }
 
+    // The generator writes a nullable reference as oneOf [null, reference], and Swagger UI makes its example from the
+    // first: every nested object would show as null. The order means nothing else, so put the type first.
+    private static void PutNullLast(IOpenApiSchema? schema)
+    {
+        // A reference is not walked: its target is one of the components
+        if (schema is not OpenApiSchema inline)
+            return;
+        if (inline.OneOf is [OpenApiSchema { Type: JsonSchemaType.Null } nothing, var something])
+            inline.OneOf = [something, nothing];
+        PutNullLast(inline.Items);
+        PutNullLast(inline.AdditionalProperties);
+        foreach (var property in inline.Properties?.Values ?? [])
+            PutNullLast(property);
+        foreach (var branch in inline.OneOf ?? [])
+            PutNullLast(branch);
+    }
+
     public static void AddGatewayOpenApi(this IServiceCollection services)
     {
         // The generator reads the HTTP JSON options, not MVC's: describe the schemas with the options the consumer API's
@@ -106,6 +123,12 @@ public static class GatewayOpenApi
             options.AddOperationTransformer((operation, context, _) =>
             {
                 operation.OperationId = context.Description.ActionDescriptor.RouteValues["action"];
+                return Task.CompletedTask;
+            });
+            options.AddDocumentTransformer((document, _, _) =>
+            {
+                foreach (var schema in document.Components?.Schemas?.Values ?? [])
+                    PutNullLast(schema);
                 return Task.CompletedTask;
             });
             options.AddDocumentTransformer((document, context, _) =>

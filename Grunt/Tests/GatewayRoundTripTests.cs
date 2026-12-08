@@ -302,6 +302,23 @@ public class GatewayRoundTripTests
         });
     }
 
+    [Test]
+    public async Task ANullableObjectNamesItsTypeBeforeNull()
+    {
+        // Swagger UI makes its example from the first alternative: null first shows every nested object as null
+        var document = (await _factory.CreateClient().GetFromJsonAsync<JsonDocument>("swagger/v1/swagger.json"))!.RootElement;
+
+        var result = document.GetProperty("components").GetProperty("schemas")
+            .GetProperty("Surprenant.Grunt.Models.HaloApiResultContainerOfUserAndHaloApiErrorContainer")
+            .GetProperty("properties").GetProperty("result").GetProperty("oneOf");
+
+        Assert.Multiple(() =>
+        {
+            Assert.That(result[0].GetProperty("$ref").GetString(), Does.EndWith(typeof(User).FullName!));
+            Assert.That(result[1].GetProperty("type").GetString(), Is.EqualTo("null"));
+        });
+    }
+
     private static string RequiredText(JsonElement element, string property)
         => element.TryGetProperty(property, out var value) ? value.GetString() ?? string.Empty : string.Empty;
 
