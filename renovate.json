@@ -166,6 +166,18 @@
         "Microsoft.CodeAnalysis.Analyzers"
       ],
       "enabled": false
+    },
+    {
+      "description": "The Swashbuckle CLI (dotnet-tools.json) runs against the library the app references, so their majors move together",
+      "matchPackageNames": [
+        "Swashbuckle.AspNetCore",
+        "swashbuckle.aspnetcore.cli"
+      ],
+      "matchUpdateTypes": [
+        "major"
+      ],
+      "groupName": "Swashbuckle major",
+      "groupSlug": "swashbuckle"
     }
   ]
 }
