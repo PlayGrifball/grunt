@@ -18,9 +18,11 @@ public static class GatewayOpenApi
     /// <summary>The path Swashbuckle served the document at, which readers of the hosted gateway already use.</summary>
     public const string DocumentRoute = "/swagger/{documentName}/swagger.json";
 
+    public const string YamlDocumentRoute = "/swagger/{documentName}/swagger.yaml";
+
     /// <summary>
     /// The server the document names, for the published contract (the generated TypeScript client's default base URL).
-    /// Unset, the served document names whichever host serves it, so Swagger UI calls that one.
+    /// Unset, the document names none, so Swagger UI calls whichever host serves it.
     /// </summary>
     public const string ServerUrlKey = "OpenApi:ServerUrl";
 
@@ -137,8 +139,9 @@ public static class GatewayOpenApi
                 document.Info = new OpenApiInfo { Title = "Grunt Gateway", Version = "1.0" };
 
                 var serverUrl = context.ApplicationServices.GetRequiredService<IConfiguration>()[ServerUrlKey];
-                if (!string.IsNullOrWhiteSpace(serverUrl))
-                    document.Servers = [new OpenApiServer { Url = serverUrl }];
+                // Not the generator's own (the request's scheme and host), which behind a proxy the gateway doesn't trust
+                // would send Swagger UI's calls to plain http
+                document.Servers = string.IsNullOrWhiteSpace(serverUrl) ? [] : [new OpenApiServer { Url = serverUrl }];
 
                 document.Components ??= new OpenApiComponents();
                 document.Components.SecuritySchemes ??= new Dictionary<string, IOpenApiSecurityScheme>();

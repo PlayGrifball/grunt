@@ -264,19 +264,22 @@ public class GatewayRoundTripTests
     }
 
     [Test]
-    public async Task TheServedDocumentIsOpenApi32AndNamesTheConfiguredServerOrItsOwn()
+    public async Task TheServedDocumentIsOpenApi32AndNamesOnlyAConfiguredServer()
     {
         using var published = _factory.WithWebHostBuilder(b => b.UseSetting("OpenApi:ServerUrl", "https://gateway.example"));
 
         var served = await _factory.CreateClient().GetFromJsonAsync<JsonDocument>("swagger/v1/swagger.json");
         var configured = await published.CreateClient().GetFromJsonAsync<JsonDocument>("swagger/v1/swagger.json");
 
-        static string?[] Servers(JsonDocument document) =>
-            document.RootElement.GetProperty("servers").EnumerateArray().Select(s => s.GetProperty("url").GetString()).ToArray();
+        static string?[] Servers(JsonDocument document) => document.RootElement.TryGetProperty("servers", out var servers)
+            ? servers.EnumerateArray().Select(s => s.GetProperty("url").GetString()).ToArray()
+            : [];
+        var yaml = await _factory.CreateClient().GetStringAsync("swagger/v1/swagger.yaml");
         Assert.Multiple(() =>
         {
             Assert.That(served!.RootElement.GetProperty("openapi").GetString(), Does.StartWith("3.2."));
-            Assert.That(Servers(served!), Is.EqualTo(new[] { "http://localhost" }));
+            Assert.That(Servers(served!), Is.Empty, "Swagger UI calls whichever host serves it");
+            Assert.That(yaml, Does.StartWith("openapi: "));
             Assert.That(Servers(configured!), Is.EqualTo(new[] { "https://gateway.example" }));
         });
     }

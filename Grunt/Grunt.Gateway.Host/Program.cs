@@ -213,6 +213,7 @@ namespace Surprenant.Grunt.Gateway.Host
             app.MapHealthChecks(ReadyPath, new HealthCheckOptions { Predicate = c => c.Tags.Contains(ReadyTag) });
             app.MapHealthChecks(HealthPath);
             app.MapOpenApi(GatewayOpenApi.DocumentRoute);
+            app.MapOpenApi(GatewayOpenApi.YamlDocumentRoute);
             app.MapControllers();
         }
     }
