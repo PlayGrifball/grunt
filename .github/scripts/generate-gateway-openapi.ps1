@@ -2,7 +2,7 @@ $ErrorActionPreference = 'Stop'
 
 $repository = Split-Path -Parent (Split-Path -Parent $PSScriptRoot)
 $hostProject = Join-Path $repository 'Grunt/Grunt.Gateway.Host/Surprenant.Grunt.Gateway.Host.csproj'
-$hostAssembly = Join-Path $repository 'Grunt/Grunt.Gateway.Host/bin/Release/net10.0/Surprenant.Grunt.Gateway.Host.dll'
+$hostAssembly = Join-Path $repository 'Grunt/Grunt.Gateway.Host/bin/Release/net11.0/Surprenant.Grunt.Gateway.Host.dll'
 $output = Join-Path $repository 'Grunt/Grunt.Gateway.TypeScript/openapi.json'
 $tokenPath = Join-Path ([System.IO.Path]::GetTempPath()) 'grunt-openapi-tokens.json'
 

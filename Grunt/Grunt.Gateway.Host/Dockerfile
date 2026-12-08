@@ -3,7 +3,7 @@
 # The 10.0 SDK builds the source generator (netstandard2.0) and the app, which targets net10.0 and runs on the
 # chiseled (distroless, non-root) ASP.NET 10 runtime. Runs with a read-only root filesystem: tokens live on /data
 # (mount a volume), nothing else is written.
-FROM --platform=$BUILDPLATFORM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+FROM --platform=$BUILDPLATFORM mcr.microsoft.com/dotnet/sdk:11.0 AS build
 ARG TARGETARCH
 WORKDIR /src
 COPY global.json ./
@@ -16,7 +16,7 @@ RUN dotnet publish Grunt/Grunt.Gateway.Host/Surprenant.Grunt.Gateway.Host.csproj
 # /data must exist in the image owned by the app user, so a fresh (anonymous or named) volume mounted there is writable.
 RUN mkdir -p /data-owned
 
-FROM mcr.microsoft.com/dotnet/aspnet:10.0-noble-chiseled AS final
+FROM mcr.microsoft.com/dotnet/aspnet:11.0-resolute-chiseled AS final
 WORKDIR /app
 COPY --from=build /app .
 COPY --from=build --chown=1654:1654 /data-owned /data
