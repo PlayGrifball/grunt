@@ -1,5 +1,7 @@
+using System.Reflection;
 using Microsoft.AspNetCore.DataProtection;
 using Microsoft.AspNetCore.Diagnostics.HealthChecks;
+using Microsoft.Extensions.DependencyInjection.Extensions;
 using Microsoft.Extensions.Diagnostics.HealthChecks;
 using Microsoft.Extensions.Options;
 using OpenTelemetry;
@@ -59,6 +61,11 @@ namespace Surprenant.Grunt.Gateway.Host
         {
             var services = builder.Services;
             var configuration = builder.Configuration;
+            // The build writes the OpenAPI document by running this app under GetDocument.Insider, which starts it: it
+            // must only describe the API. No OTLP endpoint, so no exporter for traces, metrics or logs.
+            var documentBuild = (entryAssembly ?? Assembly.GetEntryAssembly()?.GetName().Name) == "GetDocument.Insider";
+            if (documentBuild)
+                configuration["OTEL_EXPORTER_OTLP_ENDPOINT"] = "";
             var gatewaySection = configuration.GetSection(GatewayOptions.SectionName);
             services.Configure<GatewayOptions>(gatewaySection);
             services.TryAddSingletonTimeProvider();
@@ -68,7 +75,8 @@ namespace Surprenant.Grunt.Gateway.Host
             // HOME=/home/app) fail with EROFS, silently falling back to ephemeral in-memory keys: the admin OIDC session
             // cookie, antiforgery tokens and OAuth sign-in state all break on every restart.
             var dataProtectionKeysPath = ResolveDataProtectionKeysPath(gatewaySection);
-            Directory.CreateDirectory(dataProtectionKeysPath);
+            if (!documentBuild)
+                Directory.CreateDirectory(dataProtectionKeysPath);
             services.AddDataProtection()
                 .SetApplicationName("halo-gateway")
                 .PersistKeysToFileSystem(new DirectoryInfo(dataProtectionKeysPath));
@@ -127,6 +135,11 @@ namespace Surprenant.Grunt.Gateway.Host
 
             builder.AddSerilogLogging();
             ConfigureTelemetry(builder);
+
+            // Nothing runs in the background of a document build: no token refresh, no Data Protection key ring written, no
+            // telemetry. The web server's own hosted service is added by Build(), after this.
+            if (documentBuild)
+                services.RemoveAll<IHostedService>();
         }
 
         private static void TryAddSingletonTimeProvider(this IServiceCollection services)
@@ -214,8 +227,7 @@ namespace Surprenant.Grunt.Gateway.Host
             app.MapHealthChecks(LivePath, new HealthCheckOptions { Predicate = _ => false });
             app.MapHealthChecks(ReadyPath, new HealthCheckOptions { Predicate = c => c.Tags.Contains(ReadyTag) });
             app.MapHealthChecks(HealthPath);
-            app.MapOpenApi(GatewayOpenApi.DocumentRoute);
-            app.MapOpenApi(GatewayOpenApi.YamlDocumentRoute);
+            app.MapGatewayOpenApi();
             app.MapControllers();
         }
     }

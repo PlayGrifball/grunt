@@ -1,6 +1,8 @@
 using System.Text.Json.Serialization.Metadata;
+using System.Text.RegularExpressions;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.OpenApi;
+using Microsoft.AspNetCore.Routing;
 using Microsoft.OpenApi;
 using Surprenant.Grunt.Gateway.Host.Auth;
 using Surprenant.Grunt.Models;
@@ -14,11 +16,6 @@ namespace Surprenant.Grunt.Gateway.Host;
 public static class GatewayOpenApi
 {
     public const string DocumentName = "v1";
-
-    /// <summary>The path Swashbuckle served the document at, which readers of the hosted gateway already use.</summary>
-    public const string DocumentRoute = "/swagger/{documentName}/swagger.json";
-
-    public const string YamlDocumentRoute = "/swagger/{documentName}/swagger.yaml";
 
     /// <summary>
     /// The server the document names, for the published contract (the generated TypeScript client's default base URL).
@@ -94,6 +91,26 @@ public static class GatewayOpenApi
             PutNullLast(branch);
     }
 
+    // The generator writes a <see cref> to a property as its declaration ("int HaloApiErrorContainer.Code"): leave the
+    // property's name.
+    private static void NameReferencedProperties(string schemaName, IOpenApiSchema schema)
+    {
+        var type = schemaName[(schemaName.LastIndexOf('.') + 1)..];
+        var declaration = $@"[\w?\[\]]+ {Regex.Escape(type)}\.(\w+)";
+        foreach (var property in schema.Properties?.Values.OfType<OpenApiSchema>() ?? [])
+            if (property.Description is { } description)
+                property.Description = Regex.Replace(description, declaration, "$1", RegexOptions.None, TimeSpan.FromSeconds(1));
+    }
+
+    /// <summary>The document at the paths and methods Swashbuckle answered, which readers of the hosted gateway may use.</summary>
+    public static void MapGatewayOpenApi(this IEndpointRouteBuilder endpoints)
+    {
+        // The generator writes YAML for a route ending in .yaml or .yml, and maps GET only
+        foreach (var extension in new[] { "json", "yaml", "yml" })
+            endpoints.MapOpenApi($"/swagger/{{documentName}}/swagger.{extension}")
+                .WithMetadata(new HttpMethodMetadata([HttpMethods.Get, HttpMethods.Head]));
+    }
+
     public static void AddGatewayOpenApi(this IServiceCollection services)
     {
         // The generator reads the HTTP JSON options, not MVC's: describe the schemas with the options the consumer API's
@@ -129,8 +146,12 @@ public static class GatewayOpenApi
             });
             options.AddDocumentTransformer((document, _, _) =>
             {
-                foreach (var schema in document.Components?.Schemas?.Values ?? [])
+                foreach (var (name, schema) in document.Components?.Schemas ?? new Dictionary<string, IOpenApiSchema>())
+                {
                     PutNullLast(schema);
+                    NameReferencedProperties(name, schema);
+                }
+
                 return Task.CompletedTask;
             });
             options.AddDocumentTransformer((document, context, _) =>
