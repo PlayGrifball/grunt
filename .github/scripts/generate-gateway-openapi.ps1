@@ -17,6 +17,9 @@ try {
     # the old document, so a build that writes nothing fails below instead of leaving a stale contract.
     Remove-Item (Join-Path $hostDirectory 'obj/*.OpenApiFiles.cache'), $output -ErrorAction SilentlyContinue
     dotnet build $hostProject --configuration Release --no-restore -p:OpenApiGenerateDocumentsOnBuild=true
+    # A build can fail after writing the document (anything the app writes to stderr fails it), and only some callers
+    # make a native command's exit code stop the script.
+    if ($LASTEXITCODE -ne 0) { throw "dotnet build exited with $LASTEXITCODE" }
 
     # XML documentation preserves the build host's newline convention inside JSON string values. Canonicalize those
     # escaped newlines so the checked-in contract and generated TypeScript are identical on Windows and Linux.

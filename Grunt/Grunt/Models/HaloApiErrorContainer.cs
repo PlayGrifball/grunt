@@ -28,8 +28,8 @@ public class HaloApiErrorContainer
     public System.TimeSpan? RetryAfter { get; set; }
 
     /// <summary>
-    /// True when the call was never sent to Halo: its account's budget (<c>HaloBudgets</c>) had no room
-    /// for it, or Halo had locked the budget out. <c>Code</c> is then 429 and <c>RetryAfter</c> says when there would
+    /// True when the call was never sent to Halo: its account's budget (<see cref="Surprenant.Grunt.Core.HaloBudgets"/>) had no room
+    /// for it, or Halo had locked the budget out. <see cref="Code"/> is then 429 and <see cref="RetryAfter"/> says when there would
     /// be room.
     /// </summary>
     public bool NotSent { get; set; }
