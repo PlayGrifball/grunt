@@ -53,7 +53,9 @@ namespace Surprenant.Grunt.Gateway.Host
         public const string ReadyPath = "/health/ready";
         public const string ReadyTag = "ready";
 
-        public static void ConfigureServices(WebApplicationBuilder builder)
+        /// <param name="builder">The host being built.</param>
+        /// <param name="entryAssembly">The name of the program running the host; the process's own when null.</param>
+        public static void ConfigureServices(WebApplicationBuilder builder, string? entryAssembly = null)
         {
             var services = builder.Services;
             var configuration = builder.Configuration;

@@ -322,6 +322,36 @@ public class GatewayRoundTripTests
         });
     }
 
+    [TestCase("swagger/v1/swagger.json")]
+    [TestCase("swagger/v1/swagger.yaml")]
+    [TestCase("swagger/v1/swagger.yml")]
+    public async Task TheDocumentAnswersGetAndHead(string path)
+    {
+        var http = _factory.CreateClient();
+
+        var get = await http.GetAsync(path);
+        var head = await http.SendAsync(new HttpRequestMessage(HttpMethod.Head, path));
+
+        Assert.Multiple(() =>
+        {
+            Assert.That(get.StatusCode, Is.EqualTo(HttpStatusCode.OK));
+            Assert.That(head.StatusCode, Is.EqualTo(HttpStatusCode.OK));
+        });
+    }
+
+    [Test]
+    public async Task ACrefToAPropertyReadsAsItsName()
+    {
+        var document = (await _factory.CreateClient().GetFromJsonAsync<JsonDocument>("swagger/v1/swagger.json"))!.RootElement;
+
+        var description = document.GetProperty("components").GetProperty("schemas")
+            .GetProperty(typeof(HaloApiErrorContainer).FullName!).GetProperty("properties").GetProperty("notSent")
+            .GetProperty("description").GetString();
+
+        Assert.That(description, Does.Contain("budget (HaloBudgets)").And.Contain("Code is then 429 and RetryAfter says")
+            .And.Not.Contain("HaloApiErrorContainer."));
+    }
+
     private static string RequiredText(JsonElement element, string property)
         => element.TryGetProperty(property, out var value) ? value.GetString() ?? string.Empty : string.Empty;
 
