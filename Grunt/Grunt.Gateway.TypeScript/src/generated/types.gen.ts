@@ -41,8 +41,8 @@ export type SurprenantGruntModelsHaloApiErrorContainer = {
      */
     retryAfter?: null | string;
     /**
-     * True when the call was never sent to Halo: its account's budget (`HaloBudgets`) had no room
-     * for it, or Halo had locked the budget out. `Code` is then 429 and `RetryAfter` says when there would
+     * True when the call was never sent to Halo: its account's budget (HaloBudgets) had no room
+     * for it, or Halo had locked the budget out. Code is then 429 and RetryAfter says when there would
      * be room.
      */
     notSent?: boolean;
