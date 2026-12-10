@@ -9,6 +9,12 @@
     "* 0-5 1 * *"
   ],
   "npmrc": "allow-remote=all",
+  "lockFileMaintenance": {
+    "enabled": true,
+    "schedule": [
+      "* 0-5 1 * *"
+    ]
+  },
   "customManagers": [
     {
       "description": "The .NET images (FROM ...:<major>.0), looked up in .NET's release list: the image tags exist from the first preview",
