@@ -135,11 +135,11 @@ public class HaloRequestPolicyTests
     }
 
     [Test]
-    public void NetworkErrorIsRethrownWhenAttemptsRunOut()
+    public async Task NetworkErrorIsRethrownWhenAttemptsRunOut()
     {
         var h = new Harness(NoJitter(maxAttempts: 2), Throw());
 
-        Assert.ThrowsAsync<HttpRequestException>(() => h.Run());
+        await Assert.ThrowsAsync<HttpRequestException>(() => h.Run());
         Assert.That(h.Handler.Calls, Is.EqualTo(2));
     }
 
