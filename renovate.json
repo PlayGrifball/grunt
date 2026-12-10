@@ -172,11 +172,14 @@
       "prPriority": 1
     },
     {
-      "description": "TypeScript stays on 6: @hey-api/openapi-ts, which generates the TypeScript client, uses the compiler API that TypeScript 7 removed (hey-api/hey-api#4235). Lift this once a release of it supports 7",
+      "description": "TypeScript and @hey-api/openapi-ts, which generates the TypeScript client with TypeScript's compiler API, update in one PR, majors included. TypeScript 7 removed that API (hey-api/hey-api#4235), so the PR fails until a release of the generator supports it, joins the PR and turns it green",
       "matchPackageNames": [
-        "typescript"
+        "typescript",
+        "@hey-api/openapi-ts"
       ],
-      "allowedVersions": "<7"
+      "groupName": "TypeScript client generator",
+      "groupSlug": "typescript-generator",
+      "separateMajorMinor": false
     }
   ]
 }
