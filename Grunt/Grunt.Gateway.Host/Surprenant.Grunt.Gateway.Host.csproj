@@ -9,11 +9,21 @@
     <IsPackable>false</IsPackable>
     <RootNamespace>Surprenant.Grunt.Gateway.Host</RootNamespace>
     <AssemblyName>Surprenant.Grunt.Gateway.Host</AssemblyName>
+    <!-- The published OpenAPI document is written by .github/scripts/generate-gateway-openapi.ps1, which turns this on:
+         other builds (tests, the image) don't start the app to describe it. -->
+    <OpenApiGenerateDocumentsOnBuild>false</OpenApiGenerateDocumentsOnBuild>
+    <OpenApiDocumentsDirectory>$(MSBuildProjectDirectory)/../Grunt.Gateway.TypeScript</OpenApiDocumentsDirectory>
+    <OpenApiGenerateDocumentsOptions>--file-name openapi</OpenApiGenerateDocumentsOptions>
   </PropertyGroup>
 
   <ItemGroup>
     <!-- Browser sign-in for the /admin page (Gateway:Oidc). -->
     <PackageReference Include="Microsoft.AspNetCore.Authentication.OpenIdConnect" Version="11.0.0" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="11.0.1" />
+    <PackageReference Include="Microsoft.Extensions.ApiDescription.Server" Version="11.0.1">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
     <PackageReference Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.21.0" />
     <PackageReference Include="OpenTelemetry.Extensions.Hosting" Version="1.21.0" />
     <PackageReference Include="OpenTelemetry.Instrumentation.AspNetCore" Version="1.21.0" />
@@ -27,7 +37,7 @@
     <PackageReference Include="Serilog.Sinks.Console" Version="6.1.2" />
     <PackageReference Include="Serilog.Sinks.Debug" Version="3.0.1" />
     <PackageReference Include="Serilog.Sinks.OpenTelemetry" Version="4.3.1" />
-    <PackageReference Include="Swashbuckle.AspNetCore" Version="10.3.1" />
+    <PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" Version="11.0.1" />
   </ItemGroup>
 
   <ItemGroup>

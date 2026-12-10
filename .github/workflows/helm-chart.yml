@@ -13,10 +13,10 @@ name: Helm chart
 
 on:
   pull_request:
-    paths: ["charts/**", "Grunt/**", ".config/dotnet-tools.json", ".dockerignore", ".github/workflows/gateway-image.yml", ".github/workflows/helm-chart.yml", ".github/workflows/publish.yml", ".github/scripts/chart-release-notes*", ".github/scripts/gateway-deploy*", ".github/scripts/package-publish*", ".github/scripts/generate-gateway-openapi.ps1"]
+    paths: ["charts/**", "Grunt/**", ".dockerignore", ".github/workflows/gateway-image.yml", ".github/workflows/helm-chart.yml", ".github/workflows/publish.yml", ".github/scripts/chart-release-notes*", ".github/scripts/gateway-deploy*", ".github/scripts/package-publish*", ".github/scripts/generate-gateway-openapi*"]
   push:
     branches: [main]
-    paths: ["charts/**", "Grunt/**", ".config/dotnet-tools.json", ".dockerignore", ".github/workflows/gateway-image.yml", ".github/workflows/helm-chart.yml", ".github/workflows/publish.yml", ".github/scripts/chart-release-notes*", ".github/scripts/gateway-deploy*", ".github/scripts/package-publish*", ".github/scripts/generate-gateway-openapi.ps1"]
+    paths: ["charts/**", "Grunt/**", ".dockerignore", ".github/workflows/gateway-image.yml", ".github/workflows/helm-chart.yml", ".github/workflows/publish.yml", ".github/scripts/chart-release-notes*", ".github/scripts/gateway-deploy*", ".github/scripts/package-publish*", ".github/scripts/generate-gateway-openapi*"]
   workflow_dispatch:
 
 permissions:
@@ -96,7 +96,7 @@ jobs:
           PROMTOOL="$PWD/prometheus-3.15.1.linux-amd64/promtool" node --test "$CHART"/tests/*.test.mjs
 
       - name: Release and deployment tests
-        run: node --test .github/scripts/chart-release-notes.test.mjs .github/scripts/gateway-deploy.test.mjs .github/scripts/package-publish.test.mjs
+        run: node --test .github/scripts/chart-release-notes.test.mjs .github/scripts/gateway-deploy.test.mjs .github/scripts/package-publish.test.mjs .github/scripts/generate-gateway-openapi.test.mjs
 
       - name: Schema check
         run: |

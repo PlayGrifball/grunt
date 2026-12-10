@@ -1,5 +1,5 @@
 {
-  "openapi": "3.0.4",
+  "openapi": "3.2.0",
   "info": {
     "title": "Grunt Gateway",
     "version": "1.0"
@@ -3799,12 +3799,7 @@
             "in": "query",
             "description": "Match category to include, such as matchmaking or custom games.",
             "schema": {
-              "allOf": [
-                {
-                  "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.MatchType"
-                }
-              ],
-              "description": "Types of matches that a user can query with M:Surprenant.Grunt.Core.HaloInfiniteClient.StatsGetMatchHistory(System.String,System.Int32,System.Int32,Surprenant.Grunt.Models.HaloInfinite.MatchType)."
+              "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.MatchType"
             }
           }
         ],
@@ -4774,25 +4769,35 @@
         "type": "object",
         "properties": {
           "type": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "title": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "status": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "detail": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "instance": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           }
         },
         "additionalProperties": { }
@@ -4801,9 +4806,11 @@
         "type": "object",
         "properties": {
           "isO8601Date": {
-            "type": "string",
-            "format": "date-time",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ],
+            "format": "date-time"
           }
         },
         "additionalProperties": false
@@ -4835,19 +4842,23 @@
             "format": "int32"
           },
           "message": {
-            "type": "string",
-            "description": "Gets or sets the error message returned by the API.",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ],
+            "description": "Gets or sets the error message returned by the API."
           },
           "retryAfter": {
-            "type": "string",
+            "type": [
+              "null",
+              "string"
+            ],
             "description": "Gets or sets how long the API asked callers to wait before retrying (the `Retry-After` response header), if it sent one.",
-            "format": "date-span",
-            "nullable": true
+            "format": "date-span"
           },
           "notSent": {
             "type": "boolean",
-            "description": "True when the call was never sent to Halo: its account's budget (Surprenant.Grunt.Core.HaloBudgets) had no room\nfor it, or Halo had locked the budget out. Surprenant.Grunt.Models.HaloApiErrorContainer.Code is then 429 and Surprenant.Grunt.Models.HaloApiErrorContainer.RetryAfter says when there would\nbe room."
+            "description": "True when the call was never sent to Halo: its account's budget (HaloBudgets) had no room\nfor it, or Halo had locked the budget out. Code is then 429 and RetryAfter says when there would\nbe room."
           }
         },
         "additionalProperties": false,
@@ -4857,21 +4868,24 @@
         "type": "object",
         "properties": {
           "result": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.AppearanceCustomization"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "error": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "description": "Container class used to encapsulate any API errors.",
-            "nullable": true
+            ]
           }
         },
         "additionalProperties": false,
@@ -4881,21 +4895,24 @@
         "type": "object",
         "properties": {
           "result": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.ArmorCore"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "error": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "description": "Container class used to encapsulate any API errors.",
-            "nullable": true
+            ]
           }
         },
         "additionalProperties": false,
@@ -4905,21 +4922,24 @@
         "type": "object",
         "properties": {
           "result": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.ArmorCoreCollection"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "error": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "description": "Container class used to encapsulate any API errors.",
-            "nullable": true
+            ]
           }
         },
         "additionalProperties": false,
@@ -4929,18 +4949,21 @@
         "type": "object",
         "properties": {
           "result": {
-            "type": "string",
-            "format": "byte",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ],
+            "format": "byte"
           },
           "error": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "description": "Container class used to encapsulate any API errors.",
-            "nullable": true
+            ]
           }
         },
         "additionalProperties": false,
@@ -4950,21 +4973,24 @@
         "type": "object",
         "properties": {
           "result": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.CareerTrackContainer"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "error": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "description": "Container class used to encapsulate any API errors.",
-            "nullable": true
+            ]
           }
         },
         "additionalProperties": false,
@@ -4974,21 +5000,24 @@
         "type": "object",
         "properties": {
           "result": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.CustomizationData"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "error": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "description": "Container class used to encapsulate any API errors.",
-            "nullable": true
+            ]
           }
         },
         "additionalProperties": false,
@@ -4998,23 +5027,26 @@
         "type": "object",
         "properties": {
           "result": {
-            "type": "object",
+            "type": [
+              "null",
+              "object"
+            ],
             "additionalProperties": {
               "type": "object",
               "additionalProperties": {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.EmblemImageAssets"
               }
-            },
-            "nullable": true
+            }
           },
           "error": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "description": "Container class used to encapsulate any API errors.",
-            "nullable": true
+            ]
           }
         },
         "additionalProperties": false,
@@ -5024,21 +5056,24 @@
         "type": "object",
         "properties": {
           "result": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.FallbackPlaylist"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "error": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "description": "Container class used to encapsulate any API errors.",
-            "nullable": true
+            ]
           }
         },
         "additionalProperties": false,
@@ -5048,21 +5083,24 @@
         "type": "object",
         "properties": {
           "result": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.InGameItem"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "error": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "description": "Container class used to encapsulate any API errors.",
-            "nullable": true
+            ]
           }
         },
         "additionalProperties": false,
@@ -5072,21 +5110,24 @@
         "type": "object",
         "properties": {
           "result": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.InventoryDefinition"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "error": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "description": "Container class used to encapsulate any API errors.",
-            "nullable": true
+            ]
           }
         },
         "additionalProperties": false,
@@ -5096,20 +5137,23 @@
         "type": "object",
         "properties": {
           "result": {
-            "type": "array",
+            "type": [
+              "null",
+              "array"
+            ],
             "items": {
               "$ref": "#/components/schemas/Surprenant.Grunt.Models.User"
-            },
-            "nullable": true
+            }
           },
           "error": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "description": "Container class used to encapsulate any API errors.",
-            "nullable": true
+            ]
           }
         },
         "additionalProperties": false,
@@ -5119,21 +5163,24 @@
         "type": "object",
         "properties": {
           "result": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.MatchHistoryResponse"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "error": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "description": "Container class used to encapsulate any API errors.",
-            "nullable": true
+            ]
           }
         },
         "additionalProperties": false,
@@ -5143,21 +5190,24 @@
         "type": "object",
         "properties": {
           "result": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.MatchProgression"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "error": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "description": "Container class used to encapsulate any API errors.",
-            "nullable": true
+            ]
           }
         },
         "additionalProperties": false,
@@ -5167,21 +5217,24 @@
         "type": "object",
         "properties": {
           "result": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.MatchStats"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "error": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "description": "Container class used to encapsulate any API errors.",
-            "nullable": true
+            ]
           }
         },
         "additionalProperties": false,
@@ -5191,21 +5244,24 @@
         "type": "object",
         "properties": {
           "result": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Medals.MedalMetadataResponse"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "error": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "description": "Container class used to encapsulate any API errors.",
-            "nullable": true
+            ]
           }
         },
         "additionalProperties": false,
@@ -5215,21 +5271,24 @@
         "type": "object",
         "properties": {
           "result": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlayerCustomizationCollection"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "error": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "description": "Container class used to encapsulate any API errors.",
-            "nullable": true
+            ]
           }
         },
         "additionalProperties": false,
@@ -5239,21 +5298,24 @@
         "type": "object",
         "properties": {
           "result": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlayerDailyCustomExperience"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "error": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "description": "Container class used to encapsulate any API errors.",
-            "nullable": true
+            ]
           }
         },
         "additionalProperties": false,
@@ -5263,21 +5325,24 @@
         "type": "object",
         "properties": {
           "result": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlayerMatchCount"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "error": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "description": "Container class used to encapsulate any API errors.",
-            "nullable": true
+            ]
           }
         },
         "additionalProperties": false,
@@ -5287,21 +5352,24 @@
         "type": "object",
         "properties": {
           "result": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlayerServiceRecord"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "error": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "description": "Container class used to encapsulate any API errors.",
-            "nullable": true
+            ]
           }
         },
         "additionalProperties": false,
@@ -5311,21 +5379,24 @@
         "type": "object",
         "properties": {
           "result": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlayerSkillResultContainer"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "error": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "description": "Container class used to encapsulate any API errors.",
-            "nullable": true
+            ]
           }
         },
         "additionalProperties": false,
@@ -5335,21 +5406,24 @@
         "type": "object",
         "properties": {
           "result": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlaylistConfiguration"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "error": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "description": "Container class used to encapsulate any API errors.",
-            "nullable": true
+            ]
           }
         },
         "additionalProperties": false,
@@ -5359,21 +5433,24 @@
         "type": "object",
         "properties": {
           "result": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlaylistCsrResultContainer"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "error": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "description": "Container class used to encapsulate any API errors.",
-            "nullable": true
+            ]
           }
         },
         "additionalProperties": false,
@@ -5383,21 +5460,24 @@
         "type": "object",
         "properties": {
           "result": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.RewardTrackResultContainer"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "error": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "description": "Container class used to encapsulate any API errors.",
-            "nullable": true
+            ]
           }
         },
         "additionalProperties": false,
@@ -5407,21 +5487,24 @@
         "type": "object",
         "properties": {
           "result": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.SeasonCalendar"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "error": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "description": "Container class used to encapsulate any API errors.",
-            "nullable": true
+            ]
           }
         },
         "additionalProperties": false,
@@ -5431,21 +5514,24 @@
         "type": "object",
         "properties": {
           "result": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StoreItem"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "error": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "description": "Container class used to encapsulate any API errors.",
-            "nullable": true
+            ]
           }
         },
         "additionalProperties": false,
@@ -5455,21 +5541,24 @@
         "type": "object",
         "properties": {
           "result": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.User"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "error": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "description": "Container class used to encapsulate any API errors.",
-            "nullable": true
+            ]
           }
         },
         "additionalProperties": false,
@@ -5478,6 +5567,16 @@
       "Surprenant.Grunt.Models.HaloInfinite.AiCore": {
         "type": "object",
         "properties": {
+          "themes": {
+            "type": [
+              "null",
+              "array"
+            ],
+            "items": {
+              "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.AiCoreTheme"
+            },
+            "description": "Gets or sets a list of themes associated with an AI Core."
+          },
           "corePath": {
             "type": "string"
           },
@@ -5491,20 +5590,14 @@
             "type": "string"
           },
           "firstAcquiredDate": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
-          },
-          "themes": {
-            "type": "array",
-            "items": {
-              "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.AiCoreTheme"
-            },
-            "description": "Gets or sets a list of themes associated with an AI Core.",
-            "nullable": true
+            ]
           }
         },
         "additionalProperties": false,
@@ -5525,21 +5618,31 @@
       "Surprenant.Grunt.Models.HaloInfinite.AiCoreTheme": {
         "type": "object",
         "properties": {
+          "modelPath": {
+            "type": "string"
+          },
+          "colorPath": {
+            "type": "string"
+          },
           "firstModifiedDateUtc": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "lastModifiedDateUtc": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "isEquipped": {
             "type": "boolean"
@@ -5548,12 +5651,6 @@
             "type": "boolean"
           },
           "themePath": {
-            "type": "string"
-          },
-          "modelPath": {
-            "type": "string"
-          },
-          "colorPath": {
             "type": "string"
           }
         },
@@ -5597,12 +5694,14 @@
         "type": "object",
         "properties": {
           "lastModifiedDateUtc": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "serviceTag": {
             "type": "string"
@@ -5617,11 +5716,7 @@
             "type": "string"
           },
           "emblem": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Emblem"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Emblem"
           },
           "introEmotePath": {
             "type": "string"
@@ -5639,11 +5734,7 @@
             "type": "string"
           },
           "appearance": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Appearance"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Appearance"
           }
         },
         "additionalProperties": false
@@ -5651,6 +5742,12 @@
       "Surprenant.Grunt.Models.HaloInfinite.ArmorCore": {
         "type": "object",
         "properties": {
+          "themes": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.ArmorCoreTheme"
+            }
+          },
           "corePath": {
             "type": "string"
           },
@@ -5664,18 +5761,14 @@
             "type": "string"
           },
           "firstAcquiredDate": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
-          },
-          "themes": {
-            "type": "array",
-            "items": {
-              "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.ArmorCoreTheme"
-            }
+            ]
           }
         },
         "additionalProperties": false
@@ -5695,31 +5788,6 @@
       "Surprenant.Grunt.Models.HaloInfinite.ArmorCoreTheme": {
         "type": "object",
         "properties": {
-          "firstModifiedDateUtc": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
-              }
-            ],
-            "nullable": true
-          },
-          "lastModifiedDateUtc": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
-              }
-            ],
-            "nullable": true
-          },
-          "isEquipped": {
-            "type": "boolean"
-          },
-          "isDefault": {
-            "type": "boolean"
-          },
-          "themePath": {
-            "type": "string"
-          },
           "coatingPath": {
             "type": "string"
           },
@@ -5766,17 +5834,42 @@
             "type": "string"
           },
           "bigEmblem": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Emblem"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Emblem"
           },
           "armorFxPaths": {
             "type": "array",
             "items": {
               "type": "string"
             }
+          },
+          "firstModifiedDateUtc": {
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "lastModifiedDateUtc": {
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "isEquipped": {
+            "type": "boolean"
+          },
+          "isDefault": {
+            "type": "boolean"
+          },
+          "themePath": {
+            "type": "string"
           }
         },
         "additionalProperties": false
@@ -5794,11 +5887,7 @@
             }
           },
           "prefixEndpoint": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.ApiIngress.ApiEndpoint"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.ApiIngress.ApiEndpoint"
           }
         },
         "additionalProperties": false
@@ -5807,49 +5896,67 @@
         "type": "object",
         "properties": {
           "bombCarriersKilled": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "bombDefusals": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "bombDefusersKilled": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "bombDetonations": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "bombPickUps": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "bombPlants": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "bombReturns": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "killsAsBombCarrier": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "timeAsBombCarrier": {
-            "type": "string",
-            "format": "date-span",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ],
+            "format": "date-span"
           }
         },
         "additionalProperties": false
@@ -5858,59 +5965,81 @@
         "type": "object",
         "properties": {
           "flagCaptureAssists": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "flagCaptures": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "flagCarriersKilled": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "flagGrabs": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "flagReturnersKilled": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "flagReturns": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "flagSecures": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "flagSteals": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "killsAsFlagCarrier": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "killsAsFlagReturner": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "timeAsFlagCarrier": {
-            "type": "string",
-            "format": "date-span",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ],
+            "format": "date-span"
           }
         },
         "additionalProperties": false
@@ -5919,75 +6048,99 @@
         "type": "object",
         "properties": {
           "rank": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "freeRewards": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.RewardContainer"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "paidRewards": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.RewardContainer"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "xpRequiredForRank": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "rankTitle": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayString"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "rankSubTitle": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayString"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "rankTier": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayString"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "rankIcon": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "rankLargeIcon": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "rankAdornmentIcon": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "tierType": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "rankGrade": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           }
         },
         "additionalProperties": false
@@ -5996,66 +6149,88 @@
         "type": "object",
         "properties": {
           "trackId": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "ranks": {
-            "type": "array",
+            "type": [
+              "null",
+              "array"
+            ],
             "items": {
               "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.CareerRank"
-            },
-            "nullable": true
+            }
           },
           "name": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayString"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "description": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayString"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "operationNumber": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "dateRange": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayString"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "isRitual": {
-            "type": "boolean",
-            "nullable": true
+            "type": [
+              "null",
+              "boolean"
+            ]
           },
           "summaryImagePath": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "weekNumber": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "xpPerRank": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "backgroundImagePath": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           }
         },
         "additionalProperties": false
@@ -6090,49 +6265,25 @@
             "type": "boolean"
           },
           "title": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayString"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayString"
           },
           "description": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayString"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayString"
           },
           "featureFlag": {
             "type": "boolean"
           },
           "itemAvailability": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayString"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayString"
           },
           "dateReleased": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
           },
           "altName": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayString"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayString"
           },
           "iconStringId": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.IdentifierName"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.IdentifierName"
           },
           "spriteBitmap": {
             "type": "integer",
@@ -6151,11 +6302,7 @@
             "format": "int32"
           },
           "displayPath": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayPath"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayPath"
           },
           "quality": {
             "type": "string"
@@ -6177,11 +6324,7 @@
             }
           },
           "sortingMetadata": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.SortingMetadata"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.SortingMetadata"
           },
           "seasonNumber": {
             "type": "integer",
@@ -6192,79 +6335,78 @@
             "format": "int32"
           },
           "season": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayString"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayString"
           },
           "focusMarker": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.IdentifierName"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.IdentifierName"
           },
           "focalDistance": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "focusMarkerOffset": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "dofType": {
             "type": "string"
           },
           "dofFocalLength": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "dofFocalDistance": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "doffStop": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "cameraPositions": {
-            "type": "array",
-            "items": { }
+            "type": "array"
           },
           "cameraOffset": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "cameraFOV": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "cameraTransition": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "orientation": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Vector"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Vector"
           },
           "focusedObjectOrientation": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Vector"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Vector"
           },
           "parentTheme": {
             "type": "string"
@@ -6307,32 +6449,16 @@
             }
           },
           "prostheticLeftArmOverrides": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.RegionOverrides"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.RegionOverrides"
           },
           "prostheticRightArmOverrides": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.RegionOverrides"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.RegionOverrides"
           },
           "prostheticLeftLegOverrides": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.RegionOverrides"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.RegionOverrides"
           },
           "prostheticRightLegOverrides": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.RegionOverrides"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.RegionOverrides"
           }
         },
         "additionalProperties": false
@@ -6477,9 +6603,11 @@
             "format": "int32"
           },
           "averageKDA": {
-            "type": "number",
-            "format": "float",
-            "nullable": true
+            "type": [
+              "null",
+              "number"
+            ],
+            "format": "float"
           }
         },
         "additionalProperties": false
@@ -6488,18 +6616,10 @@
         "type": "object",
         "properties": {
           "selfCounterfactuals": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.KillDeathStats"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.KillDeathStats"
           },
           "tierCounterfactuals": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.TierCounterfactuals"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.TierCounterfactuals"
           }
         },
         "additionalProperties": false
@@ -6524,46 +6644,22 @@
         "type": "object",
         "properties": {
           "spartanBody": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.SpartanBody"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.SpartanBody"
           },
           "appearance": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Appearance"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Appearance"
           },
           "armorCores": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.ArmorCoreCollection"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.ArmorCoreCollection"
           },
           "weaponCores": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.WeaponCoreCollection"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.WeaponCoreCollection"
           },
           "aiCores": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.AiCoreCollection"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.AiCoreCollection"
           },
           "vehicleCores": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.VehicleCoreCollection"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.VehicleCoreCollection"
           }
         },
         "additionalProperties": false
@@ -6580,11 +6676,7 @@
             "format": "int32"
           },
           "media": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Media"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Media"
           },
           "mimeType": {
             "type": "string"
@@ -6662,9 +6754,11 @@
             "format": "int32"
           },
           "livesRemaining": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "eliminationOrder": {
             "type": "integer",
@@ -6687,9 +6781,11 @@
             "type": "string"
           },
           "locationId": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           }
         },
         "additionalProperties": false
@@ -6697,9 +6793,17 @@
       "Surprenant.Grunt.Models.HaloInfinite.EmblemConfigurationOptions": {
         "type": "object",
         "properties": {
+          "availableLocations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.EmblemLocation"
+            }
+          },
           "isRequired": {
-            "type": "boolean",
-            "nullable": true
+            "type": [
+              "null",
+              "boolean"
+            ]
           },
           "defaultOptionPath": {
             "type": "string"
@@ -6714,12 +6818,6 @@
             "type": "array",
             "items": {
               "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.RegionMetadata"
-            }
-          },
-          "availableLocations": {
-            "type": "array",
-            "items": {
-              "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.EmblemLocation"
             }
           }
         },
@@ -6744,16 +6842,14 @@
         "type": "object",
         "properties": {
           "locationId": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "defaultOption": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Emblem"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Emblem"
           }
         },
         "additionalProperties": false
@@ -6761,6 +6857,12 @@
       "Surprenant.Grunt.Models.HaloInfinite.EngineGameVariant": {
         "type": "object",
         "properties": {
+          "assetStats": {
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlayAssetStats"
+          },
+          "customData": {
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.EngineGameVariantCustomData"
+          },
           "assetId": {
             "type": "string",
             "format": "uuid"
@@ -6770,20 +6872,28 @@
             "format": "uuid"
           },
           "assetVersionId": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "publicName": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "name": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "description": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "inspectionResult": {
             "type": "integer",
@@ -6798,26 +6908,32 @@
             "format": "int32"
           },
           "tags": {
-            "type": "array",
+            "type": [
+              "null",
+              "array"
+            ],
             "items": {
               "type": "string"
-            },
-            "nullable": true
+            }
           },
           "contributors": {
-            "type": "array",
+            "type": [
+              "null",
+              "array"
+            ],
             "items": {
               "type": "string"
-            },
-            "nullable": true
+            }
           },
           "files": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.AssetVersionFile"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "assetKind": {
             "type": "integer",
@@ -6826,20 +6942,6 @@
           "order": {
             "type": "integer",
             "format": "int32"
-          },
-          "assetStats": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlayAssetStats"
-              }
-            ]
-          },
-          "customData": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.EngineGameVariantCustomData"
-              }
-            ]
           }
         },
         "additionalProperties": false
@@ -6848,18 +6950,10 @@
         "type": "object",
         "properties": {
           "subsetData": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.SubsetDataContainer"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.SubsetDataContainer"
           },
           "localizedData": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.LocalizedDataContainer"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.LocalizedDataContainer"
           }
         },
         "additionalProperties": false
@@ -6868,29 +6962,39 @@
         "type": "object",
         "properties": {
           "extractionConversionsCompleted": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "extractionConversionsDenied": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "extractionInitiationsCompleted": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "extractionInitiationsDenied": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "successfulExtractions": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           }
         },
         "additionalProperties": false
@@ -6899,8 +7003,10 @@
         "type": "object",
         "properties": {
           "fallbackPlaylistId": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           }
         },
         "additionalProperties": false
@@ -6966,20 +7072,28 @@
             "format": "uuid"
           },
           "assetVersionId": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "publicName": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "name": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "description": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "inspectionResult": {
             "type": "integer",
@@ -6994,26 +7108,32 @@
             "format": "int32"
           },
           "tags": {
-            "type": "array",
+            "type": [
+              "null",
+              "array"
+            ],
             "items": {
               "type": "string"
-            },
-            "nullable": true
+            }
           },
           "contributors": {
-            "type": "array",
+            "type": [
+              "null",
+              "array"
+            ],
             "items": {
               "type": "string"
-            },
-            "nullable": true
+            }
           },
           "files": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.AssetVersionFile"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "assetKind": {
             "type": "integer",
@@ -7029,9 +7149,17 @@
       "Surprenant.Grunt.Models.HaloInfinite.HelmetConfigurationOptions": {
         "type": "object",
         "properties": {
+          "options": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.HelmetOptions"
+            }
+          },
           "isRequired": {
-            "type": "boolean",
-            "nullable": true
+            "type": [
+              "null",
+              "boolean"
+            ]
           },
           "defaultOptionPath": {
             "type": "string"
@@ -7046,12 +7174,6 @@
             "type": "array",
             "items": {
               "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.RegionMetadata"
-            }
-          },
-          "options": {
-            "type": "array",
-            "items": {
-              "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.HelmetOptions"
             }
           }
         },
@@ -7060,9 +7182,17 @@
       "Surprenant.Grunt.Models.HaloInfinite.HelmetOptions": {
         "type": "object",
         "properties": {
+          "helmetPath": {
+            "type": "string"
+          },
+          "helmetAttachments": {
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StandardConfigurationOptions"
+          },
           "isRequired": {
-            "type": "boolean",
-            "nullable": true
+            "type": [
+              "null",
+              "boolean"
+            ]
           },
           "defaultOptionPath": {
             "type": "string"
@@ -7078,16 +7208,6 @@
             "items": {
               "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.RegionMetadata"
             }
-          },
-          "helmetPath": {
-            "type": "string"
-          },
-          "helmetAttachments": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StandardConfigurationOptions"
-              }
-            ]
           }
         },
         "additionalProperties": false
@@ -7110,25 +7230,13 @@
             "format": "int32"
           },
           "themeName": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.IdentifierName"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.IdentifierName"
           },
           "emblemShaderName": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.IdentifierName"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.IdentifierName"
           },
           "commonData": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.CommonItemData"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.CommonItemData"
           },
           "availableConfigurations": {
             "type": "array",
@@ -7137,30 +7245,20 @@
             }
           },
           "styleId": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.IdentifierName"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.IdentifierName"
           },
           "regionPartId": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.IdentifierName"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.IdentifierName"
           },
           "imagePath": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayPath"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayPath"
           },
           "lightingScalarOverride": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "regionData": {
             "type": "array",
@@ -7169,144 +7267,84 @@
             }
           },
           "markerLocation": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.MarkerLocation"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.MarkerLocation"
           },
           "meshIndex": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "isItemOwnershipRequired": {
-            "type": "boolean",
-            "nullable": true
+            "type": [
+              "null",
+              "boolean"
+            ]
           },
           "coatings": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StandardConfigurationOptions"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StandardConfigurationOptions"
           },
           "helmets": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.HelmetConfigurationOptions"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.HelmetConfigurationOptions"
           },
           "visors": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StandardConfigurationOptions"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StandardConfigurationOptions"
           },
           "leftShoulderPads": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StandardConfigurationOptions"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StandardConfigurationOptions"
           },
           "rightShoulderPads": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StandardConfigurationOptions"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StandardConfigurationOptions"
           },
           "gloves": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StandardConfigurationOptions"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StandardConfigurationOptions"
           },
           "kneePads": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StandardConfigurationOptions"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StandardConfigurationOptions"
           },
           "chestAttachments": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StandardConfigurationOptions"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StandardConfigurationOptions"
           },
           "wristAttachments": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StandardConfigurationOptions"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StandardConfigurationOptions"
           },
           "hipAttachments": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StandardConfigurationOptions"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StandardConfigurationOptions"
           },
           "emblems": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.EmblemConfigurationOptions"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.EmblemConfigurationOptions"
           },
           "armorFx": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StandardConfigurationOptions"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StandardConfigurationOptions"
           },
           "mythicFx": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StandardConfigurationOptions"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StandardConfigurationOptions"
           },
           "coreRegionData": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.CoreRegionData"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.CoreRegionData"
           },
           "variantId": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.IdentifierName"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.IdentifierName"
           },
           "isKit": {
-            "type": "boolean",
-            "nullable": true
+            "type": [
+              "null",
+              "boolean"
+            ]
           },
           "kitBaseThemePath": {
             "type": "string"
           },
           "stanceId": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.IdentifierName"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.IdentifierName"
           },
           "weaponTagId": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "fxIds": {
             "type": "array",
@@ -7319,11 +7357,7 @@
             "type": "string"
           },
           "composerSceneName": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.IdentifierName"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.IdentifierName"
           }
         },
         "additionalProperties": false
@@ -7332,64 +7366,88 @@
         "type": "object",
         "properties": {
           "humansInfected": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "humansInfectedAsAlpha": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "lastHumansStandingInfected": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "zombiesKilled": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "alphaZombiesKilled": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "killsAsLastHumanStanding": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "roundsSurvivedAsHuman": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "roundsSurvivedAsLastHumanStanding": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "roundsAsLastHumanStanding": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "timeAsLastHumanStanding": {
-            "type": "string",
-            "format": "date-span",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ],
+            "format": "date-span"
           },
           "roundsAsAlphaZombie": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "roundsFinishedAsZombie": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           }
         },
         "additionalProperties": false
@@ -7646,18 +7704,10 @@
         "type": "object",
         "properties": {
           "markerName": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.IdentifierName"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.IdentifierName"
           },
           "variantId": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.IdentifierName"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.IdentifierName"
           }
         },
         "additionalProperties": false
@@ -7724,11 +7774,7 @@
             }
           },
           "links": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.MatchLinks"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.MatchLinks"
           }
         },
         "additionalProperties": false
@@ -7753,62 +7799,64 @@
             "format": "int32"
           },
           "gameVariantCategory": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.GameVariantCategory"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "levelId": {
             "type": "string",
             "format": "uuid"
           },
           "mapVariant": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.GenericAsset"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.GenericAsset"
           },
           "ugcGameVariant": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.UGCGameVariant"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.UGCGameVariant"
           },
           "clearanceId": {
             "type": "string",
             "format": "uuid"
           },
           "playlist": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.GenericAsset"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "playlistExperience": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlaylistExperience"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "playlistMapModePair": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.GenericAsset"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "seasonId": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "playableDuration": {
             "type": "string",
@@ -7863,12 +7911,7 @@
             "format": "uuid"
           },
           "matchInfo": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.MatchInfo"
-              }
-            ],
-            "description": "Container for general match information."
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.MatchInfo"
           },
           "teams": {
             "type": "array",
@@ -7893,7 +7936,7 @@
           "Local"
         ],
         "type": "string",
-        "description": "Types of matches that a user can query with M:Surprenant.Grunt.Core.HaloInfiniteClient.StatsGetMatchHistory(System.String,System.Int32,System.Int32,Surprenant.Grunt.Models.HaloInfinite.MatchType)."
+        "description": "Types of matches that a user can query with `StatsGetMatchHistory`."
       },
       "Surprenant.Grunt.Models.HaloInfinite.Medal": {
         "type": "object",
@@ -7917,18 +7960,10 @@
         "type": "object",
         "properties": {
           "name": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Medals.TextWithTranslations"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Medals.TextWithTranslations"
           },
           "description": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Medals.TextWithTranslations"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Medals.TextWithTranslations"
           },
           "spriteIndex": {
             "type": "integer",
@@ -7973,11 +8008,7 @@
             }
           },
           "sprites": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Medals.Sprites"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Medals.Sprites"
           },
           "medals": {
             "type": "array",
@@ -8009,25 +8040,13 @@
         "type": "object",
         "properties": {
           "small": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Medals.Sprite"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Medals.Sprite"
           },
           "medium": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Medals.Sprite"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Medals.Sprite"
           },
           "extra-large": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Medals.Sprite"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Medals.Sprite"
           }
         },
         "additionalProperties": false
@@ -8039,11 +8058,7 @@
             "type": "string"
           },
           "translations": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Medals.Translations"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Medals.Translations"
           }
         },
         "additionalProperties": false
@@ -8097,28 +8112,16 @@
         "type": "object",
         "properties": {
           "mediaUrl": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.ApiIngress.ApiEndpoint"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.ApiIngress.ApiEndpoint"
           },
           "mimeType": {
             "type": "string"
           },
           "caption": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayString"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayString"
           },
           "alternateText": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayString"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.DisplayString"
           },
           "folderPath": {
             "type": "string"
@@ -8133,34 +8136,46 @@
         "type": "object",
         "properties": {
           "killsAsSkullCarrier": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "longestTimeAsSkullCarrier": {
-            "type": "string",
-            "format": "date-span",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ],
+            "format": "date-span"
           },
           "skullCarriersKilled": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "skullGrabs": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "timeAsSkullCarrier": {
-            "type": "string",
-            "format": "date-span",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ],
+            "format": "date-span"
           },
           "skullScoringTicks": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           }
         },
         "additionalProperties": false
@@ -8175,11 +8190,7 @@
             "type": "string"
           },
           "offeringExpirationDate": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
           },
           "includedItems": {
             "type": "array",
@@ -8234,9 +8245,11 @@
             "format": "date-time"
           },
           "lastLeaveTime": {
-            "type": "string",
-            "format": "date-time",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ],
+            "format": "date-time"
           },
           "presentAtBeginning": {
             "type": "boolean"
@@ -8298,44 +8311,60 @@
         "type": "object",
         "properties": {
           "playsRecent": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "playsAllTime": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "favorites": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "likes": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "bookmarks": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "parentAssetCount": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "averageRating": {
-            "type": "number",
-            "format": "float",
-            "nullable": true
+            "type": [
+              "null",
+              "number"
+            ],
+            "format": "float"
           },
           "numberOfRatings": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           }
         },
         "additionalProperties": false
@@ -8364,11 +8393,7 @@
             "format": "int32"
           },
           "participationInfo": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.ParticipationInfo"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.ParticipationInfo"
           },
           "playerTeamStats": {
             "type": "array",
@@ -8389,11 +8414,7 @@
             "type": "string"
           },
           "result": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.CustomizationData"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.CustomizationData"
           }
         },
         "additionalProperties": false
@@ -8443,11 +8464,7 @@
             "type": "string"
           },
           "firstAcquiredDate": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
           }
         },
         "additionalProperties": false
@@ -8481,12 +8498,7 @@
             "type": "string"
           },
           "matchInfo": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.MatchInfo"
-              }
-            ],
-            "description": "Container for general match information."
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.MatchInfo"
           },
           "lastTeamId": {
             "type": "integer",
@@ -8510,12 +8522,14 @@
         "type": "object",
         "properties": {
           "subqueries": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.SubqueryContainer"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "timePlayed": {
             "type": "string",
@@ -8538,76 +8552,94 @@
             "format": "int32"
           },
           "coreStats": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.CoreStats"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "bombStats": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.BombStats"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "captureTheFlagStats": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.CaptureTheFlagStats"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "eliminationStats": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.EliminationStats"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "extractionStats": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.ExtractionStats"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "infectionStats": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.InfectionStats"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "oddballStats": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.OddballStats"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "zonesStats": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.ZonesStats"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "stockpileStats": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StockpileStats"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           }
         },
         "additionalProperties": false
@@ -8615,19 +8647,15 @@
       "Surprenant.Grunt.Models.HaloInfinite.PlayerSkillResult": {
         "type": "object",
         "properties": {
+          "result": {
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.SkillResult"
+          },
           "id": {
             "type": "string"
           },
           "resultCode": {
             "type": "integer",
             "format": "int32"
-          },
-          "result": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.SkillResult"
-              }
-            ]
           }
         },
         "additionalProperties": false
@@ -8652,11 +8680,7 @@
             "format": "int32"
           },
           "stats": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Stats"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Stats"
           }
         },
         "additionalProperties": false
@@ -8665,40 +8689,56 @@
         "type": "object",
         "properties": {
           "nameHint": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "ugcPlaylistVersion": {
             "type": "string",
             "format": "uuid"
           },
           "platformMatchmakingHopperId": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "gameStartRulesId": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "thunderheadContentConfiguration": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "thunderheadVmSize": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "trueMatchSettings": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "hasCsr": {
-            "type": "boolean",
-            "nullable": true
+            "type": [
+              "null",
+              "boolean"
+            ]
           },
           "playlistExperience": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "matchmakingDelaySec": {
             "type": "integer",
@@ -8751,25 +8791,13 @@
         "type": "object",
         "properties": {
           "current": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlaylistCsr"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlaylistCsr"
           },
           "seasonMax": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlaylistCsr"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlaylistCsr"
           },
           "allTimeMax": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlaylistCsr"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlaylistCsr"
           }
         },
         "additionalProperties": false
@@ -8789,19 +8817,15 @@
       "Surprenant.Grunt.Models.HaloInfinite.PlaylistCsrResults": {
         "type": "object",
         "properties": {
+          "result": {
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlaylistCsrContainer"
+          },
           "id": {
             "type": "string"
           },
           "resultCode": {
             "type": "integer",
             "format": "int32"
-          },
-          "result": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlaylistCsrContainer"
-              }
-            ]
           }
         },
         "additionalProperties": false
@@ -8832,69 +8856,95 @@
         "type": "object",
         "properties": {
           "kills": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "deaths": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "assists": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "kda": {
-            "type": "number",
-            "format": "float",
-            "nullable": true
+            "type": [
+              "null",
+              "number"
+            ],
+            "format": "float"
           },
           "marineKills": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "gruntKills": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "jackalKills": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "eliteKills": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "bruteKills": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "hunterKills": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "skimmerKills": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "sentinelKills": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "bossKills": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           }
         },
         "additionalProperties": false
@@ -8903,24 +8953,32 @@
         "type": "object",
         "properties": {
           "assists": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "deaths": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "kda": {
-            "type": "number",
-            "format": "float",
-            "nullable": true
+            "type": [
+              "null",
+              "number"
+            ],
+            "format": "float"
           },
           "kills": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           }
         },
         "additionalProperties": false
@@ -8929,18 +8987,10 @@
         "type": "object",
         "properties": {
           "preMatchCsr": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.MatchCsr"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.MatchCsr"
           },
           "postMatchCsr": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.MatchCsr"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.MatchCsr"
           }
         },
         "additionalProperties": false
@@ -8949,25 +8999,13 @@
         "type": "object",
         "properties": {
           "regionId": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.IdentifierName"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.IdentifierName"
           },
           "permutationId": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.IdentifierName"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.IdentifierName"
           },
           "styleIdOverride": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.IdentifierName"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.IdentifierName"
           }
         },
         "additionalProperties": false
@@ -9024,18 +9062,10 @@
             "type": "string"
           },
           "currentProgress": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.RewardTrackProgress"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.RewardTrackProgress"
           },
           "previousProgress": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.RewardTrackProgress"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.RewardTrackProgress"
           },
           "isOwned": {
             "type": "boolean"
@@ -9043,8 +9073,10 @@
           "baseXp": { },
           "boostXp": { },
           "hasReachedMaxRank": {
-            "type": "boolean",
-            "nullable": true
+            "type": [
+              "null",
+              "boolean"
+            ]
           }
         },
         "additionalProperties": false
@@ -9077,8 +9109,10 @@
             "type": "boolean"
           },
           "hasReachedMaxRank": {
-            "type": "boolean",
-            "nullable": true
+            "type": [
+              "null",
+              "boolean"
+            ]
           }
         },
         "additionalProperties": false
@@ -9087,20 +9121,26 @@
         "type": "object",
         "properties": {
           "id": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "resultCode": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "result": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.RewardTrack"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           }
         },
         "additionalProperties": false
@@ -9109,11 +9149,13 @@
         "type": "object",
         "properties": {
           "rewardTracks": {
-            "type": "array",
+            "type": [
+              "null",
+              "array"
+            ],
             "items": {
               "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.RewardTrackResult"
-            },
-            "nullable": true
+            }
           }
         },
         "additionalProperties": false
@@ -9122,26 +9164,32 @@
         "type": "object",
         "properties": {
           "seasons": {
-            "type": "array",
+            "type": [
+              "null",
+              "array"
+            ],
             "items": {
               "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.SeasonCalendarEntry"
-            },
-            "nullable": true
+            }
           },
           "events": {
-            "type": "array",
+            "type": [
+              "null",
+              "array"
+            ],
             "items": {
               "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.SeasonCalendarEntry"
-            },
-            "nullable": true
+            }
           },
           "careerRank": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.SeasonCalendarEntry"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           }
         },
         "additionalProperties": false
@@ -9150,36 +9198,48 @@
         "type": "object",
         "properties": {
           "csrSeasonFilePath": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "operationTrackPath": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "seasonMetadata": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "rewardTrackPath": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "startDate": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "endDate": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           }
         },
         "additionalProperties": false
@@ -9192,18 +9252,10 @@
             "format": "double"
           },
           "rankRecap": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.RankRecap"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.RankRecap"
           },
           "statPerformances": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StatPerformances"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StatPerformances"
           },
           "teamId": {
             "type": "integer",
@@ -9220,11 +9272,7 @@
             "type": "string"
           },
           "counterfactuals": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Counterfactuals"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Counterfactuals"
           }
         },
         "additionalProperties": false
@@ -9247,12 +9295,14 @@
         "type": "object",
         "properties": {
           "lastModifiedDateUtc": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "leftArm": {
             "type": "string"
@@ -9283,8 +9333,10 @@
         "type": "object",
         "properties": {
           "isRequired": {
-            "type": "boolean",
-            "nullable": true
+            "type": [
+              "null",
+              "boolean"
+            ]
           },
           "defaultOptionPath": {
             "type": "string"
@@ -9308,18 +9360,10 @@
         "type": "object",
         "properties": {
           "kills": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PerformanceValue"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PerformanceValue"
           },
           "deaths": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PerformanceValue"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PerformanceValue"
           }
         },
         "additionalProperties": false
@@ -9328,99 +9372,117 @@
         "type": "object",
         "properties": {
           "coreStats": {
-            "allOf": [
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.CoreStats"
+          },
+          "bombStats": {
+            "oneOf": [
               {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.CoreStats"
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.BombStats"
+              },
+              {
+                "type": "null"
               }
             ]
           },
-          "bombStats": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.BombStats"
-              }
-            ],
-            "nullable": true
-          },
           "captureTheFlagStats": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.CaptureTheFlagStats"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "eliminationStats": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.EliminationStats"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "extractionStats": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.ExtractionStats"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "infectionStats": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.InfectionStats"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "oddballStats": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.OddballStats"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "zonesStats": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.ZonesStats"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "stockpileStats": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.StockpileStats"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "vipStats": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.VIPStats"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "pveStats": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PveStats"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "pvpStats": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PvpStats"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           }
         },
         "additionalProperties": false
@@ -9429,34 +9491,46 @@
         "type": "object",
         "properties": {
           "killsAsPowerSeedCarrier": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "powerSeedsDeposited": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "powerSeedsStolen": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "powerSeedCarriersKilled": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "timeAsPowerSeedCarrier": {
-            "type": "string",
-            "format": "date-span",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ],
+            "format": "date-span"
           },
           "timeAsPowerSeedDriver": {
-            "type": "string",
-            "format": "date-span",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ],
+            "format": "date-span"
           }
         },
         "additionalProperties": false
@@ -9468,11 +9542,7 @@
             "type": "string"
           },
           "storefrontExpirationDate": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
           },
           "storefrontDisplayPath": {
             "type": "string"
@@ -9490,33 +9560,41 @@
         "type": "object",
         "properties": {
           "seasonIds": {
-            "type": "array",
+            "type": [
+              "null",
+              "array"
+            ],
             "items": {
               "type": "string"
-            },
-            "nullable": true
+            }
           },
           "gameVariantCategories": {
-            "type": "array",
+            "type": [
+              "null",
+              "array"
+            ],
             "items": {
               "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.GameVariantCategory"
-            },
-            "nullable": true
+            }
           },
           "isRanked": {
-            "type": "array",
+            "type": [
+              "null",
+              "array"
+            ],
             "items": {
               "type": "boolean"
-            },
-            "nullable": true
+            }
           },
           "playlistAssetIds": {
-            "type": "array",
+            "type": [
+              "null",
+              "array"
+            ],
             "items": {
               "type": "string",
               "format": "uuid"
-            },
-            "nullable": true
+            }
           }
         },
         "additionalProperties": false
@@ -9553,11 +9631,7 @@
             "format": "int32"
           },
           "stats": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Stats"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Stats"
           }
         },
         "additionalProperties": false
@@ -9566,46 +9640,22 @@
         "type": "object",
         "properties": {
           "bronze": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.KillDeathStats"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.KillDeathStats"
           },
           "silver": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.KillDeathStats"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.KillDeathStats"
           },
           "gold": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.KillDeathStats"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.KillDeathStats"
           },
           "platinum": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.KillDeathStats"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.KillDeathStats"
           },
           "diamond": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.KillDeathStats"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.KillDeathStats"
           },
           "onyx": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.KillDeathStats"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.KillDeathStats"
           }
         },
         "additionalProperties": false
@@ -9613,6 +9663,13 @@
       "Surprenant.Grunt.Models.HaloInfinite.UGCGameVariant": {
         "type": "object",
         "properties": {
+          "customData": { },
+          "assetStats": {
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlayAssetStats"
+          },
+          "engineGameVariantLink": {
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.EngineGameVariant"
+          },
           "assetId": {
             "type": "string",
             "format": "uuid"
@@ -9622,20 +9679,28 @@
             "format": "uuid"
           },
           "assetVersionId": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "publicName": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "name": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "description": {
-            "type": "string",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "inspectionResult": {
             "type": "integer",
@@ -9650,26 +9715,32 @@
             "format": "int32"
           },
           "tags": {
-            "type": "array",
+            "type": [
+              "null",
+              "array"
+            ],
             "items": {
               "type": "string"
-            },
-            "nullable": true
+            }
           },
           "contributors": {
-            "type": "array",
+            "type": [
+              "null",
+              "array"
+            ],
             "items": {
               "type": "string"
-            },
-            "nullable": true
+            }
           },
           "files": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.AssetVersionFile"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
+            ]
           },
           "assetKind": {
             "type": "integer",
@@ -9678,21 +9749,6 @@
           "order": {
             "type": "integer",
             "format": "int32"
-          },
-          "customData": { },
-          "assetStats": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.PlayAssetStats"
-              }
-            ]
-          },
-          "engineGameVariantLink": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.EngineGameVariant"
-              }
-            ]
           }
         },
         "additionalProperties": false
@@ -9705,19 +9761,25 @@
         "type": "object",
         "properties": {
           "x": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "y": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "z": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           }
         },
         "additionalProperties": false
@@ -9725,6 +9787,12 @@
       "Surprenant.Grunt.Models.HaloInfinite.VehicleCore": {
         "type": "object",
         "properties": {
+          "themes": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.VehicleCoreTheme"
+            }
+          },
           "corePath": {
             "type": "string"
           },
@@ -9738,18 +9806,14 @@
             "type": "string"
           },
           "firstAcquiredDate": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
-          },
-          "themes": {
-            "type": "array",
-            "items": {
-              "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.VehicleCoreTheme"
-            }
+            ]
           }
         },
         "additionalProperties": false
@@ -9769,31 +9833,6 @@
       "Surprenant.Grunt.Models.HaloInfinite.VehicleCoreTheme": {
         "type": "object",
         "properties": {
-          "firstModifiedDateUtc": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
-              }
-            ],
-            "nullable": true
-          },
-          "lastModifiedDateUtc": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
-              }
-            ],
-            "nullable": true
-          },
-          "isEquipped": {
-            "type": "boolean"
-          },
-          "isDefault": {
-            "type": "boolean"
-          },
-          "themePath": {
-            "type": "string"
-          },
           "coatingPath": {
             "type": "string"
           },
@@ -9814,6 +9853,35 @@
           },
           "alternateGeometryRegionPath": {
             "type": "string"
+          },
+          "firstModifiedDateUtc": {
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "lastModifiedDateUtc": {
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "isEquipped": {
+            "type": "boolean"
+          },
+          "isDefault": {
+            "type": "boolean"
+          },
+          "themePath": {
+            "type": "string"
           }
         },
         "additionalProperties": false
@@ -9821,6 +9889,12 @@
       "Surprenant.Grunt.Models.HaloInfinite.WeaponCore": {
         "type": "object",
         "properties": {
+          "themes": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.WeaponCoreTheme"
+            }
+          },
           "corePath": {
             "type": "string"
           },
@@ -9834,18 +9908,14 @@
             "type": "string"
           },
           "firstAcquiredDate": {
-            "allOf": [
+            "oneOf": [
               {
                 "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
+              },
+              {
+                "type": "null"
               }
-            ],
-            "nullable": true
-          },
-          "themes": {
-            "type": "array",
-            "items": {
-              "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.WeaponCoreTheme"
-            }
+            ]
           }
         },
         "additionalProperties": false
@@ -9865,31 +9935,6 @@
       "Surprenant.Grunt.Models.HaloInfinite.WeaponCoreTheme": {
         "type": "object",
         "properties": {
-          "firstModifiedDateUtc": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
-              }
-            ],
-            "nullable": true
-          },
-          "lastModifiedDateUtc": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
-              }
-            ],
-            "nullable": true
-          },
-          "isEquipped": {
-            "type": "boolean"
-          },
-          "isDefault": {
-            "type": "boolean"
-          },
-          "themePath": {
-            "type": "string"
-          },
           "coatingPath": {
             "type": "string"
           },
@@ -9900,11 +9945,7 @@
             }
           },
           "bigEmblem": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Emblem"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Emblem"
           },
           "deathFxPath": {
             "type": "string"
@@ -9923,6 +9964,35 @@
           },
           "ammoCounterPath": {
             "type": "string"
+          },
+          "firstModifiedDateUtc": {
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "lastModifiedDateUtc": {
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.APIFormattedDate"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "isEquipped": {
+            "type": "boolean"
+          },
+          "isDefault": {
+            "type": "boolean"
+          },
+          "themePath": {
+            "type": "string"
           }
         },
         "additionalProperties": false
@@ -9931,34 +10001,46 @@
         "type": "object",
         "properties": {
           "zoneCaptures": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "zoneDefensiveKills": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "zoneOffensiveKills": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "zoneSecures": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           },
           "totalZoneOccupationTime": {
-            "type": "string",
-            "format": "date-span",
-            "nullable": true
+            "type": [
+              "null",
+              "string"
+            ],
+            "format": "date-span"
           },
           "zoneScoringTicks": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
+            "type": [
+              "null",
+              "integer"
+            ],
+            "format": "int32"
           }
         },
         "additionalProperties": false
@@ -9973,11 +10055,7 @@
             "type": "string"
           },
           "gamerpic": {
-            "allOf": [
-              {
-                "$ref": "#/components/schemas/Surprenant.Grunt.Models.Gamerpic"
-              }
-            ]
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.Gamerpic"
           }
         },
         "additionalProperties": false

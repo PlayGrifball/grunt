@@ -54,21 +54,6 @@
       "datasourceTemplate": "dotnet-version",
       "extractVersionTemplate": "^(?<version>\\d+\\.\\d+)\\.\\d+$",
       "versioningTemplate": "regex:^(?<major>\\d+)\\.(?<minor>\\d+)$"
-    },
-    {
-      "description": "The build output path that names the target framework (generate-gateway-openapi.ps1)",
-      "customType": "regex",
-      "managerFilePatterns": [
-        "/^\\.github/scripts/[^/]+\\.ps1$/"
-      ],
-      "matchStrings": [
-        "bin/Release/net(?<currentValue>\\d+\\.\\d+)"
-      ],
-      "depNameTemplate": "TargetFramework",
-      "packageNameTemplate": "dotnet-runtime",
-      "datasourceTemplate": "dotnet-version",
-      "extractVersionTemplate": "^(?<version>\\d+\\.\\d+)\\.\\d+$",
-      "versioningTemplate": "regex:^(?<major>\\d+)\\.(?<minor>\\d+)$"
     }
   ],
   "packageRules": [
@@ -159,18 +144,6 @@
         "Microsoft.CodeAnalysis.Analyzers"
       ],
       "enabled": false
-    },
-    {
-      "description": "The Swashbuckle CLI (dotnet-tools.json) runs against the library the app references, so their majors move together",
-      "matchPackageNames": [
-        "Swashbuckle.AspNetCore",
-        "swashbuckle.aspnetcore.cli"
-      ],
-      "matchUpdateTypes": [
-        "major"
-      ],
-      "groupName": "Swashbuckle major",
-      "groupSlug": "swashbuckle"
     },
     {
       "description": "Serilog and the packages whose majors only follow .NET's numbering go in the big PR, majors included, so a real Serilog major arrives with the packages that need it",

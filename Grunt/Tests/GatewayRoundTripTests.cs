@@ -1,9 +1,12 @@
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc.ApiExplorer;
+using Microsoft.AspNetCore.OpenApi;
 using Microsoft.AspNetCore.Mvc.Routing;
 using Microsoft.AspNetCore.Mvc.Testing;
 using Microsoft.AspNetCore.TestHost;
 using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.Options;
 using NSubstitute;
 using NSubstitute.ExceptionExtensions;
 using Surprenant.Grunt.Core;
@@ -213,6 +216,140 @@ public class GatewayRoundTripTests
             Assert.That(schema.GetProperty("format").GetString(), Is.EqualTo("binary"),
                 "HaloGatewayResults.Binary writes the raw bytes, not the base64 string \"byte\" would mean");
         });
+    }
+
+    [Test]
+    public async Task NoTwoTypesShareASchemaName()
+    {
+        // The generator merges two schemas with one name without a word, so check what it was told while it built the document
+        var named = new System.Collections.Concurrent.ConcurrentDictionary<(string Name, Type Type), bool>();
+        using var factory = _factory.WithWebHostBuilder(b => b.ConfigureTestServices(services =>
+            services.PostConfigure<OpenApiOptions>("v1", options =>
+            {
+                var create = options.CreateSchemaReferenceId;
+                options.CreateSchemaReferenceId = info =>
+                {
+                    var name = create(info);
+                    if (name is not null)
+                        named[(name, Nullable.GetUnderlyingType(info.Type) ?? info.Type)] = true;
+                    return name;
+                };
+            })));
+
+        var document = await factory.CreateClient().GetAsync("swagger/v1/swagger.json");
+
+        var shared = named.Keys.GroupBy(x => x.Name).Where(g => g.Count() > 1)
+            .Select(g => $"{g.Key}: {string.Join(", ", g.Select(x => x.Type))}");
+        Assert.Multiple(() =>
+        {
+            Assert.That(document.StatusCode, Is.EqualTo(HttpStatusCode.OK));
+            Assert.That(named, Is.Not.Empty);
+            Assert.That(shared, Is.Empty);
+        });
+    }
+
+    [Test]
+    public void NoTwoDocumentedActionsShareARoute()
+    {
+        // The generator keeps the last of two actions with one method and path, which renames a generated client method
+        var include = _factory.Services.GetRequiredService<IOptionsMonitor<OpenApiOptions>>().Get("v1").ShouldInclude;
+        var shared = _factory.Services.GetRequiredService<IApiDescriptionGroupCollectionProvider>().ApiDescriptionGroups.Items
+            .SelectMany(group => group.Items)
+            .Where(include)
+            .GroupBy(api => $"{api.HttpMethod} {api.RelativePath}")
+            .Where(g => g.Count() > 1)
+            .Select(g => g.Key);
+
+        Assert.That(shared, Is.Empty);
+    }
+
+    [Test]
+    public async Task TheServedDocumentIsOpenApi32AndNamesOnlyAConfiguredServer()
+    {
+        using var published = _factory.WithWebHostBuilder(b => b.UseSetting("OpenApi:ServerUrl", "https://gateway.example"));
+
+        var served = await _factory.CreateClient().GetFromJsonAsync<JsonDocument>("swagger/v1/swagger.json");
+        var configured = await published.CreateClient().GetFromJsonAsync<JsonDocument>("swagger/v1/swagger.json");
+
+        static string?[] Servers(JsonDocument document) => document.RootElement.TryGetProperty("servers", out var servers)
+            ? servers.EnumerateArray().Select(s => s.GetProperty("url").GetString()).ToArray()
+            : [];
+        var yaml = await _factory.CreateClient().GetStringAsync("swagger/v1/swagger.yaml");
+        Assert.Multiple(() =>
+        {
+            Assert.That(served!.RootElement.GetProperty("openapi").GetString(), Does.StartWith("3.2."));
+            Assert.That(Servers(served!), Is.Empty, "Swagger UI calls whichever host serves it");
+            Assert.That(yaml, Does.StartWith("openapi: "));
+            Assert.That(Servers(configured!), Is.EqualTo(new[] { "https://gateway.example" }));
+        });
+    }
+
+    [Test]
+    public async Task WhatConvertersWriteIsDocumentedAsItIsOnTheWire()
+    {
+        var schemas = (await _factory.CreateClient().GetFromJsonAsync<JsonDocument>("swagger/v1/swagger.json"))!
+            .RootElement.GetProperty("components").GetProperty("schemas");
+        JsonElement Property(Type type, string name) => schemas.GetProperty(type.FullName!).GetProperty("properties").GetProperty(name);
+
+        var retryAfter = Property(typeof(HaloApiErrorContainer), "retryAfter");
+        var playlistExperience = schemas.GetProperty(typeof(PlaylistExperience).FullName!);
+        Assert.Multiple(() =>
+        {
+            Assert.That(retryAfter.GetProperty("type").EnumerateArray().Select(t => t.GetString()), Is.EquivalentTo(new[] { "string", "null" }));
+            Assert.That(Property(typeof(MatchInfo), "duration").GetProperty("type").GetString(), Is.EqualTo("string"));
+            Assert.That(Property(typeof(Surprenant.Grunt.Models.HaloInfinite.ApiIngress.ApiEndpoint), "acknowledgementTypeId")
+                .GetProperty("type").GetString(), Is.EqualTo("integer"));
+            Assert.That(playlistExperience.GetProperty("type").GetString(), Is.EqualTo("string"));
+            Assert.That(playlistExperience.GetProperty("enum").EnumerateArray().Select(v => v.ValueKind), Is.All.EqualTo(JsonValueKind.String));
+            Assert.That(playlistExperience.GetProperty("description").GetString(), Is.Not.Empty);
+        });
+    }
+
+    [Test]
+    public async Task ANullableObjectNamesItsTypeBeforeNull()
+    {
+        // Swagger UI makes its example from the first alternative: null first shows every nested object as null
+        var document = (await _factory.CreateClient().GetFromJsonAsync<JsonDocument>("swagger/v1/swagger.json"))!.RootElement;
+
+        var result = document.GetProperty("components").GetProperty("schemas")
+            .GetProperty("Surprenant.Grunt.Models.HaloApiResultContainerOfUserAndHaloApiErrorContainer")
+            .GetProperty("properties").GetProperty("result").GetProperty("oneOf");
+
+        Assert.Multiple(() =>
+        {
+            Assert.That(result[0].GetProperty("$ref").GetString(), Does.EndWith(typeof(User).FullName!));
+            Assert.That(result[1].GetProperty("type").GetString(), Is.EqualTo("null"));
+        });
+    }
+
+    [TestCase("swagger/v1/swagger.json")]
+    [TestCase("swagger/v1/swagger.yaml")]
+    [TestCase("swagger/v1/swagger.yml")]
+    public async Task TheDocumentAnswersGetAndHead(string path)
+    {
+        var http = _factory.CreateClient();
+
+        var get = await http.GetAsync(path);
+        var head = await http.SendAsync(new HttpRequestMessage(HttpMethod.Head, path));
+
+        Assert.Multiple(() =>
+        {
+            Assert.That(get.StatusCode, Is.EqualTo(HttpStatusCode.OK));
+            Assert.That(head.StatusCode, Is.EqualTo(HttpStatusCode.OK));
+        });
+    }
+
+    [Test]
+    public async Task ACrefToAPropertyReadsAsItsName()
+    {
+        var document = (await _factory.CreateClient().GetFromJsonAsync<JsonDocument>("swagger/v1/swagger.json"))!.RootElement;
+
+        var description = document.GetProperty("components").GetProperty("schemas")
+            .GetProperty(typeof(HaloApiErrorContainer).FullName!).GetProperty("properties").GetProperty("notSent")
+            .GetProperty("description").GetString();
+
+        Assert.That(description, Does.Contain("budget (HaloBudgets)").And.Contain("Code is then 429 and RetryAfter says")
+            .And.Not.Contain("HaloApiErrorContainer."));
     }
 
     private static string RequiredText(JsonElement element, string property)
