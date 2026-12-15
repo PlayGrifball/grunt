@@ -16,4 +16,5 @@ public class CustomFilmData
     public int ManifestRefreshSeconds { get; set; }
     public string MatchId { get; set; }
     public int FilmMajorVersion { get; set; }
+    public int FilmMinorVersion { get; set; }
 }

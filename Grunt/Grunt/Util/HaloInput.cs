@@ -40,6 +40,9 @@ public static partial class HaloInput
     public static bool IsCustomizationView(string? view)
         => string.Equals(view, "public", StringComparison.OrdinalIgnoreCase) || string.Equals(view, "private", StringComparison.OrdinalIgnoreCase);
 
+    /// <summary>Whether <paramref name="matchId"/> is a GUID in its plain dashed form, like <c>0a2d1d38-7a1e-4d55-8a7f-1f7f0f0a4b33</c>.</summary>
+    public static bool IsMatchId(string? matchId) => matchId is not null && Guid.TryParseExact(matchId, "D", out _);
+
     /// <summary>Whether <paramref name="flightId"/> is a GUID, or empty (no flight).</summary>
     public static bool IsFlightId(string? flightId)
         => flightId is not null && (flightId.Length == 0 || Guid.TryParseExact(flightId, "D", out _));

@@ -3247,6 +3247,169 @@
         }
       }
     },
+    "/halo/v1/films/matches/{matchId}": {
+      "get": {
+        "tags": [
+          "HaloInfinite"
+        ],
+        "summary": "Returns information about available film chunks that are used to reconstruct the entire match.",
+        "description": "Despite the name of this request, the data captured here is not actually a movie but rather a full re-creation of the match, using in-game assets and player positions.",
+        "operationId": "HIUGCDiscoverySpectateByMatchId",
+        "parameters": [
+          {
+            "name": "matchId",
+            "in": "path",
+            "description": "Unique match ID in GUID format.",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiResultContainerOfFilmAndHaloApiErrorContainer"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiResultContainerOfFilmAndHaloApiErrorContainer"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiResultContainerOfFilmAndHaloApiErrorContainer"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiResultContainerOfFilmAndHaloApiErrorContainer"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiResultContainerOfFilmAndHaloApiErrorContainer"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiResultContainerOfFilmAndHaloApiErrorContainer"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "The X-Api-Key header is missing or invalid.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Microsoft.AspNetCore.Mvc.ProblemDetails"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Microsoft.AspNetCore.Mvc.ProblemDetails"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Microsoft.AspNetCore.Mvc.ProblemDetails"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Halo could not find the requested player, match, playlist, asset, or other resource.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiResultContainerOfFilmAndHaloApiErrorContainer"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiResultContainerOfFilmAndHaloApiErrorContainer"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiResultContainerOfFilmAndHaloApiErrorContainer"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiResultContainerOfFilmAndHaloApiErrorContainer"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiResultContainerOfFilmAndHaloApiErrorContainer"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiResultContainerOfFilmAndHaloApiErrorContainer"
+                }
+              }
+            }
+          },
+          "502": {
+            "description": "The gateway could not authenticate to Halo or get a usable upstream response after retries.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiResultContainerOfFilmAndHaloApiErrorContainer"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiResultContainerOfFilmAndHaloApiErrorContainer"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiResultContainerOfFilmAndHaloApiErrorContainer"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiResultContainerOfFilmAndHaloApiErrorContainer"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiResultContainerOfFilmAndHaloApiErrorContainer"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiResultContainerOfFilmAndHaloApiErrorContainer"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/halo/v1/skill/matches/{matchId}/players": {
       "get": {
         "tags": [
@@ -5079,6 +5242,33 @@
         "additionalProperties": false,
         "description": "Container class that encapsulates the result from a Halo API call."
       },
+      "Surprenant.Grunt.Models.HaloApiResultContainerOfFilmAndHaloApiErrorContainer": {
+        "type": "object",
+        "properties": {
+          "result": {
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.Film"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "error": {
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloApiErrorContainer"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "description": "Container class that encapsulates the result from a Halo API call."
+      },
       "Surprenant.Grunt.Models.HaloApiResultContainerOfInGameItemAndHaloApiErrorContainer": {
         "type": "object",
         "properties": {
@@ -6640,6 +6830,40 @@
         },
         "additionalProperties": false
       },
+      "Surprenant.Grunt.Models.HaloInfinite.CustomFilmData": {
+        "type": "object",
+        "properties": {
+          "filmLength": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "chunks": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.FilmChunk"
+            }
+          },
+          "hasGameEnded": {
+            "type": "boolean"
+          },
+          "manifestRefreshSeconds": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "matchId": {
+            "type": "string"
+          },
+          "filmMajorVersion": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "filmMinorVersion": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      },
       "Surprenant.Grunt.Models.HaloInfinite.CustomizationData": {
         "type": "object",
         "properties": {
@@ -7007,6 +7231,54 @@
               "null",
               "string"
             ]
+          }
+        },
+        "additionalProperties": false
+      },
+      "Surprenant.Grunt.Models.HaloInfinite.Film": {
+        "type": "object",
+        "properties": {
+          "filmStatusBond": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "customData": {
+            "$ref": "#/components/schemas/Surprenant.Grunt.Models.HaloInfinite.CustomFilmData"
+          },
+          "blobStoragePathPrefix": {
+            "type": "string"
+          },
+          "assetId": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "Surprenant.Grunt.Models.HaloInfinite.FilmChunk": {
+        "type": "object",
+        "properties": {
+          "index": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "chunkStartTimeOffsetMilliseconds": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "durationMilliseconds": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "chunkSize": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "fileRelativePath": {
+            "type": "string"
+          },
+          "chunkType": {
+            "type": "integer",
+            "format": "int32"
           }
         },
         "additionalProperties": false

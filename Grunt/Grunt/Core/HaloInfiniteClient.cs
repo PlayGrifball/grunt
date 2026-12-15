@@ -2317,10 +2317,13 @@ public class HaloInfiniteClient : IHaloInfiniteClient
     /// </summary>
     /// <remarks>Despite the name of this request, the data captured here is not actually a movie but rather a full re-creation of the match, using in-game assets and player positions.</remarks>
     /// <include file='../APIDocsExamples/HIUGC_Discovery_SpectateByMatchId.xml' path='//example'/>
-    /// <param name="matchId">Unique ID for the match.</param>
-    /// <returns>An instance of Film containing film metadata if the request is successful. Otherwise, returns null.</returns>
+    /// <param name="matchId">Unique match ID in GUID format.</param>
+    /// <returns>The film manifest: the CDN path prefix, film version and chunk list (header, gameplay, highlights) a film decoder downloads.</returns>
+    [GatewayExposed("films/matches/{matchId}", Cache = GatewayCachePolicy.ShortTtl, CacheSeconds = 60)]
     public async Task<HaloApiResultContainer<Film, HaloApiErrorContainer>> HIUGCDiscoverySpectateByMatchId(string matchId)
     {
+        if (!HaloInput.IsMatchId(matchId))
+            return BadRequest<Film>("matchId must be a GUID");
         return await ExecuteAPIRequest<Film>(
             $"https://{HaloCoreEndpoints.DiscoveryOrigin}.{HaloCoreEndpoints.ServiceDomain}/hi/films/matches/{matchId}/spectate",
             HttpMethod.Get,

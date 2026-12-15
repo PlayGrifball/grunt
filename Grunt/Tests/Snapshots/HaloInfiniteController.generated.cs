@@ -1066,6 +1066,58 @@ public partial class HaloInfiniteController : global::Microsoft.AspNetCore.Mvc.C
     }
 
     /// <summary>
+    /// Returns information about available film chunks that are used to reconstruct the entire match.
+    /// </summary>
+    /// <remarks>
+    /// Despite the name of this request, the data captured here is not actually a movie but rather a full re-creation of the match, using in-game assets and player positions.
+    /// </remarks>
+    /// <param name="matchId">
+    /// Unique match ID in GUID format.
+    /// </param>
+    /// <returns>
+    /// The film manifest: the CDN path prefix, film version and chunk list (header, gameplay, highlights) a film decoder downloads.
+    /// </returns>
+    /// <response code="400">
+    /// The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
+    /// </response>
+    /// <response code="401">
+    /// The X-Api-Key header is missing or invalid.
+    /// </response>
+    /// <response code="404">
+    /// Halo could not find the requested player, match, playlist, asset, or other resource.
+    /// </response>
+    /// <response code="429">
+    /// The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
+    /// </response>
+    /// <response code="502">
+    /// The gateway could not authenticate to Halo or get a usable upstream response after retries.
+    /// </response>
+    /// <response code="503">
+    /// Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
+    /// </response>
+    [global::Microsoft.AspNetCore.Mvc.HttpGet("films/matches/{matchId}")]
+    [global::Surprenant.Grunt.Gateway.HaloGatewayCacheAttribute((global::Surprenant.Grunt.Attributes.GatewayCachePolicy)1, 60)]
+    [global::Microsoft.AspNetCore.Mvc.ProducesResponseType(typeof(global::Surprenant.Grunt.Models.HaloApiResultContainer<global::Surprenant.Grunt.Models.HaloInfinite.Film, global::Surprenant.Grunt.Models.HaloApiErrorContainer>), 200)]
+    [global::Microsoft.AspNetCore.Mvc.ProducesResponseType(typeof(global::Surprenant.Grunt.Models.HaloApiResultContainer<global::Surprenant.Grunt.Models.HaloInfinite.Film, global::Surprenant.Grunt.Models.HaloApiErrorContainer>), 400)]
+    [global::Microsoft.AspNetCore.Mvc.ProducesResponseType(typeof(global::Surprenant.Grunt.Models.HaloApiResultContainer<global::Surprenant.Grunt.Models.HaloInfinite.Film, global::Surprenant.Grunt.Models.HaloApiErrorContainer>), 404)]
+    [global::Microsoft.AspNetCore.Mvc.ProducesResponseType(typeof(global::Surprenant.Grunt.Models.HaloApiResultContainer<global::Surprenant.Grunt.Models.HaloInfinite.Film, global::Surprenant.Grunt.Models.HaloApiErrorContainer>), 429)]
+    [global::Microsoft.AspNetCore.Mvc.ProducesResponseType(typeof(global::Surprenant.Grunt.Models.HaloApiResultContainer<global::Surprenant.Grunt.Models.HaloInfinite.Film, global::Surprenant.Grunt.Models.HaloApiErrorContainer>), 502)]
+    [global::Microsoft.AspNetCore.Mvc.ProducesResponseType(typeof(global::Surprenant.Grunt.Models.HaloApiResultContainer<global::Surprenant.Grunt.Models.HaloInfinite.Film, global::Surprenant.Grunt.Models.HaloApiErrorContainer>), 503)]
+    [global::Microsoft.AspNetCore.Mvc.ProducesResponseType(401)]
+    public async global::System.Threading.Tasks.Task<global::Microsoft.AspNetCore.Mvc.IActionResult> HIUGCDiscoverySpectateByMatchId([global::Microsoft.AspNetCore.Mvc.FromRoute(Name = "matchId")] string matchId)
+    {
+        try
+        {
+            var __response = await _client.HIUGCDiscoverySpectateByMatchId(matchId).ConfigureAwait(false);
+            return global::Surprenant.Grunt.Gateway.HaloGatewayResults.Json(__response, HttpContext);
+        }
+        catch (global::System.Exception __ex) when (!HttpContext.RequestAborted.IsCancellationRequested)
+        {
+            return global::Surprenant.Grunt.Gateway.HaloGatewayResults.Failure<global::Surprenant.Grunt.Models.HaloInfinite.Film>(__ex, HttpContext, _logger, "HIUGCDiscoverySpectateByMatchId");
+        }
+    }
+
+    /// <summary>
     /// Gets the skill results calculated for selected players in a completed match.
     /// </summary>
     /// <remarks>

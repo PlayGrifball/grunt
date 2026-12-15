@@ -612,9 +612,13 @@ public partial class HaloGatewayClient : global::Surprenant.Grunt.Core.IHaloInfi
     public global::System.Threading.Tasks.Task<global::Surprenant.Grunt.Models.HaloApiResultContainer<global::Surprenant.Grunt.Models.HaloInfinite.SearchResultsContainer, global::Surprenant.Grunt.Models.HaloApiErrorContainer>> HIUGCDiscoverySearch(int start, int count, bool includeTimes, string sort, global::Surprenant.Grunt.Models.HaloInfinite.ResultOrder order, global::Surprenant.Grunt.Models.HaloInfinite.AssetKind assetKind)
         => throw new global::System.NotSupportedException("IHaloInfiniteClient.HIUGCDiscoverySearch is not exposed by the Halo gateway. Mark it [GatewayExposed] in Grunt (read-only methods only), or call Halo directly with HaloInfiniteClientFactory.");
 
-    /// <summary>Not exposed by the gateway: always throws <see cref="global::System.NotSupportedException"/>.</summary>
+    /// <summary>GET halo/v1/films/matches/{matchId} on the gateway.</summary>
     public global::System.Threading.Tasks.Task<global::Surprenant.Grunt.Models.HaloApiResultContainer<global::Surprenant.Grunt.Models.HaloInfinite.Film, global::Surprenant.Grunt.Models.HaloApiErrorContainer>> HIUGCDiscoverySpectateByMatchId(string matchId)
-        => throw new global::System.NotSupportedException("IHaloInfiniteClient.HIUGCDiscoverySpectateByMatchId is not exposed by the Halo gateway. Mark it [GatewayExposed] in Grunt (read-only methods only), or call Halo directly with HaloInfiniteClientFactory.");
+    {
+        var __path = "halo/v1/films/matches/" + global::Surprenant.Grunt.Gateway.Client.HaloGatewayUri.Segment(matchId);
+        var __query = new global::Surprenant.Grunt.Gateway.Client.HaloGatewayUri.QueryBuilder();
+        return _transport.SendAsync<global::Surprenant.Grunt.Models.HaloInfinite.Film>(global::System.Net.Http.HttpMethod.Get, __path + __query.ToString(), null, "HIUGCDiscoverySpectateByMatchId");
+    }
 
     /// <summary>Not exposed by the gateway: always throws <see cref="global::System.NotSupportedException"/>.</summary>
     public global::System.Threading.Tasks.Task<global::Surprenant.Grunt.Models.HaloApiResultContainer<global::System.Collections.Generic.List<global::Surprenant.Grunt.Models.HaloInfinite.Server>, global::Surprenant.Grunt.Models.HaloApiErrorContainer>> LobbyGetQosServers()
