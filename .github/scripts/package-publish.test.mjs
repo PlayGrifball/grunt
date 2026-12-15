@@ -11,6 +11,7 @@ const typescriptReadme = readFileSync(new URL('../../Grunt/Grunt.Gateway.TypeScr
 const coreProject = readFileSync(new URL('../../Grunt/Grunt/Surprenant.Grunt.csproj', import.meta.url), 'utf8');
 const gatewayProject = readFileSync(new URL('../../Grunt/Grunt.Gateway.Client/Surprenant.Grunt.Gateway.Client.csproj', import.meta.url), 'utf8');
 const openapi = JSON.parse(readFileSync(new URL('../../Grunt/Grunt.Gateway.TypeScript/openapi.json', import.meta.url), 'utf8'));
+const typescriptSdk = readFileSync(new URL('../../Grunt/Grunt.Gateway.TypeScript/src/generated/sdk.gen.ts', import.meta.url), 'utf8');
 
 test('publishes both NuGet clients to nuget.org and GitHub Packages', () => {
   assert.match(publish, /dotnet nuget push[^\n]+https:\/\/api\.nuget\.org\/v3\/index\.json/);
@@ -76,9 +77,14 @@ test('both gateway client readmes list every public OpenAPI operation and route'
   };
 
   assert.deepEqual(rows(gatewayReadme), operations, 'the .NET supported-method table differs from OpenAPI');
+  // The TypeScript generator names each function itself (HIUGCDiscovery... becomes hiugcDiscovery...), so take the
+  // names from the generated SDK, by method and URL, rather than guessing its casing.
+  const typescriptNames = new Map([...typescriptSdk.matchAll(
+    /^export const (\w+) = [^\n]*\(options\??\.client \?\? client\)\.(\w+)<[\s\S]*?^\s+url: '([^']+)'/gm)]
+    .map(match => [`${match[2].toUpperCase()} ${match[3]}`, match[1]]));
   assert.deepEqual(rows(typescriptReadme), operations.map(operation => ({
     ...operation,
-    id: operation.id[0].toLowerCase() + operation.id.slice(1),
+    id: typescriptNames.get(operation.route),
   })), 'the TypeScript supported-method table differs from OpenAPI');
 });
 

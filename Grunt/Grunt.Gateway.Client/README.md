@@ -74,6 +74,7 @@ Methods that are not exposed by the gateway throw `NotSupportedException` and id
 | `EconomyGetCareerRanks` | `GET /halo/v1/economy/career-ranks` | Retrieve the career rank of players |
 | `StatsGetServiceRecord` | `GET /halo/v1/stats/players/{player}/service-record` | Retrieve a player's service record |
 | `StatsGetCustomExperience` | `GET /halo/v1/stats/players/{player}/custom-experience` | Retrieve a player's daily custom experience |
+| `HIUGCDiscoverySpectateByMatchId` | `GET /halo/v1/films/matches/{matchId}` | Retrieve a match's theater film manifest (chunk list for a film decoder) |
 | `SkillGetMatchPlayerResult` | `GET /halo/v1/skill/matches/{matchId}/players` | Retrieve per-player skill results for a match |
 | `SkillGetPlaylistCsr` | `GET /halo/v1/skill/playlists/{playlistId}/csr` | Retrieve current playlist CSR for one or more players |
 | `StatsGetMatchCount` | `GET /halo/v1/stats/players/{player}/match-count` | Retrieve a player's match count |
