@@ -1096,7 +1096,7 @@ public partial class HaloInfiniteController : global::Microsoft.AspNetCore.Mvc.C
     /// Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
     /// </response>
     [global::Microsoft.AspNetCore.Mvc.HttpGet("films/matches/{matchId}")]
-    [global::Surprenant.Grunt.Gateway.HaloGatewayCacheAttribute((global::Surprenant.Grunt.Attributes.GatewayCachePolicy)1, 60)]
+    [global::Surprenant.Grunt.Gateway.HaloGatewayCacheAttribute((global::Surprenant.Grunt.Attributes.GatewayCachePolicy)1, 30)]
     [global::Microsoft.AspNetCore.Mvc.ProducesResponseType(typeof(global::Surprenant.Grunt.Models.HaloApiResultContainer<global::Surprenant.Grunt.Models.HaloInfinite.Film, global::Surprenant.Grunt.Models.HaloApiErrorContainer>), 200)]
     [global::Microsoft.AspNetCore.Mvc.ProducesResponseType(typeof(global::Surprenant.Grunt.Models.HaloApiResultContainer<global::Surprenant.Grunt.Models.HaloInfinite.Film, global::Surprenant.Grunt.Models.HaloApiErrorContainer>), 400)]
     [global::Microsoft.AspNetCore.Mvc.ProducesResponseType(typeof(global::Surprenant.Grunt.Models.HaloApiResultContainer<global::Surprenant.Grunt.Models.HaloInfinite.Film, global::Surprenant.Grunt.Models.HaloApiErrorContainer>), 404)]

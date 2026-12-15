@@ -82,6 +82,9 @@ test('both gateway client readmes list every public OpenAPI operation and route'
   const typescriptNames = new Map([...typescriptSdk.matchAll(
     /^export const (\w+) = [^\n]*\(options\??\.client \?\? client\)\.(\w+)<[\s\S]*?^\s+url: '([^']+)'/gm)]
     .map(match => [`${match[2].toUpperCase()} ${match[3]}`, match[1]]));
+  for (const { route } of operations) {
+    assert.ok(typescriptNames.has(route), `no function for ${route} found in the generated SDK (has its layout changed?)`);
+  }
   assert.deepEqual(rows(typescriptReadme), operations.map(operation => ({
     ...operation,
     id: typescriptNames.get(operation.route),

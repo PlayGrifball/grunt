@@ -106,7 +106,7 @@ Generator errors:
 | `GET economy/career-ranks?playerIds=&careerPathId=` | `EconomyGetCareerRanks` | 60 s | players' career rank results |
 | `GET stats/players/{player}/service-record?mode=&seasonId=` | `StatsGetServiceRecord` | 60 s | a player's service record (`mode` Matchmade, Custom or Local; `seasonId` optional) |
 | `GET stats/players/{player}/custom-experience` | `StatsGetCustomExperience` | 60 s | a player's daily custom experience |
-| `GET films/matches/{matchId}` | `HIUGCDiscoverySpectateByMatchId` | 60 s | a match's theater film manifest: CDN path prefix, film version and chunk list, for a film decoder (`HasGameEnded` false while Halo still writes it; 404 once Halo has removed the film) |
+| `GET films/matches/{matchId}` | `HIUGCDiscoverySpectateByMatchId` | 30 s | a match's theater film manifest: CDN path prefix, film version and chunk list, for a film decoder (`HasGameEnded` false while Halo still writes it; 404 once Halo has removed the film) |
 | `GET gamecms/emblem-mapping` | `GameCmsGetEmblemMapping` | 1 h | emblem id → configuration id → emblem and nameplate image paths (an emblem item's `commonData.id`, or the file name of its path without `.json`) |
 | `GET gamecms/waypoint-image?filePath=` | `GameCmsWaypointGetImage` | immutable | an emblem or nameplate image (binary), by a path from the mapping |
 

@@ -91,11 +91,14 @@ public class FilmTests
     }
 
     [Test]
-    public void TheFilmManifest_IsOnTheGateway()
+    public void TheFilmManifest_IsOnTheGateway_CachedNoLongerThanHaloAsksALiveFilmToBeRefreshed()
     {
         var method = typeof(HaloInfiniteClient).GetMethod(nameof(HaloInfiniteClient.HIUGCDiscoverySpectateByMatchId))!;
         var exposed = (GatewayExposedAttribute?)method.GetCustomAttributes(typeof(GatewayExposedAttribute), false).SingleOrDefault();
 
         Assert.That(exposed?.Route, Is.EqualTo("films/matches/{matchId}"));
+        // While Halo still writes a film, its manifest says ManifestRefreshSeconds: 30.
+        Assert.That(exposed!.Cache, Is.EqualTo(GatewayCachePolicy.ShortTtl));
+        Assert.That(exposed.CacheSeconds, Is.EqualTo(30));
     }
 }

@@ -2319,7 +2319,7 @@ public class HaloInfiniteClient : IHaloInfiniteClient
     /// <include file='../APIDocsExamples/HIUGC_Discovery_SpectateByMatchId.xml' path='//example'/>
     /// <param name="matchId">Unique match ID in GUID format.</param>
     /// <returns>The film manifest: the CDN path prefix, film version and chunk list (header, gameplay, highlights) a film decoder downloads.</returns>
-    [GatewayExposed("films/matches/{matchId}", Cache = GatewayCachePolicy.ShortTtl, CacheSeconds = 60)]
+    [GatewayExposed("films/matches/{matchId}", Cache = GatewayCachePolicy.ShortTtl, CacheSeconds = 30)]
     public async Task<HaloApiResultContainer<Film, HaloApiErrorContainer>> HIUGCDiscoverySpectateByMatchId(string matchId)
     {
         if (!HaloInput.IsMatchId(matchId))
