@@ -119,6 +119,14 @@ export type SurprenantGruntModelsHaloApiResultContainerOfFallbackPlaylistAndHalo
 /**
  * Container class that encapsulates the result from a Halo API call.
  */
+export type SurprenantGruntModelsHaloApiResultContainerOfFilmAndHaloApiErrorContainer = {
+    result?: SurprenantGruntModelsHaloInfiniteFilm | null;
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
+};
+
+/**
+ * Container class that encapsulates the result from a Halo API call.
+ */
 export type SurprenantGruntModelsHaloApiResultContainerOfInGameItemAndHaloApiErrorContainer = {
     result?: SurprenantGruntModelsHaloInfiniteInGameItem | null;
     error?: SurprenantGruntModelsHaloApiErrorContainer | null;
@@ -525,6 +533,16 @@ export type SurprenantGruntModelsHaloInfiniteCurrencyAmount = {
     source?: string;
 };
 
+export type SurprenantGruntModelsHaloInfiniteCustomFilmData = {
+    filmLength?: number;
+    chunks?: Array<SurprenantGruntModelsHaloInfiniteFilmChunk>;
+    hasGameEnded?: boolean;
+    manifestRefreshSeconds?: number;
+    matchId?: string;
+    filmMajorVersion?: number;
+    filmMinorVersion?: number;
+};
+
 export type SurprenantGruntModelsHaloInfiniteCustomizationData = {
     spartanBody?: SurprenantGruntModelsHaloInfiniteSpartanBody;
     appearance?: SurprenantGruntModelsHaloInfiniteAppearance;
@@ -627,6 +645,22 @@ export type SurprenantGruntModelsHaloInfiniteExtractionStats = {
 
 export type SurprenantGruntModelsHaloInfiniteFallbackPlaylist = {
     fallbackPlaylistId?: null | string;
+};
+
+export type SurprenantGruntModelsHaloInfiniteFilm = {
+    filmStatusBond?: number;
+    customData?: SurprenantGruntModelsHaloInfiniteCustomFilmData;
+    blobStoragePathPrefix?: string;
+    assetId?: string;
+};
+
+export type SurprenantGruntModelsHaloInfiniteFilmChunk = {
+    index?: number;
+    chunkStartTimeOffsetMilliseconds?: number;
+    durationMilliseconds?: number;
+    chunkSize?: number;
+    fileRelativePath?: string;
+    chunkType?: number;
 };
 
 /**
@@ -2420,6 +2454,56 @@ export type StatsGetCustomExperienceResponses = {
 };
 
 export type StatsGetCustomExperienceResponse = StatsGetCustomExperienceResponses[keyof StatsGetCustomExperienceResponses];
+
+export type HiugcDiscoverySpectateByMatchIdData = {
+    body?: never;
+    path: {
+        /**
+         * Unique match ID in GUID format.
+         */
+        matchId: string;
+    };
+    query?: never;
+    url: '/halo/v1/films/matches/{matchId}';
+};
+
+export type HiugcDiscoverySpectateByMatchIdErrors = {
+    /**
+     * The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
+     */
+    400: SurprenantGruntModelsHaloApiResultContainerOfFilmAndHaloApiErrorContainer;
+    /**
+     * The X-Api-Key header is missing or invalid.
+     */
+    401: MicrosoftAspNetCoreMvcProblemDetails;
+    /**
+     * Halo could not find the requested player, match, playlist, asset, or other resource.
+     */
+    404: SurprenantGruntModelsHaloApiResultContainerOfFilmAndHaloApiErrorContainer;
+    /**
+     * The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
+     */
+    429: SurprenantGruntModelsHaloApiResultContainerOfFilmAndHaloApiErrorContainer;
+    /**
+     * The gateway could not authenticate to Halo or get a usable upstream response after retries.
+     */
+    502: SurprenantGruntModelsHaloApiResultContainerOfFilmAndHaloApiErrorContainer;
+    /**
+     * Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
+     */
+    503: SurprenantGruntModelsHaloApiResultContainerOfFilmAndHaloApiErrorContainer;
+};
+
+export type HiugcDiscoverySpectateByMatchIdError = HiugcDiscoverySpectateByMatchIdErrors[keyof HiugcDiscoverySpectateByMatchIdErrors];
+
+export type HiugcDiscoverySpectateByMatchIdResponses = {
+    /**
+     * OK
+     */
+    200: SurprenantGruntModelsHaloApiResultContainerOfFilmAndHaloApiErrorContainer;
+};
+
+export type HiugcDiscoverySpectateByMatchIdResponse = HiugcDiscoverySpectateByMatchIdResponses[keyof HiugcDiscoverySpectateByMatchIdResponses];
 
 export type SkillGetMatchPlayerResultData = {
     body?: never;
