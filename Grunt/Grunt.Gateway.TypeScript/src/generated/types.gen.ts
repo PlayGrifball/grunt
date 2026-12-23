@@ -271,6 +271,14 @@ export type SurprenantGruntModelsHaloApiResultContainerOfStoreItemAndHaloApiErro
 /**
  * Container class that encapsulates the result from a Halo API call.
  */
+export type SurprenantGruntModelsHaloApiResultContainerOfUgcGameVariantAndHaloApiErrorContainer = {
+    result?: SurprenantGruntModelsHaloInfiniteUgcGameVariant | null;
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
+};
+
+/**
+ * Container class that encapsulates the result from a Halo API call.
+ */
 export type SurprenantGruntModelsHaloApiResultContainerOfUserAndHaloApiErrorContainer = {
     result?: SurprenantGruntModelsUser | null;
     error?: SurprenantGruntModelsHaloApiErrorContainer | null;
@@ -2593,6 +2601,110 @@ export type HiugcDiscoveryGetMapWithoutVersionResponses = {
 };
 
 export type HiugcDiscoveryGetMapWithoutVersionResponse = HiugcDiscoveryGetMapWithoutVersionResponses[keyof HiugcDiscoveryGetMapWithoutVersionResponses];
+
+export type HiugcDiscoveryGetUgcGameVariantData = {
+    body?: never;
+    path: {
+        /**
+         * Unique ID for the game asset. For example, for "Fiesta - Slayer" game mode, the asset ID is "aca7bbf8-7a18-4aae-8785-1bd3f58275fd".
+         */
+        assetId: string;
+        /**
+         * Version for the asset to obtain. Example value is "3685f6b2-2860-4e98-9d13-513087edb465".
+         */
+        versionId: string;
+    };
+    query?: never;
+    url: '/halo/v1/ugc/modes/{assetId}/versions/{versionId}';
+};
+
+export type HiugcDiscoveryGetUgcGameVariantErrors = {
+    /**
+     * The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
+     */
+    400: SurprenantGruntModelsHaloApiResultContainerOfUgcGameVariantAndHaloApiErrorContainer;
+    /**
+     * The X-Api-Key header is missing or invalid.
+     */
+    401: MicrosoftAspNetCoreMvcProblemDetails;
+    /**
+     * Halo could not find the requested player, match, playlist, asset, or other resource.
+     */
+    404: SurprenantGruntModelsHaloApiResultContainerOfUgcGameVariantAndHaloApiErrorContainer;
+    /**
+     * The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
+     */
+    429: SurprenantGruntModelsHaloApiResultContainerOfUgcGameVariantAndHaloApiErrorContainer;
+    /**
+     * The gateway could not authenticate to Halo or get a usable upstream response after retries.
+     */
+    502: SurprenantGruntModelsHaloApiResultContainerOfUgcGameVariantAndHaloApiErrorContainer;
+    /**
+     * Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
+     */
+    503: SurprenantGruntModelsHaloApiResultContainerOfUgcGameVariantAndHaloApiErrorContainer;
+};
+
+export type HiugcDiscoveryGetUgcGameVariantError = HiugcDiscoveryGetUgcGameVariantErrors[keyof HiugcDiscoveryGetUgcGameVariantErrors];
+
+export type HiugcDiscoveryGetUgcGameVariantResponses = {
+    /**
+     * OK
+     */
+    200: SurprenantGruntModelsHaloApiResultContainerOfUgcGameVariantAndHaloApiErrorContainer;
+};
+
+export type HiugcDiscoveryGetUgcGameVariantResponse = HiugcDiscoveryGetUgcGameVariantResponses[keyof HiugcDiscoveryGetUgcGameVariantResponses];
+
+export type HiugcDiscoveryGetUgcGameVariantWithoutVersionData = {
+    body?: never;
+    path: {
+        /**
+         * Unique ID for the game asset. For example, for "Fiesta - Slayer" game mode, the asset ID is "aca7bbf8-7a18-4aae-8785-1bd3f58275fd".
+         */
+        assetId: string;
+    };
+    query?: never;
+    url: '/halo/v1/ugc/modes/{assetId}';
+};
+
+export type HiugcDiscoveryGetUgcGameVariantWithoutVersionErrors = {
+    /**
+     * The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
+     */
+    400: SurprenantGruntModelsHaloApiResultContainerOfUgcGameVariantAndHaloApiErrorContainer;
+    /**
+     * The X-Api-Key header is missing or invalid.
+     */
+    401: MicrosoftAspNetCoreMvcProblemDetails;
+    /**
+     * Halo could not find the requested player, match, playlist, asset, or other resource.
+     */
+    404: SurprenantGruntModelsHaloApiResultContainerOfUgcGameVariantAndHaloApiErrorContainer;
+    /**
+     * The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
+     */
+    429: SurprenantGruntModelsHaloApiResultContainerOfUgcGameVariantAndHaloApiErrorContainer;
+    /**
+     * The gateway could not authenticate to Halo or get a usable upstream response after retries.
+     */
+    502: SurprenantGruntModelsHaloApiResultContainerOfUgcGameVariantAndHaloApiErrorContainer;
+    /**
+     * Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
+     */
+    503: SurprenantGruntModelsHaloApiResultContainerOfUgcGameVariantAndHaloApiErrorContainer;
+};
+
+export type HiugcDiscoveryGetUgcGameVariantWithoutVersionError = HiugcDiscoveryGetUgcGameVariantWithoutVersionErrors[keyof HiugcDiscoveryGetUgcGameVariantWithoutVersionErrors];
+
+export type HiugcDiscoveryGetUgcGameVariantWithoutVersionResponses = {
+    /**
+     * OK
+     */
+    200: SurprenantGruntModelsHaloApiResultContainerOfUgcGameVariantAndHaloApiErrorContainer;
+};
+
+export type HiugcDiscoveryGetUgcGameVariantWithoutVersionResponse = HiugcDiscoveryGetUgcGameVariantWithoutVersionResponses[keyof HiugcDiscoveryGetUgcGameVariantWithoutVersionResponses];
 
 export type HiugcDiscoverySpectateByMatchIdData = {
     body?: never;

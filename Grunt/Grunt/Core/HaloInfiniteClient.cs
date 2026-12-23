@@ -2267,6 +2267,7 @@ public class HaloInfiniteClient : IHaloInfiniteClient
     /// <param name="assetId">Unique ID for the game asset. For example, for "Fiesta - Slayer" game mode, the asset ID is "aca7bbf8-7a18-4aae-8785-1bd3f58275fd".</param>
     /// <param name="versionId">Version for the asset to obtain. Example value is "3685f6b2-2860-4e98-9d13-513087edb465".</param>
     /// <returns>An instance of UGCGameVariant containing game variant metadata if the request is successful. Otherwise, returns null.</returns>
+    [GatewayExposed("ugc/modes/{assetId}/versions/{versionId}", Cache = GatewayCachePolicy.Immutable)]
     public async Task<HaloApiResultContainer<UGCGameVariant, HaloApiErrorContainer>> HIUGCDiscoveryGetUgcGameVariant(string assetId, string versionId)
     {
         return await ExecuteAPIRequest<UGCGameVariant>(
@@ -2283,6 +2284,7 @@ public class HaloInfiniteClient : IHaloInfiniteClient
     /// <include file='../APIDocsExamples/HIUGC_Discovery_GetUgcGameVariantWithoutVersion.xml' path='//example'/>
     /// <param name="assetId">Unique ID for the game asset. For example, for "Fiesta - Slayer" game mode, the asset ID is "aca7bbf8-7a18-4aae-8785-1bd3f58275fd".</param>
     /// <returns>An instance of GameAssetVariant containing asset metadata if the request is successful. Otherwise, returns null.</returns>
+    [GatewayExposed("ugc/modes/{assetId}", Cache = GatewayCachePolicy.ShortTtl, CacheSeconds = 300)]
     public async Task<HaloApiResultContainer<UGCGameVariant, HaloApiErrorContainer>> HIUGCDiscoveryGetUgcGameVariantWithoutVersion(string assetId)
     {
         return await ExecuteAPIRequest<UGCGameVariant>(
