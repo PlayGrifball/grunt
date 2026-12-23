@@ -1066,6 +1066,113 @@ public partial class HaloInfiniteController : global::Microsoft.AspNetCore.Mvc.C
     }
 
     /// <summary>
+    /// Returns information about a given map at a specific release version.
+    /// </summary>
+    /// <remarks>
+    /// An instance of Map containing map metadata if request is successful. Otherwise, returns null.
+    /// </remarks>
+    /// <param name="assetId">
+    /// Unique map ID. For example, the ID for the Recharge map is "8420410b-044d-44d7-80b6-98a766c8c39f".
+    /// </param>
+    /// <param name="versionId">
+    /// Unique version ID for a map. For example, for the Recharge map a version is "068c0974-f748-41ba-b457-b8fed603576e".
+    /// </param>
+    /// <returns>
+    /// An instance of Map containing map metadata if request is successful. Otherwise, returns null.
+    /// </returns>
+    /// <response code="400">
+    /// The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
+    /// </response>
+    /// <response code="401">
+    /// The X-Api-Key header is missing or invalid.
+    /// </response>
+    /// <response code="404">
+    /// Halo could not find the requested player, match, playlist, asset, or other resource.
+    /// </response>
+    /// <response code="429">
+    /// The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
+    /// </response>
+    /// <response code="502">
+    /// The gateway could not authenticate to Halo or get a usable upstream response after retries.
+    /// </response>
+    /// <response code="503">
+    /// Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
+    /// </response>
+    [global::Microsoft.AspNetCore.Mvc.HttpGet("ugc/maps/{assetId}/versions/{versionId}")]
+    [global::Surprenant.Grunt.Gateway.HaloGatewayCacheAttribute((global::Surprenant.Grunt.Attributes.GatewayCachePolicy)2, 0)]
+    [global::Microsoft.AspNetCore.Mvc.ProducesResponseType(typeof(global::Surprenant.Grunt.Models.HaloApiResultContainer<global::Surprenant.Grunt.Models.HaloInfinite.Map, global::Surprenant.Grunt.Models.HaloApiErrorContainer>), 200)]
+    [global::Microsoft.AspNetCore.Mvc.ProducesResponseType(typeof(global::Surprenant.Grunt.Models.HaloApiResultContainer<global::Surprenant.Grunt.Models.HaloInfinite.Map, global::Surprenant.Grunt.Models.HaloApiErrorContainer>), 400)]
+    [global::Microsoft.AspNetCore.Mvc.ProducesResponseType(typeof(global::Surprenant.Grunt.Models.HaloApiResultContainer<global::Surprenant.Grunt.Models.HaloInfinite.Map, global::Surprenant.Grunt.Models.HaloApiErrorContainer>), 404)]
+    [global::Microsoft.AspNetCore.Mvc.ProducesResponseType(typeof(global::Surprenant.Grunt.Models.HaloApiResultContainer<global::Surprenant.Grunt.Models.HaloInfinite.Map, global::Surprenant.Grunt.Models.HaloApiErrorContainer>), 429)]
+    [global::Microsoft.AspNetCore.Mvc.ProducesResponseType(typeof(global::Surprenant.Grunt.Models.HaloApiResultContainer<global::Surprenant.Grunt.Models.HaloInfinite.Map, global::Surprenant.Grunt.Models.HaloApiErrorContainer>), 502)]
+    [global::Microsoft.AspNetCore.Mvc.ProducesResponseType(typeof(global::Surprenant.Grunt.Models.HaloApiResultContainer<global::Surprenant.Grunt.Models.HaloInfinite.Map, global::Surprenant.Grunt.Models.HaloApiErrorContainer>), 503)]
+    [global::Microsoft.AspNetCore.Mvc.ProducesResponseType(401)]
+    public async global::System.Threading.Tasks.Task<global::Microsoft.AspNetCore.Mvc.IActionResult> HIUGCDiscoveryGetMap([global::Microsoft.AspNetCore.Mvc.FromRoute(Name = "assetId")] string assetId, [global::Microsoft.AspNetCore.Mvc.FromRoute(Name = "versionId")] string versionId)
+    {
+        try
+        {
+            var __response = await _client.HIUGCDiscoveryGetMap(assetId, versionId).ConfigureAwait(false);
+            return global::Surprenant.Grunt.Gateway.HaloGatewayResults.Json(__response, HttpContext);
+        }
+        catch (global::System.Exception __ex) when (!HttpContext.RequestAborted.IsCancellationRequested)
+        {
+            return global::Surprenant.Grunt.Gateway.HaloGatewayResults.Failure<global::Surprenant.Grunt.Models.HaloInfinite.Map>(__ex, HttpContext, _logger, "HIUGCDiscoveryGetMap");
+        }
+    }
+
+    /// <summary>
+    /// Gets information about a given map.
+    /// </summary>
+    /// <remarks>
+    /// An instance of Map containing map metadata if request is successful. Otherwise, returns null.
+    /// </remarks>
+    /// <param name="assetId">
+    /// Unique map ID. For example, the ID for the Recharge map is "8420410b-044d-44d7-80b6-98a766c8c39f".
+    /// </param>
+    /// <returns>
+    /// An instance of Map containing map metadata if request is successful. Otherwise, returns null.
+    /// </returns>
+    /// <response code="400">
+    /// The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
+    /// </response>
+    /// <response code="401">
+    /// The X-Api-Key header is missing or invalid.
+    /// </response>
+    /// <response code="404">
+    /// Halo could not find the requested player, match, playlist, asset, or other resource.
+    /// </response>
+    /// <response code="429">
+    /// The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
+    /// </response>
+    /// <response code="502">
+    /// The gateway could not authenticate to Halo or get a usable upstream response after retries.
+    /// </response>
+    /// <response code="503">
+    /// Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
+    /// </response>
+    [global::Microsoft.AspNetCore.Mvc.HttpGet("ugc/maps/{assetId}")]
+    [global::Surprenant.Grunt.Gateway.HaloGatewayCacheAttribute((global::Surprenant.Grunt.Attributes.GatewayCachePolicy)1, 300)]
+    [global::Microsoft.AspNetCore.Mvc.ProducesResponseType(typeof(global::Surprenant.Grunt.Models.HaloApiResultContainer<global::Surprenant.Grunt.Models.HaloInfinite.Map, global::Surprenant.Grunt.Models.HaloApiErrorContainer>), 200)]
+    [global::Microsoft.AspNetCore.Mvc.ProducesResponseType(typeof(global::Surprenant.Grunt.Models.HaloApiResultContainer<global::Surprenant.Grunt.Models.HaloInfinite.Map, global::Surprenant.Grunt.Models.HaloApiErrorContainer>), 400)]
+    [global::Microsoft.AspNetCore.Mvc.ProducesResponseType(typeof(global::Surprenant.Grunt.Models.HaloApiResultContainer<global::Surprenant.Grunt.Models.HaloInfinite.Map, global::Surprenant.Grunt.Models.HaloApiErrorContainer>), 404)]
+    [global::Microsoft.AspNetCore.Mvc.ProducesResponseType(typeof(global::Surprenant.Grunt.Models.HaloApiResultContainer<global::Surprenant.Grunt.Models.HaloInfinite.Map, global::Surprenant.Grunt.Models.HaloApiErrorContainer>), 429)]
+    [global::Microsoft.AspNetCore.Mvc.ProducesResponseType(typeof(global::Surprenant.Grunt.Models.HaloApiResultContainer<global::Surprenant.Grunt.Models.HaloInfinite.Map, global::Surprenant.Grunt.Models.HaloApiErrorContainer>), 502)]
+    [global::Microsoft.AspNetCore.Mvc.ProducesResponseType(typeof(global::Surprenant.Grunt.Models.HaloApiResultContainer<global::Surprenant.Grunt.Models.HaloInfinite.Map, global::Surprenant.Grunt.Models.HaloApiErrorContainer>), 503)]
+    [global::Microsoft.AspNetCore.Mvc.ProducesResponseType(401)]
+    public async global::System.Threading.Tasks.Task<global::Microsoft.AspNetCore.Mvc.IActionResult> HIUGCDiscoveryGetMapWithoutVersion([global::Microsoft.AspNetCore.Mvc.FromRoute(Name = "assetId")] string assetId)
+    {
+        try
+        {
+            var __response = await _client.HIUGCDiscoveryGetMapWithoutVersion(assetId).ConfigureAwait(false);
+            return global::Surprenant.Grunt.Gateway.HaloGatewayResults.Json(__response, HttpContext);
+        }
+        catch (global::System.Exception __ex) when (!HttpContext.RequestAborted.IsCancellationRequested)
+        {
+            return global::Surprenant.Grunt.Gateway.HaloGatewayResults.Failure<global::Surprenant.Grunt.Models.HaloInfinite.Map>(__ex, HttpContext, _logger, "HIUGCDiscoveryGetMapWithoutVersion");
+        }
+    }
+
+    /// <summary>
     /// Returns information about available film chunks that are used to reconstruct the entire match.
     /// </summary>
     /// <remarks>
