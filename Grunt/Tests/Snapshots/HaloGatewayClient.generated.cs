@@ -556,9 +556,13 @@ public partial class HaloGatewayClient : global::Surprenant.Grunt.Core.IHaloInfi
     public global::System.Threading.Tasks.Task<global::Surprenant.Grunt.Models.HaloApiResultContainer<global::Surprenant.Grunt.Models.HaloInfinite.Manifest, global::Surprenant.Grunt.Models.HaloApiErrorContainer>> HIUGCDiscoveryGetManifestByBuild(string buildNumber)
         => throw new global::System.NotSupportedException("IHaloInfiniteClient.HIUGCDiscoveryGetManifestByBuild is not exposed by the Halo gateway. Mark it [GatewayExposed] in Grunt (read-only methods only), or call Halo directly with HaloInfiniteClientFactory.");
 
-    /// <summary>Not exposed by the gateway: always throws <see cref="global::System.NotSupportedException"/>.</summary>
+    /// <summary>GET halo/v1/ugc/maps/{assetId}/versions/{versionId} on the gateway.</summary>
     public global::System.Threading.Tasks.Task<global::Surprenant.Grunt.Models.HaloApiResultContainer<global::Surprenant.Grunt.Models.HaloInfinite.Map, global::Surprenant.Grunt.Models.HaloApiErrorContainer>> HIUGCDiscoveryGetMap(string assetId, string versionId)
-        => throw new global::System.NotSupportedException("IHaloInfiniteClient.HIUGCDiscoveryGetMap is not exposed by the Halo gateway. Mark it [GatewayExposed] in Grunt (read-only methods only), or call Halo directly with HaloInfiniteClientFactory.");
+    {
+        var __path = "halo/v1/ugc/maps/" + global::Surprenant.Grunt.Gateway.Client.HaloGatewayUri.Segment(assetId) + "/versions/" + global::Surprenant.Grunt.Gateway.Client.HaloGatewayUri.Segment(versionId);
+        var __query = new global::Surprenant.Grunt.Gateway.Client.HaloGatewayUri.QueryBuilder();
+        return _transport.SendAsync<global::Surprenant.Grunt.Models.HaloInfinite.Map>(global::System.Net.Http.HttpMethod.Get, __path + __query.ToString(), null, "HIUGCDiscoveryGetMap");
+    }
 
     /// <summary>Not exposed by the gateway: always throws <see cref="global::System.NotSupportedException"/>.</summary>
     public global::System.Threading.Tasks.Task<global::Surprenant.Grunt.Models.HaloApiResultContainer<global::Surprenant.Grunt.Models.HaloInfinite.MapModePair, global::Surprenant.Grunt.Models.HaloApiErrorContainer>> HIUGCDiscoveryGetMapModePair(string assetId, string versionId, string clearanceId)
@@ -568,9 +572,13 @@ public partial class HaloGatewayClient : global::Surprenant.Grunt.Core.IHaloInfi
     public global::System.Threading.Tasks.Task<global::Surprenant.Grunt.Models.HaloApiResultContainer<global::Surprenant.Grunt.Models.HaloInfinite.MapModePair, global::Surprenant.Grunt.Models.HaloApiErrorContainer>> HIUGCDiscoveryGetMapModePairWithoutVersion(string assetId)
         => throw new global::System.NotSupportedException("IHaloInfiniteClient.HIUGCDiscoveryGetMapModePairWithoutVersion is not exposed by the Halo gateway. Mark it [GatewayExposed] in Grunt (read-only methods only), or call Halo directly with HaloInfiniteClientFactory.");
 
-    /// <summary>Not exposed by the gateway: always throws <see cref="global::System.NotSupportedException"/>.</summary>
+    /// <summary>GET halo/v1/ugc/maps/{assetId} on the gateway.</summary>
     public global::System.Threading.Tasks.Task<global::Surprenant.Grunt.Models.HaloApiResultContainer<global::Surprenant.Grunt.Models.HaloInfinite.Map, global::Surprenant.Grunt.Models.HaloApiErrorContainer>> HIUGCDiscoveryGetMapWithoutVersion(string assetId)
-        => throw new global::System.NotSupportedException("IHaloInfiniteClient.HIUGCDiscoveryGetMapWithoutVersion is not exposed by the Halo gateway. Mark it [GatewayExposed] in Grunt (read-only methods only), or call Halo directly with HaloInfiniteClientFactory.");
+    {
+        var __path = "halo/v1/ugc/maps/" + global::Surprenant.Grunt.Gateway.Client.HaloGatewayUri.Segment(assetId);
+        var __query = new global::Surprenant.Grunt.Gateway.Client.HaloGatewayUri.QueryBuilder();
+        return _transport.SendAsync<global::Surprenant.Grunt.Models.HaloInfinite.Map>(global::System.Net.Http.HttpMethod.Get, __path + __query.ToString(), null, "HIUGCDiscoveryGetMapWithoutVersion");
+    }
 
     /// <summary>Not exposed by the gateway: always throws <see cref="global::System.NotSupportedException"/>.</summary>
     public global::System.Threading.Tasks.Task<global::Surprenant.Grunt.Models.HaloApiResultContainer<global::Surprenant.Grunt.Models.HaloInfinite.Playlist, global::Surprenant.Grunt.Models.HaloApiErrorContainer>> HIUGCDiscoveryGetPlaylist(string assetId, string versionId, string clearanceId)

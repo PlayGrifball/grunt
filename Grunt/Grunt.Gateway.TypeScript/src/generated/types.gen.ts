@@ -151,6 +151,14 @@ export type SurprenantGruntModelsHaloApiResultContainerOfListOfUserAndHaloApiErr
 /**
  * Container class that encapsulates the result from a Halo API call.
  */
+export type SurprenantGruntModelsHaloApiResultContainerOfMapAndHaloApiErrorContainer = {
+    result?: SurprenantGruntModelsHaloInfiniteMap | null;
+    error?: SurprenantGruntModelsHaloApiErrorContainer | null;
+};
+
+/**
+ * Container class that encapsulates the result from a Halo API call.
+ */
 export type SurprenantGruntModelsHaloApiResultContainerOfMatchHistoryResponseAndHaloApiErrorContainer = {
     result?: SurprenantGruntModelsHaloInfiniteMatchHistoryResponse | null;
     error?: SurprenantGruntModelsHaloApiErrorContainer | null;
@@ -543,6 +551,13 @@ export type SurprenantGruntModelsHaloInfiniteCustomFilmData = {
     filmMinorVersion?: number;
 };
 
+export type SurprenantGruntModelsHaloInfiniteCustomMapData = {
+    numOfObjectsOnMap?: number;
+    tagLevelId?: number;
+    isBaked?: boolean;
+    hasNodeGraph?: boolean;
+};
+
 export type SurprenantGruntModelsHaloInfiniteCustomizationData = {
     spartanBody?: SurprenantGruntModelsHaloInfiniteSpartanBody;
     appearance?: SurprenantGruntModelsHaloInfiniteAppearance;
@@ -827,6 +842,26 @@ export type SurprenantGruntModelsHaloInfiniteKillDeathStats = {
 
 export type SurprenantGruntModelsHaloInfiniteLocalizedDataContainer = {
     [key: string]: never;
+};
+
+export type SurprenantGruntModelsHaloInfiniteMap = {
+    customData?: SurprenantGruntModelsHaloInfiniteCustomMapData;
+    prefabLinks?: Array<unknown>;
+    assetStats?: SurprenantGruntModelsHaloInfinitePlayAssetStats;
+    order?: number;
+    assetId?: string;
+    versionId?: string;
+    assetVersionId?: null | string;
+    publicName?: null | string;
+    name?: null | string;
+    description?: null | string;
+    inspectionResult?: number;
+    cloneBehavior?: number;
+    assetHome?: number;
+    tags?: null | Array<string>;
+    contributors?: null | Array<string>;
+    files?: SurprenantGruntModelsHaloInfiniteAssetVersionFile | null;
+    assetKind?: number;
 };
 
 export type SurprenantGruntModelsHaloInfiniteMarkerLocation = {
@@ -2454,6 +2489,110 @@ export type StatsGetCustomExperienceResponses = {
 };
 
 export type StatsGetCustomExperienceResponse = StatsGetCustomExperienceResponses[keyof StatsGetCustomExperienceResponses];
+
+export type HiugcDiscoveryGetMapData = {
+    body?: never;
+    path: {
+        /**
+         * Unique map ID. For example, the ID for the Recharge map is "8420410b-044d-44d7-80b6-98a766c8c39f".
+         */
+        assetId: string;
+        /**
+         * Unique version ID for a map. For example, for the Recharge map a version is "068c0974-f748-41ba-b457-b8fed603576e".
+         */
+        versionId: string;
+    };
+    query?: never;
+    url: '/halo/v1/ugc/maps/{assetId}/versions/{versionId}';
+};
+
+export type HiugcDiscoveryGetMapErrors = {
+    /**
+     * The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
+     */
+    400: SurprenantGruntModelsHaloApiResultContainerOfMapAndHaloApiErrorContainer;
+    /**
+     * The X-Api-Key header is missing or invalid.
+     */
+    401: MicrosoftAspNetCoreMvcProblemDetails;
+    /**
+     * Halo could not find the requested player, match, playlist, asset, or other resource.
+     */
+    404: SurprenantGruntModelsHaloApiResultContainerOfMapAndHaloApiErrorContainer;
+    /**
+     * The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
+     */
+    429: SurprenantGruntModelsHaloApiResultContainerOfMapAndHaloApiErrorContainer;
+    /**
+     * The gateway could not authenticate to Halo or get a usable upstream response after retries.
+     */
+    502: SurprenantGruntModelsHaloApiResultContainerOfMapAndHaloApiErrorContainer;
+    /**
+     * Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
+     */
+    503: SurprenantGruntModelsHaloApiResultContainerOfMapAndHaloApiErrorContainer;
+};
+
+export type HiugcDiscoveryGetMapError = HiugcDiscoveryGetMapErrors[keyof HiugcDiscoveryGetMapErrors];
+
+export type HiugcDiscoveryGetMapResponses = {
+    /**
+     * OK
+     */
+    200: SurprenantGruntModelsHaloApiResultContainerOfMapAndHaloApiErrorContainer;
+};
+
+export type HiugcDiscoveryGetMapResponse = HiugcDiscoveryGetMapResponses[keyof HiugcDiscoveryGetMapResponses];
+
+export type HiugcDiscoveryGetMapWithoutVersionData = {
+    body?: never;
+    path: {
+        /**
+         * Unique map ID. For example, the ID for the Recharge map is "8420410b-044d-44d7-80b6-98a766c8c39f".
+         */
+        assetId: string;
+    };
+    query?: never;
+    url: '/halo/v1/ugc/maps/{assetId}';
+};
+
+export type HiugcDiscoveryGetMapWithoutVersionErrors = {
+    /**
+     * The request is invalid, or Halo rejected it as a bad request. Halo errors use the result-container body and X-Halo-Upstream-Status header.
+     */
+    400: SurprenantGruntModelsHaloApiResultContainerOfMapAndHaloApiErrorContainer;
+    /**
+     * The X-Api-Key header is missing or invalid.
+     */
+    401: MicrosoftAspNetCoreMvcProblemDetails;
+    /**
+     * Halo could not find the requested player, match, playlist, asset, or other resource.
+     */
+    404: SurprenantGruntModelsHaloApiResultContainerOfMapAndHaloApiErrorContainer;
+    /**
+     * The gateway's Halo account budget deferred this request. Retry-After says when capacity is expected.
+     */
+    429: SurprenantGruntModelsHaloApiResultContainerOfMapAndHaloApiErrorContainer;
+    /**
+     * The gateway could not authenticate to Halo or get a usable upstream response after retries.
+     */
+    502: SurprenantGruntModelsHaloApiResultContainerOfMapAndHaloApiErrorContainer;
+    /**
+     * Halo rate-limited the shared account. Retry-After is forwarded when Halo supplies it.
+     */
+    503: SurprenantGruntModelsHaloApiResultContainerOfMapAndHaloApiErrorContainer;
+};
+
+export type HiugcDiscoveryGetMapWithoutVersionError = HiugcDiscoveryGetMapWithoutVersionErrors[keyof HiugcDiscoveryGetMapWithoutVersionErrors];
+
+export type HiugcDiscoveryGetMapWithoutVersionResponses = {
+    /**
+     * OK
+     */
+    200: SurprenantGruntModelsHaloApiResultContainerOfMapAndHaloApiErrorContainer;
+};
+
+export type HiugcDiscoveryGetMapWithoutVersionResponse = HiugcDiscoveryGetMapWithoutVersionResponses[keyof HiugcDiscoveryGetMapWithoutVersionResponses];
 
 export type HiugcDiscoverySpectateByMatchIdData = {
     body?: never;

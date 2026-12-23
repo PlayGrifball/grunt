@@ -2078,6 +2078,7 @@ public class HaloInfiniteClient : IHaloInfiniteClient
     /// <param name="assetId">Unique map ID. For example, the ID for the Recharge map is "8420410b-044d-44d7-80b6-98a766c8c39f".</param>
     /// <param name="versionId">Unique version ID for a map. For example, for the Recharge map a version is "068c0974-f748-41ba-b457-b8fed603576e".</param>
     /// <returns>An instance of Map containing map metadata if request is successful. Otherwise, returns null.</returns>
+    [GatewayExposed("ugc/maps/{assetId}/versions/{versionId}", Cache = GatewayCachePolicy.Immutable)]
     public async Task<HaloApiResultContainer<Map, HaloApiErrorContainer>> HIUGCDiscoveryGetMap(string assetId, string versionId)
     {
         return await ExecuteAPIRequest<Map>(
@@ -2133,6 +2134,7 @@ public class HaloInfiniteClient : IHaloInfiniteClient
     /// <include file='../APIDocsExamples/HIUGC_Discovery_GetMapWithoutVersion.xml' path='//example'/>
     /// <param name="assetId">Unique map ID. For example, the ID for the Recharge map is "8420410b-044d-44d7-80b6-98a766c8c39f".</param>
     /// <returns>An instance of Map containing map metadata if request is successful. Otherwise, returns null.</returns>
+    [GatewayExposed("ugc/maps/{assetId}", Cache = GatewayCachePolicy.ShortTtl, CacheSeconds = 300)]
     public async Task<HaloApiResultContainer<Map, HaloApiErrorContainer>> HIUGCDiscoveryGetMapWithoutVersion(string assetId)
     {
         return await ExecuteAPIRequest<Map>(
