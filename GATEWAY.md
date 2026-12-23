@@ -109,6 +109,8 @@ Generator errors:
 | `GET films/matches/{matchId}` | `HIUGCDiscoverySpectateByMatchId` | 30 s | a match's theater film manifest: CDN path prefix, film version and chunk list, for a film decoder (`HasGameEnded` false while Halo still writes it; 404 once Halo has removed the film) |
 | `GET ugc/maps/{assetId}/versions/{versionId}` | `HIUGCDiscoveryGetMap` | immutable | a map at one version: its public name, description, contributors and pictures (a version never changes) |
 | `GET ugc/maps/{assetId}` | `HIUGCDiscoveryGetMapWithoutVersion` | 5 min | a map's latest version, the same fields |
+| `GET ugc/modes/{assetId}/versions/{versionId}` | `HIUGCDiscoveryGetUgcGameVariant` | immutable | a game mode (UGC game variant) at one version: its public name, description, contributors (a version never changes) |
+| `GET ugc/modes/{assetId}` | `HIUGCDiscoveryGetUgcGameVariantWithoutVersion` | 5 min | a game mode's latest version, the same fields |
 | `GET gamecms/emblem-mapping` | `GameCmsGetEmblemMapping` | 1 h | emblem id → configuration id → emblem and nameplate image paths (an emblem item's `commonData.id`, or the file name of its path without `.json`) |
 | `GET gamecms/waypoint-image?filePath=` | `GameCmsWaypointGetImage` | immutable | an emblem or nameplate image (binary), by a path from the mapping |
 
